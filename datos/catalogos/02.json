@@ -1,0 +1,1097 @@
+{
+  "numero": "02",
+  "nombre": "Código de tipo de monedas",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "externa",
+    "referencias": [
+      "ISO 4217 Alpha Version 2001",
+      "http://www.iso.org/iso/home/standards/currency_codes.htm"
+    ],
+    "datos": {
+      "origen": "SFS",
+      "archivo": "fuente/externos/cat_02.xml",
+      "duplicadosOmitidos": 97
+    }
+  },
+  "entradas": [
+    {
+      "codigo": "AED",
+      "descripcion": "UAE Dirham",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AFN",
+      "descripcion": "Afghani",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ALL",
+      "descripcion": "Lek",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AMD",
+      "descripcion": "Armenian Dram",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ANG",
+      "descripcion": "Netherlands Antillean Guilder",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AOA",
+      "descripcion": "Kwanza",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ARS",
+      "descripcion": "Argentine Peso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AUD",
+      "descripcion": "Australian Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AWG",
+      "descripcion": "Aruban Florin",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AZN",
+      "descripcion": "Azerbaijan Manat",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BAM",
+      "descripcion": "Convertible Mark",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BBD",
+      "descripcion": "Barbados Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BDT",
+      "descripcion": "Taka",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BGN",
+      "descripcion": "Bulgarian Lev",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BHD",
+      "descripcion": "Bahraini Dinar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BIF",
+      "descripcion": "Burundi Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BMD",
+      "descripcion": "Bermudian Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BND",
+      "descripcion": "Brunei Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BOB",
+      "descripcion": "Boliviano",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BOV",
+      "descripcion": "Mvdol",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BRL",
+      "descripcion": "Brazilian Real",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BSD",
+      "descripcion": "Bahamian Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BTN",
+      "descripcion": "Ngultrum",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BWP",
+      "descripcion": "Pula",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BYN",
+      "descripcion": "Belarusian Ruble",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BZD",
+      "descripcion": "Belize Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CAD",
+      "descripcion": "Canadian Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CDF",
+      "descripcion": "Congolese Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CHE",
+      "descripcion": "WIR Euro",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CHF",
+      "descripcion": "Swiss Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CHW",
+      "descripcion": "WIR Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CLF",
+      "descripcion": "Unidad de Fomento",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CLP",
+      "descripcion": "Chilean Peso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CNY",
+      "descripcion": "Yuan Renminbi",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "COP",
+      "descripcion": "Colombian Peso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "COU",
+      "descripcion": "Unidad de Valor Real",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CRC",
+      "descripcion": "Costa Rican Colon",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CUC",
+      "descripcion": "Peso Convertible",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CUP",
+      "descripcion": "Cuban Peso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CVE",
+      "descripcion": "Cabo Verde Escudo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CZK",
+      "descripcion": "Czech Koruna",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DJF",
+      "descripcion": "Djibouti Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DKK",
+      "descripcion": "Danish Krone",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DOP",
+      "descripcion": "Dominican Peso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DZD",
+      "descripcion": "Algerian Dinar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EGP",
+      "descripcion": "Egyptian Pound",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ERN",
+      "descripcion": "Nakfa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ETB",
+      "descripcion": "Ethiopian Birr",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EUR",
+      "descripcion": "Euro",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FJD",
+      "descripcion": "Fiji Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FKP",
+      "descripcion": "Falkland Islands Pound",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GBP",
+      "descripcion": "Pound Sterling",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GEL",
+      "descripcion": "Lari",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GHS",
+      "descripcion": "Ghana Cedi",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GIP",
+      "descripcion": "Gibraltar Pound",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GMD",
+      "descripcion": "Dalasi",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GNF",
+      "descripcion": "Guinean Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GTQ",
+      "descripcion": "Quetzal",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GYD",
+      "descripcion": "Guyana Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HKD",
+      "descripcion": "Hong Kong Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HNL",
+      "descripcion": "Lempira",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HRK",
+      "descripcion": "Kuna",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HTG",
+      "descripcion": "Gourde",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HUF",
+      "descripcion": "Forint",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IDR",
+      "descripcion": "Rupiah",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ILS",
+      "descripcion": "New Israeli Sheqel",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "INR",
+      "descripcion": "Indian Rupee",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IQD",
+      "descripcion": "Iraqi Dinar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IRR",
+      "descripcion": "Iranian Rial",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ISK",
+      "descripcion": "Iceland Krona",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JMD",
+      "descripcion": "Jamaican Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JOD",
+      "descripcion": "Jordanian Dinar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JPY",
+      "descripcion": "Yen",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KES",
+      "descripcion": "Kenyan Shilling",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KGS",
+      "descripcion": "Som",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KHR",
+      "descripcion": "Riel",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KMF",
+      "descripcion": "Comorian Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KPW",
+      "descripcion": "North Korean Won",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KRW",
+      "descripcion": "Won",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KWD",
+      "descripcion": "Kuwaiti Dinar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KYD",
+      "descripcion": "Cayman Islands Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KZT",
+      "descripcion": "Tenge",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LAK",
+      "descripcion": "Lao Kip",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LBP",
+      "descripcion": "Lebanese Pound",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LKR",
+      "descripcion": "Sri Lanka Rupee",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LRD",
+      "descripcion": "Liberian Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LSL",
+      "descripcion": "Loti",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LYD",
+      "descripcion": "Libyan Dinar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MAD",
+      "descripcion": "Moroccan Dirham",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MDL",
+      "descripcion": "Moldovan Leu",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MGA",
+      "descripcion": "Malagasy Ariary",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MKD",
+      "descripcion": "Denar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MMK",
+      "descripcion": "Kyat",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MNT",
+      "descripcion": "Tugrik",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MOP",
+      "descripcion": "Pataca",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MRU",
+      "descripcion": "Ouguiya",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MUR",
+      "descripcion": "Mauritius Rupee",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MVR",
+      "descripcion": "Rufiyaa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MWK",
+      "descripcion": "Malawi Kwacha",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MXN",
+      "descripcion": "Mexican Peso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MXV",
+      "descripcion": "Mexican Unidad de Inversion (UDI)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MYR",
+      "descripcion": "Malaysian Ringgit",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MZN",
+      "descripcion": "Mozambique Metical",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NAD",
+      "descripcion": "Namibia Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NGN",
+      "descripcion": "Naira",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NIO",
+      "descripcion": "Cordoba Oro",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NOK",
+      "descripcion": "Norwegian Krone",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NPR",
+      "descripcion": "Nepalese Rupee",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NZD",
+      "descripcion": "New Zealand Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "OMR",
+      "descripcion": "Rial Omani",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAB",
+      "descripcion": "Balboa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PEN",
+      "descripcion": "Sol",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PGK",
+      "descripcion": "Kina",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PHP",
+      "descripcion": "Philippine Piso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PKR",
+      "descripcion": "Pakistan Rupee",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PLN",
+      "descripcion": "Zloty",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PYG",
+      "descripcion": "Guarani",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "QAR",
+      "descripcion": "Qatari Rial",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RON",
+      "descripcion": "Romanian Leu",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RSD",
+      "descripcion": "Serbian Dinar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RUB",
+      "descripcion": "Russian Ruble",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RWF",
+      "descripcion": "Rwanda Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SAR",
+      "descripcion": "Saudi Riyal",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SBD",
+      "descripcion": "Solomon Islands Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SCR",
+      "descripcion": "Seychelles Rupee",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SDG",
+      "descripcion": "Sudanese Pound",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SEK",
+      "descripcion": "Swedish Krona",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SGD",
+      "descripcion": "Singapore Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SHP",
+      "descripcion": "Saint Helena Pound",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SLL",
+      "descripcion": "Leone",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SOS",
+      "descripcion": "Somali Shilling",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SRD",
+      "descripcion": "Surinam Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SSP",
+      "descripcion": "South Sudanese Pound",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "STN",
+      "descripcion": "Dobra",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SVC",
+      "descripcion": "El Salvador Colon",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SYP",
+      "descripcion": "Syrian Pound",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SZL",
+      "descripcion": "Lilangeni",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "THB",
+      "descripcion": "Baht",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TJS",
+      "descripcion": "Somoni",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TMT",
+      "descripcion": "Turkmenistan New Manat",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TND",
+      "descripcion": "Tunisian Dinar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TOP",
+      "descripcion": "Pa’anga",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TRY",
+      "descripcion": "Turkish Lira",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TTD",
+      "descripcion": "Trinidad and Tobago Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TWD",
+      "descripcion": "New Taiwan Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TZS",
+      "descripcion": "Tanzanian Shilling",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UAH",
+      "descripcion": "Hryvnia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UGX",
+      "descripcion": "Uganda Shilling",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "USD",
+      "descripcion": "US Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "USN",
+      "descripcion": "US Dollar (Next day)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UYI",
+      "descripcion": "Uruguay Peso en Unidades Indexadas (URUIURUI)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UYU",
+      "descripcion": "Peso Uruguayo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UZS",
+      "descripcion": "Uzbekistan Sum",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VEF",
+      "descripcion": "Bolívar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VND",
+      "descripcion": "Dong",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VUV",
+      "descripcion": "Vatu",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "WST",
+      "descripcion": "Tala",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XAF",
+      "descripcion": "CFA Franc BEAC",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XAG",
+      "descripcion": "Silver",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XAU",
+      "descripcion": "Gold",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XBA",
+      "descripcion": "Bond Markets Unit European Composite Unit (EURCO)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XBB",
+      "descripcion": "Bond Markets Unit European Monetary Unit (E.M.U.-6)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XBC",
+      "descripcion": "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XBD",
+      "descripcion": "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XCD",
+      "descripcion": "East Caribbean Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XDR",
+      "descripcion": "SDR (Special Drawing Right)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XOF",
+      "descripcion": "CFA Franc BCEAO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XPD",
+      "descripcion": "Palladium",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XPF",
+      "descripcion": "CFP Franc",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XPT",
+      "descripcion": "Platinum",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XSU",
+      "descripcion": "Sucre",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XTS",
+      "descripcion": "Codes specifically reserved for testing purposes",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XUA",
+      "descripcion": "ADB Unit of Account",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "XXX",
+      "descripcion": "The codes assigned for transactions where no currency is involved",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YER",
+      "descripcion": "Yemeni Rial",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ZAR",
+      "descripcion": "Rand",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ZMW",
+      "descripcion": "Zambian Kwacha",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ZWL",
+      "descripcion": "Zimbabwe Dollar",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

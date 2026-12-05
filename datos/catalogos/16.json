@@ -1,0 +1,40 @@
+{
+  "numero": "16",
+  "nombre": "Código de tipo de precio de venta unitario",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 258
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Precio unitario (incluye el IGV)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Valor referencial unitario en operaciones no onerosas (Gratuitas)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Tarifas reguladas",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

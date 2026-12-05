@@ -1,0 +1,100 @@
+{
+  "numero": "06",
+  "nombre": "Código de tipo de documento de identidad",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 83
+  },
+  "entradas": [
+    {
+      "codigo": "0",
+      "descripcion": "DOC.TRIB.NO.DOM.SIN.RUC",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1",
+      "descripcion": "Documento Nacional de Identidad",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4",
+      "descripcion": "Carnet de extranjería",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6",
+      "descripcion": "Registro Unico de Contributentes",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7",
+      "descripcion": "Pasaporte",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "A",
+      "descripcion": "Cédula Diplomática de identidad",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "B",
+      "descripcion": "DOC.IDENT.PAIS.RESIDENCIA-NO.D",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "C",
+      "descripcion": "Tax Identification Number - TIN – Doc Trib PP.NN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "D",
+      "descripcion": "Identification Number - IN – Doc Trib PP. JJ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "E",
+      "descripcion": "TAM- Tarjeta Andina de Migración",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "F",
+      "descripcion": "Permiso Temporal de Permanencia - PTP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G",
+      "descripcion": "Salvoconducto",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "H",
+      "descripcion": "Carné Permiso Temp.Perman. - CPP",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

@@ -1,0 +1,2693 @@
+{
+  "comprobante": "retencion",
+  "hoja": "Retenciones1_0",
+  "secciones": [
+    {
+      "titulo": "Datos de la percepción",
+      "campos": [
+        {
+          "id": "RET.version-del-ubl",
+          "numeros": [
+            1
+          ],
+          "dato": "Versión del UBL",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cbc:UBLVersionID",
+              "tagUblOriginal": "/Retention/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "2.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2111-1",
+                  "codigo": "2111",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL está vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 5
+                  }
+                },
+                {
+                  "id": "RET-2110-1",
+                  "codigo": "2110",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"2.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.version-de-la-estructura-del-documento",
+          "numeros": [
+            2
+          ],
+          "dato": "Versión de la estructura del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cbc:CustomizationID",
+              "tagUblOriginal": "/Retention/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "1.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2113-1",
+                  "codigo": "2113",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL está vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 7
+                  }
+                },
+                {
+                  "id": "RET-2112-1",
+                  "codigo": "2112",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"1.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 8
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.numeracion-conformada-por-serie-y-numero-correlativo",
+          "numeros": [
+            4
+          ],
+          "dato": "Numeración, conformada por serie y número correlativo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cbc:ID",
+              "tagUblOriginal": "/Retention/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-1049-1",
+                  "codigo": "1049",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al nombre del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "RET-1001-1",
+                  "codigo": "1001",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL no tiene el formato:\n- [R][A-Z0-9]{3}-[0-9]{1,8}\n- [0-9]{1,4}-[0-9]{1,8}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "RET-1033-1",
+                  "codigo": "1033",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 2\n\nSi la serie NO empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 1 o 2",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 12
+                  },
+                  "listadosOriginal": "Comprobantes de pago electronicos"
+                },
+                {
+                  "id": "RET-3207-1",
+                  "codigo": "3207",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-contingencia"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 13
+                  },
+                  "listadosOriginal": "Autorizaciones de comprobantes contingencia"
+                },
+                {
+                  "id": "RET-3207-2",
+                  "codigo": "3207",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-fisicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 14
+                  },
+                  "listadosOriginal": "Autorizaciones de comprobantes físicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.fecha-de-emision",
+          "numeros": [
+            5
+          ],
+          "dato": "Fecha de emisión",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cbc:IssueDate",
+              "tagUblOriginal": "/Retention/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2600-1",
+                  "codigo": "2600",
+                  "tipo": "ERR",
+                  "condicion": "Si serie del documento no inicia con número:\nLa diferencia entre la fecha de recepción del XML y el valor del Tag UBL es mayor al plazo máximo vigente.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 15
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del emisor electrónico",
+      "campos": [
+        {
+          "id": "RET.numero-de-documento-de-identidad-del-emisor",
+          "numeros": [
+            7
+          ],
+          "dato": "Número de documento de identidad del emisor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PartyIdentification/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-1034-1",
+                  "codigo": "1034",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al RUC del nombre del XML",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 18
+                  }
+                },
+                {
+                  "id": "RET-2617-1",
+                  "codigo": "2617",
+                  "tipo": "ERR",
+                  "condicion": "No existe ind_padrón igual a \"03\" en el listado para el valor del Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "padrones"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 19
+                  },
+                  "listadosOriginal": "Padrones de contribuyentes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.tipo-de-documento-de-identidad-del-emisor",
+          "numeros": [
+            8
+          ],
+          "dato": "Tipo de documento de Identidad del emisor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PartyIdentification/cbc:ID@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 06)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2678-1",
+                  "codigo": "2678",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 20
+                  }
+                },
+                {
+                  "id": "RET-2511-1",
+                  "codigo": "2511",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a 6",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 21
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.nombre-comercial-del-emisor",
+          "numeros": [
+            9
+          ],
+          "dato": "Nombre comercial del emisor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PartyName/cbc:Name",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PartyName/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2901-1",
+                  "codigo": "2901",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 22
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.apellidos-y-nombres-denominacion-o-razon-social",
+          "numeros": [
+            10
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-1037-1",
+                  "codigo": "1037",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 23
+                  }
+                },
+                {
+                  "id": "RET-1038-1",
+                  "codigo": "1038",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 24
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Domicilio fiscal del emisor electrónico",
+      "campos": [
+        {
+          "id": "RET.ubigeo",
+          "numeros": [
+            11
+          ],
+          "dato": "Ubigeo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:ID",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an6",
+                "tipo": "an",
+                "max": 6,
+                "min": 6
+              },
+              "formato": "(Catálogo N.° 13)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2917-1",
+                  "codigo": "2917",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "016"
+                  ],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 26
+                  },
+                  "listadosOriginal": "Parámetros (016)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.direccion-completa-y-detallada",
+          "numeros": [
+            12
+          ],
+          "dato": "Dirección completa y detallada",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:StreetName",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:StreetName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2916-1",
+                  "codigo": "2916",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 100 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 27
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.urbanizacion",
+          "numeros": [
+            13
+          ],
+          "dato": "Urbanización",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:CitySubdivisionName",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:CitySubdivisionName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2902-1",
+                  "codigo": "2902",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 28
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.provincia",
+          "numeros": [
+            14
+          ],
+          "dato": "Provincia",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:CityName",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:CityName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2903-1",
+                  "codigo": "2903",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 29
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.departamento",
+          "numeros": [
+            15
+          ],
+          "dato": "Departamento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:CountrySubentity",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:CountrySubentity",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2904-1",
+                  "codigo": "2904",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 30
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.distrito",
+          "numeros": [
+            16
+          ],
+          "dato": "Distrito",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:District",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PostalAddress/cbc:District",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2905-1",
+                  "codigo": "2905",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 31
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.codigo-del-pais-de-la-direccion",
+          "numeros": [
+            17
+          ],
+          "dato": "Código del país de la dirección",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:AgentParty/cac:PostalAddress/cac:Country/cbc:IdentificationCode",
+              "tagUblOriginal": "/Retention/cac:AgentParty/cac:PostalAddress/cac:Country/cbc:IdentificationCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "a2",
+                "tipo": "a",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 04)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2548-1",
+                  "codigo": "2548",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor es diferente a \"PE\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 32
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Información del proveedor",
+      "campos": [
+        {
+          "id": "RET.numero-de-documento-de-identidad-del-proveedor",
+          "numeros": [
+            18
+          ],
+          "dato": "Número de documento de identidad del proveedor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PartyIdentification/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2723-1",
+                  "codigo": "2723",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL esta vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 34
+                  }
+                },
+                {
+                  "id": "RET-2724-1",
+                  "codigo": "2724",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a numérico de 11 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 35
+                  }
+                },
+                {
+                  "id": "RET-2620-1",
+                  "codigo": "2620",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es igual al \"Número de documento de identidad del emisor\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 36
+                  }
+                },
+                {
+                  "id": "RET-2621-1",
+                  "codigo": "2621",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 37
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "RET-4091-1",
+                  "codigo": "4091",
+                  "tipo": "OBS",
+                  "condicion": "Si ind_padrón es igual a \"01\", \"02\", \"03\" o \"10\" en el listado para el valor del Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "padrones"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 38
+                  },
+                  "listadosOriginal": "Padrones de contribuyentes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.tipo-de-documento-de-identidad-del-proveedor",
+          "numeros": [
+            19
+          ],
+          "dato": "Tipo de documento de Identidad del proveedor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PartyIdentification/cbc:ID@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 06)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2516-1",
+                  "codigo": "2516",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 39
+                  }
+                },
+                {
+                  "id": "RET-2511-2",
+                  "codigo": "2511",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a 6",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 40
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.nombre-comercial-del-proveedor",
+          "numeros": [
+            20
+          ],
+          "dato": "Nombre comercial del proveedor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PartyName/cbc:Name",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PartyName/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2906-1",
+                  "codigo": "2906",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 41
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.apellidos-y-nombres-denominacion-o-razon-social-2",
+          "numeros": [
+            21
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2134-1",
+                  "codigo": "2134",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 42
+                  }
+                },
+                {
+                  "id": "RET-2133-1",
+                  "codigo": "2133",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 43
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Domicilio fiscal del proveedor",
+      "campos": [
+        {
+          "id": "RET.ubigeo-2",
+          "numeros": [
+            22
+          ],
+          "dato": "Ubigeo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:ID",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an6",
+                "tipo": "an",
+                "max": 6,
+                "min": 6
+              },
+              "formato": "(Catálogo N.° 13)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2917-2",
+                  "codigo": "2917",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "016"
+                  ],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 45
+                  },
+                  "listadosOriginal": "Parámetros (016)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.direccion-completa-y-detallada-2",
+          "numeros": [
+            23
+          ],
+          "dato": "Dirección completa y detallada",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:StreetName",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:StreetName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2918-1",
+                  "codigo": "2918",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 100 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 46
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.urbanizacion-2",
+          "numeros": [
+            24
+          ],
+          "dato": "Urbanización",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:CitySubdivisionName",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:CitySubdivisionName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2907-1",
+                  "codigo": "2907",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 47
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.provincia-2",
+          "numeros": [
+            25
+          ],
+          "dato": "Provincia",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:CityName",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:CityName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2908-1",
+                  "codigo": "2908",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 48
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.departamento-2",
+          "numeros": [
+            26
+          ],
+          "dato": "Departamento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:CountrySubentity",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:CountrySubentity",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2909-1",
+                  "codigo": "2909",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 49
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.distrito-2",
+          "numeros": [
+            27
+          ],
+          "dato": "Distrito",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:District",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PostalAddress/cbc:District",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2910-1",
+                  "codigo": "2910",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 50
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.codigo-del-pais-de-la-direccion-2",
+          "numeros": [
+            28
+          ],
+          "dato": "Código del país de la dirección",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cac:ReceiverParty/cac:PostalAddress/cac:Country/cbc:IdentificationCode",
+              "tagUblOriginal": "/Retention/cac:ReceiverParty/cac:PostalAddress/cac:Country/cbc:IdentificationCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "a2",
+                "tipo": "a",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 04)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2548-2",
+                  "codigo": "2548",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor es diferente a \"PE\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 51
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos de la retención del CRE",
+      "campos": [
+        {
+          "id": "RET.codigo-del-regimen-de-retencion",
+          "numeros": [
+            29
+          ],
+          "dato": "Código del régimen de retención",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionSystemCode",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionSystemCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n2",
+                "tipo": "n",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 23)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2618-1",
+                  "codigo": "2618",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "23"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 53
+                  },
+                  "listadosOriginal": "Catálogo\n(023)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.tasa-de-retencion",
+          "numeros": [
+            30
+          ],
+          "dato": "Tasa de retención",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionPercent",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionPercent",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..4",
+                "tipo": "an",
+                "max": 4
+              },
+              "formato": "n(1,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2619-1",
+                  "codigo": "2619",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a la Tasa de retención del listado para el \"Código del regimen de retención\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "23"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 54
+                  },
+                  "listadosOriginal": "Catálogo\n(023)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.importe-total-retenido",
+          "numeros": [
+            32
+          ],
+          "dato": "Importe total retenido",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cbc:TotalInvoiceAmount",
+              "tagUblOriginal": "/Retention/cbc:TotalInvoiceAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2669-1",
+                  "codigo": "2669",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 56
+                  }
+                },
+                {
+                  "id": "RET-2628-1",
+                  "codigo": "2628",
+                  "tipo": "ERR",
+                  "condicion": "El valor de Tag UBL es diferente a la suma de \"Importe retenido\", sin considerar los tipos de documentos “07” y “20”.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 57
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.moneda-del-importe-total-retenido",
+          "numeros": [
+            33
+          ],
+          "dato": "Moneda del importe total retenido",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cbc:TotalInvoiceAmount/@currencyID",
+              "tagUblOriginal": "/Retention/cbc:TotalInvoiceAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2728-1",
+                  "codigo": "2728",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 58
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.importe-total-pagado",
+          "numeros": [
+            34
+          ],
+          "dato": "Importe total Pagado",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATTotalPaid",
+              "tagUblOriginal": "/Retention/sac:SUNATTotalPaid",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2730-1",
+                  "codigo": "2730",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 59
+                  }
+                },
+                {
+                  "id": "RET-2629-1",
+                  "codigo": "2629",
+                  "tipo": "ERR",
+                  "condicion": "El valor de Tag UBL es diferente a la suma de \"Importe total a pagar\" más el \"Monto de redondeo del importe total pagado\", sin considerar los tipos de documentos “07” y “20”",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 60
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.moneda-del-importe-total-pagado",
+          "numeros": [
+            35
+          ],
+          "dato": "Moneda del importe total pagado",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATTotalPaid/@currencyID",
+              "tagUblOriginal": "/Retention/sac:SUNATTotalPaid@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2732-1",
+                  "codigo": "2732",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 61
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.monto-de-redondeo-del-importe-total-pagado",
+          "numeros": [
+            36
+          ],
+          "dato": "Monto de redondeo del importe total pagado",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/cbc:PayableRoundingAmount",
+              "tagUblOriginal": "/Retention/cbc:PayableRoundingAmount",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-3303-1",
+                  "codigo": "3303",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el tag UBL, el valor absoluto es mayor a 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 62
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Retention/cbc:PayableRoundingAmount/@currencyID",
+              "tagUblOriginal": "/Retention/cbc:PayableRoundingAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-3304-1",
+                  "codigo": "3304",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es diferente a \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 63
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Dato del comprobante relacionado",
+      "campos": [
+        {
+          "id": "RET.tipo-de-documento-relacionado",
+          "numeros": [
+            37
+          ],
+          "dato": "Tipo de documento relacionado",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/cbc:ID@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 01)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2691-1",
+                  "codigo": "2691",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 65
+                  }
+                },
+                {
+                  "id": "RET-2692-1",
+                  "codigo": "2692",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"01\", \"12\", \"07\", \"08\", \"20\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 66
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.serie-y-numero-del-documento-relacionado",
+          "numeros": [
+            38
+          ],
+          "dato": "Serie y número del documento relacionado",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/cbc:ID",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2693-1",
+                  "codigo": "2693",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL esta vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 67
+                  }
+                },
+                {
+                  "id": "RET-2694-1",
+                  "codigo": "2694",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es \"12\", el formato del Tag UBL es diferente a:\n- [a-zA-Z0-9-]{1,20}(-[0-9]{1,20})",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 68
+                  }
+                },
+                {
+                  "id": "RET-2694-2",
+                  "codigo": "2694",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"12\", el formato del Tag UBL es diferente a:\n(E001|((F|R)[A-Z0-9]{3})|([0-9]{4}))-(?!0+$)([0-9]{1,8})",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 69
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.fecha-de-emision-documento-relacionado",
+          "numeros": [
+            39
+          ],
+          "dato": "Fecha de emisión documento relacionado",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/cbc:IssueDate",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2985-1",
+                  "codigo": "2985",
+                  "tipo": "ERR",
+                  "condicion": "Si el “Código del régimen de retención” es “02” (TASA 6%) y el valor del Tag UBL es mayor al 28/02/2014",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 70
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.importe-total-del-documento-relacionado",
+          "numeros": [
+            40
+          ],
+          "dato": "Importe total del documento relacionado",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/cbc:TotalInvoiceAmount",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/cbc:TotalInvoiceAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2696-1",
+                  "codigo": "2696",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 71
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del pago (3)",
+      "campos": [
+        {
+          "id": "RET.fecha-de-pago",
+          "numeros": [
+            42
+          ],
+          "dato": "Fecha de pago",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/cac:Payment/cbc:PaidDate",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/cac:Payment/cbc:PaidDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2737-1",
+                  "codigo": "2737",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 74
+                  }
+                },
+                {
+                  "id": "RET-2661-1",
+                  "codigo": "2661",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es de mes/año (periodo) diferente a otra fecha de pago en /Retention",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 75
+                  }
+                },
+                {
+                  "id": "RET-2625-1",
+                  "codigo": "2625",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe y la \"Fecha de emisión del documento relacionado\" es del mismo mes/año (periodo) de la \"Fecha de emisión\", el valor del Tag UBL es menor a \"Fecha de emisión del documento relacionado\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 76
+                  }
+                },
+                {
+                  "id": "RET-2625-2",
+                  "codigo": "2625",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe y la \"Fecha de emisión del documento relacionado\" es del mismo mes/año (periodo) de la \"Fecha de emisión\", el valor del Tag UBL es mayor a \"Fecha de emisión\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 77
+                  }
+                },
+                {
+                  "id": "RET-2625-3",
+                  "codigo": "2625",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe y la \"Fecha de emisión del documento relacionado\" es de diferente mes/año (periodo) de la \"Fecha de emisión\", el valor del Tag UBL es menor al primer día del mes de \"Fecha de emisión\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 78
+                  }
+                },
+                {
+                  "id": "RET-2625-4",
+                  "codigo": "2625",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe y la \"Fecha de emisión del documento relacionado\" es de diferente mes/año (periodo) de la \"Fecha de emisión\", el valor del Tag UBL es mayor a \"Fecha de emisión\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 79
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.numero-de-pago",
+          "numeros": [
+            43
+          ],
+          "dato": "Número de pago",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/cac:Payment/cbc:ID",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/cac:Payment/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..9",
+                "tipo": "n",
+                "max": 9
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2733-1",
+                  "codigo": "2733",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", no existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 80
+                  }
+                },
+                {
+                  "id": "RET-2734-1",
+                  "codigo": "2734",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el formato del Tag UBL es diferente a numérico de hasta 9 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 81
+                  }
+                },
+                {
+                  "id": "RET-2626-1",
+                  "codigo": "2626",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el \"Número de documento relacionado\" concatenado con el valor del Tag, se repite en /Retention",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 82
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.importe-del-pago-sin-retencion",
+          "numeros": [
+            44
+          ],
+          "dato": "Importe del pago sin retención",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/cac:Payment/cbc:PaidAmount",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/cac:Payment/cbc:PaidAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2735-1",
+                  "codigo": "2735",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 83
+                  }
+                },
+                {
+                  "id": "RET-2736-1",
+                  "codigo": "2736",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 84
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.moneda-del-importe-del-pago-sin-retencion",
+          "numeros": [
+            45
+          ],
+          "dato": "Moneda del importe del pago sin retención",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/cac:Payment/cbc:PaidAmount/@currencyID",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/cac:Payment/cbc:PaidAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2622-1",
+                  "codigo": "2622",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el valor del Tag UBL es diferente al \"Tipo de moneda del documento relacionado\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 85
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos de la retención (4)",
+      "campos": [
+        {
+          "id": "RET.importe-retenido",
+          "numeros": [
+            46
+          ],
+          "dato": "Importe retenido",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/sac:SUNATRetentionAmount",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/sac:SUNATRetentionAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2740-1",
+                  "codigo": "2740",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 87
+                  }
+                },
+                {
+                  "id": "RET-2623-1",
+                  "codigo": "2623",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del documento relacionado\" es \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"Importe de pago sin retención\" multiplicado por \"Tasa de retención\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 88
+                  }
+                },
+                {
+                  "id": "RET-2623-2",
+                  "codigo": "2623",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del documento relacionado\" es diferente \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"Importe de pago sin retención\" multiplicado por \"Tasa de retención\" multiplicado por \"Tipo de cambio\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 89
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.moneda-de-importe-retenido",
+          "numeros": [
+            47
+          ],
+          "dato": "Moneda de importe retenido",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/sac:SUNATRetentionAmount/@currencyID",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/sac:SUNATRetentionAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2742-1",
+                  "codigo": "2742",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es diferente a \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 90
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.importe-total-a-pagar-neto",
+          "numeros": [
+            49
+          ],
+          "dato": "Importe total a pagar (neto)",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/sac:SUNATNetTotalPaid",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/sac:SUNATNetTotalPaid",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2746-1",
+                  "codigo": "2746",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 92
+                  }
+                },
+                {
+                  "id": "RET-2623-3",
+                  "codigo": "2623",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del documento relacionado\" es \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"Importe del pago sin retención\" menos \"Importe retenido\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 93
+                  }
+                },
+                {
+                  "id": "RET-2623-4",
+                  "codigo": "2623",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del documento relacionado\" es diferente \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"Importe del pago sin retención\" multiplicado por \"Tipo de cambio\" menos \"Importe retenido\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 94
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.moneda-del-importe-total-a-pagar-neto",
+          "numeros": [
+            50
+          ],
+          "dato": "Moneda del importe total a pagar (neto)",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/sac:SUNATNetTotalPaid/@currencyID",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/sac:SUNATNetTotalPaid@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2748-1",
+                  "codigo": "2748",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es diferente a \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 95
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del tipo de cambio (5)",
+      "campos": [
+        {
+          "id": "RET.moneda-de-referencia-para-el-tipo-de-cambio",
+          "numeros": [
+            51
+          ],
+          "dato": "Moneda de referencia para el Tipo de Cambio",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/cac:ExchangeRate/cbc:SourceCurrencyCode",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/cac:ExchangeRate/cbc:SourceCurrencyCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2719-1",
+                  "codigo": "2719",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\" y \"Tipo de moneda del documento relacionado\" es diferente \"PEN\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 97
+                  }
+                },
+                {
+                  "id": "RET-2749-1",
+                  "codigo": "2749",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el valor del Tag UBL es diferente \"Tipo de moneda del documento relacionado\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 98
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.moneda-objetivo-para-la-tasa-de-cambio",
+          "numeros": [
+            52
+          ],
+          "dato": "Moneda objetivo para la Tasa de Cambio",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/cac:ExchangeRate/cbc:TargetCurrencyCode",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/cac:ExchangeRate/cbc:TargetCurrencyCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2715-1",
+                  "codigo": "2715",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el valor del Tag UBL es diferente \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 99
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.factor-aplicado-a-la-moneda-de-origen-para-calcular-la",
+          "numeros": [
+            53
+          ],
+          "dato": "Factor aplicado a la moneda de origen para calcular la moneda de destino (Tipo de cambio)",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/cac:ExchangeRate/cbc:CalculationRate",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/cac:ExchangeRate/cbc:CalculationRate",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..11",
+                "tipo": "an",
+                "max": 11
+              },
+              "formato": "n(4,6)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2721-1",
+                  "codigo": "2721",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\" y \"Tipo de moneda del documento relacionado\" es diferente \"PEN\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 100
+                  }
+                },
+                {
+                  "id": "RET-2716-1",
+                  "codigo": "2716",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a decimal positivo de 4 enteros y 6 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 101
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RET.fecha-de-cambio",
+          "numeros": [
+            54
+          ],
+          "dato": "Fecha de cambio",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/cac:ExchangeRate/cbc:Date",
+              "tagUblOriginal": "/Retention/sac:SUNATRetentionDocumentReference/sac:SUNATRetentionInformation/cac:ExchangeRate/cbc:Date",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RET-2722-1",
+                  "codigo": "2722",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\" y \"Tipo de moneda del documento relacionado\" es diferente \"PEN\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Retenciones1_0",
+                    "fila": 102
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

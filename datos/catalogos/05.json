@@ -1,0 +1,110 @@
+{
+  "numero": "05",
+  "nombre": "Código de tipos de tributos y otros conceptos",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    },
+    {
+      "clave": "codigoInternacional",
+      "titulo": "Código internacional"
+    },
+    {
+      "clave": "nombre",
+      "titulo": "Nombre"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 69
+  },
+  "entradas": [
+    {
+      "codigo": "1000",
+      "descripcion": "IGV Impuesto General a las Ventas",
+      "codigoInternacional": "VAT",
+      "nombre": "IGV",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1016",
+      "descripcion": "Impuesto a la Venta Arroz Pilado",
+      "codigoInternacional": "VAT",
+      "nombre": "IVAP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2000",
+      "descripcion": "ISC Impuesto Selectivo al Consumo",
+      "codigoInternacional": "EXC",
+      "nombre": "ISC",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3000",
+      "descripcion": "Impuesto a la Renta",
+      "codigoInternacional": "TOX",
+      "nombre": "IR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7152",
+      "descripcion": "Impuesto a la bolsa plastica",
+      "codigoInternacional": "OTH",
+      "nombre": "ICBPER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "9995",
+      "descripcion": "Exportación",
+      "codigoInternacional": "FRE",
+      "nombre": "EXP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "9996",
+      "descripcion": "Gratuito",
+      "codigoInternacional": "FRE",
+      "nombre": "GRA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "9997",
+      "descripcion": "Exonerado",
+      "codigoInternacional": "VAT",
+      "nombre": "EXO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "9998",
+      "descripcion": "Inafecto",
+      "codigoInternacional": "FRE",
+      "nombre": "INA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "9999",
+      "descripcion": "Otros tributos",
+      "codigoInternacional": "OTH",
+      "nombre": "OTROS",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+  "comprobante": "comunicacion-baja",
+  "hoja": "Comunicación de Baja1_0",
+  "secciones": [
+    {
+      "titulo": "",
+      "campos": [
+        {
+          "id": "RA.campo",
+          "numeros": [],
+          "dato": "",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": null,
+              "tagUblOriginal": null,
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-0127-1",
+                  "codigo": "0127",
+                  "tipo": "ERR",
+                  "condicion": "",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos de la comunicación de baja",
+      "campos": [
+        {
+          "id": "RA.version-del-ubl-utilizado-para-establecer-el-formato-xml",
+          "numeros": [
+            1
+          ],
+          "dato": "Versión del UBL utilizado para establecer el formato XML",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:UBLVersionID",
+              "tagUblOriginal": "/VoidedDocuments/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "2.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2075-1",
+                  "codigo": "2075",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 5
+                  }
+                },
+                {
+                  "id": "RA-2074-1",
+                  "codigo": "2074",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"2.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.version-de-la-estructura-del-documento",
+          "numeros": [
+            2
+          ],
+          "dato": "Versión de la estructura del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:CustomizationID",
+              "tagUblOriginal": "/VoidedDocuments/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "1.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2072-1",
+                  "codigo": "2072",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"1.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 7
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.identificador-de-la-comunicacion",
+          "numeros": [
+            3
+          ],
+          "dato": "Identificador de la comunicación",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:ID",
+              "tagUblOriginal": "/VoidedDocuments/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..17",
+                "tipo": "an",
+                "max": 17
+              },
+              "formato": "RA-<Fecha>-#####",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2220-1",
+                  "codigo": "2220",
+                  "tipo": "ERR",
+                  "condicion": "El ID del nombre del archivo es diferente al Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 8
+                  }
+                },
+                {
+                  "id": "RA-2324-1",
+                  "codigo": "2324",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL ya ha sido presentado anteriormente",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 9
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.fecha-de-generacion-de-la-comunicacion",
+          "numeros": [
+            4
+          ],
+          "dato": "Fecha de generación de la comunicación",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:IssueDate",
+              "tagUblOriginal": "/VoidedDocuments/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2346-1",
+                  "codigo": "2346",
+                  "tipo": "ERR",
+                  "condicion": "La fecha del nombre del archivo es diferente al tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "RA-2301-1",
+                  "codigo": "2301",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor a la fecha de envío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 11
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.fecha-de-generacion-del-documento-dado-de-baja",
+          "numeros": [
+            5
+          ],
+          "dato": "Fecha de generación del documento dado de baja",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:ReferenceDate",
+              "tagUblOriginal": "/VoidedDocuments/cbc:ReferenceDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2671-1",
+                  "codigo": "2671",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor a \"Fecha de generación de la comunicación\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 12
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.numero-de-ruc",
+          "numeros": [
+            7
+          ],
+          "dato": "Número de RUC",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cac:AccountingSupplierParty/cbc:CustomerAssignedAccountID",
+              "tagUblOriginal": "/VoidedDocuments/cac:AccountingSupplierParty/cbc:CustomerAssignedAccountID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-1034-1",
+                  "codigo": "1034",
+                  "tipo": "ERR",
+                  "condicion": "El RUC del nombre del archivo es diferente al Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 14
+                  }
+                },
+                {
+                  "id": "RA-2011-1",
+                  "codigo": "2011",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL tiene un ind_condicion igual a \"12\" en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 15
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/VoidedDocuments/cac:AccountingSupplierParty/cbc:AdditionalAccountID",
+              "tagUblOriginal": "/VoidedDocuments/cac:AccountingSupplierParty/cbc:AdditionalAccountID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 06)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2288-1",
+                  "codigo": "2288",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 16
+                  }
+                },
+                {
+                  "id": "RA-2287-1",
+                  "codigo": "2287",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de \"6\" (RUC)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 17
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.apellidos-y-nombres-o-denominacion-o-razon-social",
+          "numeros": [
+            8
+          ],
+          "dato": "Apellidos y nombres o denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/VoidedDocuments/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2229-1",
+                  "codigo": "2229",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 18
+                  }
+                },
+                {
+                  "id": "RA-2228-1",
+                  "codigo": "2228",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de 3 hasta 100 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 19
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos de Línea",
+      "campos": [
+        {
+          "id": "RA.numero-de-item",
+          "numeros": [
+            9
+          ],
+          "dato": "Número de ítem",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/cbc:LineID",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/cbc:LineID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..5",
+                "tipo": "n",
+                "max": 5
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2307-1",
+                  "codigo": "2307",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 21
+                  }
+                },
+                {
+                  "id": "RA-2305-1",
+                  "codigo": "2305",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es numérico hasta 5 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 22
+                  }
+                },
+                {
+                  "id": "RA-2306-1",
+                  "codigo": "2306",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es menor a 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 23
+                  }
+                },
+                {
+                  "id": "RA-2752-1",
+                  "codigo": "2752",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /VoidedDocuments",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 24
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.tipo-de-documento",
+          "numeros": [
+            10
+          ],
+          "dato": "Tipo de Documento",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/cbc:DocumentTypeCode",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/cbc:DocumentTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 01)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2309-1",
+                  "codigo": "2309",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 25
+                  }
+                },
+                {
+                  "id": "RA-2308-1",
+                  "codigo": "2308",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"01\", \"07\", \"08\", \"25\", \"28\", \"30\", \"34\", \"42\" y \"56\"",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 26
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.serie-del-documento-dado-de-baja",
+          "numeros": [
+            11
+          ],
+          "dato": "Serie del documento dado de baja",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:DocumentSerialID",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:DocumentSerialID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2311-1",
+                  "codigo": "2311",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 27
+                  }
+                },
+                {
+                  "id": "RA-2581-1",
+                  "codigo": "2581",
+                  "tipo": "ERR",
+                  "condicion": "Si la 'Serie del documento dado de baja' empieza con 'S' y el 'Número de RUC' pertenece al 'SEE-Empresas supervisadas'\nNota: No aplica para SEE-OSE",
+                  "estado": "eliminada",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 28
+                  }
+                },
+                {
+                  "id": "RA-2310-1",
+                  "codigo": "2310",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es \"01\" y el formato del Tag UBL es diferente a\n- [F][A-Z0-9]{3}\n- [0-9]{1,4}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 29
+                  }
+                },
+                {
+                  "id": "RA-2310-2",
+                  "codigo": "2310",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es \"30\", \"34\" o \"42\" y el formato del Tag UBL es diferente a\n- [F][A-Z0-9]{3}\n- [0-9]{1,4}",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 30
+                  }
+                },
+                {
+                  "id": "RA-2310-3",
+                  "codigo": "2310",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es \"07\" o \"08\" y el formato del Tag UBL es diferente a\n- [F][A-Z0-9]{3}\n- [0-9]{1,4}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 31
+                  }
+                },
+                {
+                  "id": "RA-2310-4",
+                  "codigo": "2310",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es igual a '56' y el formato del Tag UBL es diferente a\n-[C][A-Z0-9]{3}\n\nSi \"Tipo de documento\" es igual a '28' y el formato del Tag UBL es diferente a\n- [A-Z0-9]{4}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 32
+                  }
+                },
+                {
+                  "id": "RA-2310-5",
+                  "codigo": "2310",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es \"25\" y el formato del Tag UBL es diferente a\n- [F][A-Z0-9]{3}\n- [0-9]{4}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 33
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.numero-correlativo-del-documento-dado-de-baja",
+          "numeros": [
+            12
+          ],
+          "dato": "Número correlativo del documento dado de baja",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:DocumentNumberID",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:DocumentNumberID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..8",
+                "tipo": "n",
+                "max": 8
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2313-1",
+                  "codigo": "2313",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 34
+                  }
+                },
+                {
+                  "id": "RA-2312-1",
+                  "codigo": "2312",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es numérico de hasta 8 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 35
+                  }
+                },
+                {
+                  "id": "RA-2348-1",
+                  "codigo": "2348",
+                  "tipo": "ERR",
+                  "condicion": "El \"Tipo de documento\" concatenado con \"Serie del documento dado de baja\" concatenado con el Tag UBL se repite en el /VoidedDocuments",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 36
+                  }
+                },
+                {
+                  "id": "RA-2105-1",
+                  "codigo": "2105",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Tipo de documento' es igual a '01', '07' o '08' y 'Serie del documento de baja' empieza con 'F' o número, el 'Tipo de documento' concatenado con 'Serie del documento dado de baja' concatenado con el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 37
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2105-2",
+                  "codigo": "2105",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Tipo de documento' es igual a '30', '34' o '42' y 'Serie del documento de baja' empieza con 'F' o número, el 'Tipo de documento' concatenado con 'Serie del documento dado de baja' concatenado con el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 38
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2105-3",
+                  "codigo": "2105",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Tipo de documento' es igual a '25' y 'Serie del documento de baja' empieza con 'F' o número, el 'Tipo de documento' concatenado con 'Serie del documento dado de baja' concatenado con el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 39
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2105-4",
+                  "codigo": "2105",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Tipo de documento' es igual a '56' y 'Serie del documento de baja' empieza con 'C', el 'Tipo de documento' concatenado con 'Serie del documento dado de baja' concatenado con el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 40
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2105-5",
+                  "codigo": "2105",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Tipo de documento' es igual a '28', el 'Tipo de documento' concatenado con 'Serie del documento dado de baja' concatenado con el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 41
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2398-1",
+                  "codigo": "2398",
+                  "tipo": "ERR",
+                  "condicion": "El 'Tipo de documento' concatenado con 'Serie del documento dado de baja' concatenado con el Tag UBL se encuentra en el listado con estado 0",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 42
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2323-1",
+                  "codigo": "2323",
+                  "tipo": "ERR",
+                  "condicion": "El 'Tipo de documento' concatenado con 'Serie del documento dado de baja' concatenado con el Tag UBL se encuentra en el listado con estado 2",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 43
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2957-1",
+                  "codigo": "2957",
+                  "tipo": "ERR",
+                  "condicion": "Si la 'Serie del documento dado de baja' no inicia con número y la diferencia entre la fecha de recepción de la comunicación de baja y la fecha de emisión del documento dado de baja es mayor a 7 días",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 44
+                  }
+                },
+                {
+                  "id": "RA-2375-1",
+                  "codigo": "2375",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento\" es '01' (Factura); o, \"Tipo de documento\" es '07' o '08' y \"Serie del documento de baja\" empieza con \"F\" o número; la fecha de emisión del comprobante en el listado es diferente a la \"Fecha de generación del documento dado de baja\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 45
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2375-2",
+                  "codigo": "2375",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento\" es '30' o '34' o '42' y \"Serie del documento de baja\" empieza con \"F\" o número, la fecha de emisión del comprobante en el listado es diferente a la \"Fecha de generación del documento dado de baja\"",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 46
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2375-3",
+                  "codigo": "2375",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento\" es '25' y \"Serie del documento de baja\" empieza con \"F\" o número, la fecha de emisión del comprobante en el listado es diferente a la \"Fecha de generación del documento dado de baja\"",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 47
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2375-4",
+                  "codigo": "2375",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento\" es '56' y \"Serie del documento de baja\" empieza con \"C\", la fecha de emisión del comprobante en el listado es diferente a la \"Fecha de generación del documento dado de baja\"",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 48
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2375-5",
+                  "codigo": "2375",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento\" es '28', la fecha de emisión del comprobante en el listado es diferente a la \"Fecha de generación del documento dado de baja\"",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 49
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RA-2375-6",
+                  "codigo": "2375",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento\" es '14' (Servicio Publico); o, \"Tipo de documento\" es '07' o '08' y \"Serie del documento de baja\" empieza con \"S\" o número; la fecha de emisión del comprobante en el listado es diferente a la \"Fecha de generación del documento dado de baja\"\nNota: No aplica para SEE-OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 50
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RA.motivo-de-baja",
+          "numeros": [
+            13
+          ],
+          "dato": "Motivo de baja",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:VoidReasonDescription",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:VoidReasonDescription",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RA-2315-1",
+                  "codigo": "2315",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 51
+                  }
+                },
+                {
+                  "id": "RA-4203-1",
+                  "codigo": "4203",
+                  "tipo": "OBS",
+                  "condicion": "La longitud del Tag UBL es menor de 3 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Comunicación de Baja1_0",
+                    "fila": 52
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

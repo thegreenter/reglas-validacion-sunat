@@ -1,0 +1,76 @@
+{
+  "numero": "11",
+  "nombre": "Códigos de tipo de valor de venta (Resumen diario de boletas y notas)",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 157
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Gravado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Exonerado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Inafecto",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Exportación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Gratuitas",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "06",
+      "descripcion": "Gratuitas-Gravada",
+      "estado": "vigente",
+      "resaltada": true
+    },
+    {
+      "codigo": "07",
+      "descripcion": "Gratuitas-Exoneradas",
+      "estado": "vigente",
+      "resaltada": true
+    },
+    {
+      "codigo": "08",
+      "descripcion": "Gratuitas-Inafectas",
+      "estado": "vigente",
+      "resaltada": true
+    },
+    {
+      "codigo": "09",
+      "descripcion": "Gratuitas-Exportación",
+      "estado": "vigente",
+      "resaltada": true
+    }
+  ]
+}

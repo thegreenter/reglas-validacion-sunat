@@ -1,0 +1,107 @@
+{
+  "numero": "25.3",
+  "nombre": "Código de producto SUNAT",
+  "estado": "eliminado",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código de Producto SUNAT"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Bien sujeto a percepción"
+    }
+  ],
+  "padre": "25",
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 499
+  },
+  "entradas": [
+    {
+      "codigo": "12142104",
+      "descripcion": "Dióxido de carbono",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "13111039",
+      "descripcion": "Poli (tereftalato de etileno) sin adición de dióxido de titanio, en formas primarias",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "13102020",
+      "descripcion": "Envases o prefomas, de poli (tereftalato de etileno) (PET)",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "15101502",
+      "descripcion": "Kerosene",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "15101504",
+      "descripcion": "Combustible para Aviación",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "15101509",
+      "descripcion": "Combustible de uso marino (bunker)",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "15111510",
+      "descripcion": "Gas licuado de petróleo",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "24122000",
+      "descripcion": "Bombonas, botellas, frascos, bocales, tarros, envases tubulares, ampollas y demás recipientes para el transporte o envasado, de vidrio; bocales para conservas, de vidrio; tapones, tapas y demás dispositivos de cierre, de vidrio.",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "24122004",
+      "descripcion": "Tapones, tapas, cápsulas y demás dispositivos de cierre",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "24122004",
+      "descripcion": "Tapones y tapas, cápsulas para botellas, tapones roscados, sobretapas, precintos y demás accesorios para envases, de metal Común.",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50202201",
+      "descripcion": "Cerveza de malta",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50202300",
+      "descripcion": "Agua, incluida el agua mineral, natural o artificial y demás bebidas no alcohólicas",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50221002",
+      "descripcion": "Harina de trigo o de morcajo (tranquillón)",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50221110",
+      "descripcion": "Trigo y morcajo (tranquillón).",
+      "estado": "eliminada",
+      "resaltada": true
+    }
+  ]
+}

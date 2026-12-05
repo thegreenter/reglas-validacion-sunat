@@ -1,0 +1,931 @@
+{
+  "comprobante": "resumen-reversiones",
+  "hoja": "Resumen de reversiones1_0",
+  "secciones": [
+    {
+      "titulo": "",
+      "campos": [
+        {
+          "id": "RR.campo",
+          "numeros": [],
+          "dato": "",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": null,
+              "tagUblOriginal": null,
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-0127-1",
+                  "codigo": "0127",
+                  "tipo": "ERR",
+                  "condicion": "",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del resumen de reversiones",
+      "campos": [
+        {
+          "id": "RR.version-del-ubl-utilizado-para-establecer-el-formato-xml",
+          "numeros": [
+            1
+          ],
+          "dato": "Versión del UBL utilizado para establecer el formato XML",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:UBLVersionID",
+              "tagUblOriginal": "/VoidedDocuments/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "2.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2075-1",
+                  "codigo": "2075",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 5
+                  }
+                },
+                {
+                  "id": "RR-2074-1",
+                  "codigo": "2074",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"2.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.version-de-la-estructura-del-documento",
+          "numeros": [
+            2
+          ],
+          "dato": "Versión de la estructura del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:CustomizationID",
+              "tagUblOriginal": "/VoidedDocuments/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "1.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2072-1",
+                  "codigo": "2072",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"1.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 7
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.identificador-de-la-comunicacion",
+          "numeros": [
+            3
+          ],
+          "dato": "Identificador de la comunicación",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:ID",
+              "tagUblOriginal": "/VoidedDocuments/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..17",
+                "tipo": "an",
+                "max": 17
+              },
+              "formato": "RR-<Fecha>-#####",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2220-1",
+                  "codigo": "2220",
+                  "tipo": "ERR",
+                  "condicion": "El ID del nombre del archivo es diferente al Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 8
+                  }
+                },
+                {
+                  "id": "RR-2223-1",
+                  "codigo": "2223",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL ya ha sido presentado anteriormente",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 9
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.fecha-de-generacion-de-la-comunicacion",
+          "numeros": [
+            4
+          ],
+          "dato": "Fecha de generación de la comunicación",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:IssueDate",
+              "tagUblOriginal": "/VoidedDocuments/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2346-1",
+                  "codigo": "2346",
+                  "tipo": "ERR",
+                  "condicion": "La fecha del nombre del archivo es diferente al tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "RR-2301-1",
+                  "codigo": "2301",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor a la fecha de envío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 11
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.fecha-de-generacion-del-documento-dado-de-baja",
+          "numeros": [
+            5
+          ],
+          "dato": "Fecha de generación del documento dado de baja",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cbc:ReferenceDate",
+              "tagUblOriginal": "/VoidedDocuments/cbc:ReferenceDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2671-1",
+                  "codigo": "2671",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor a \"Fecha de generación de la comunicación\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 12
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.numero-de-ruc",
+          "numeros": [
+            7
+          ],
+          "dato": "Número de RUC",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cac:AccountingSupplierParty/cbc:CustomerAssignedAccountID",
+              "tagUblOriginal": "/VoidedDocuments/cac:AccountingSupplierParty/cbc:CustomerAssignedAccountID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-1034-1",
+                  "codigo": "1034",
+                  "tipo": "ERR",
+                  "condicion": "El RUC del nombre del archivo es diferente al Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 14
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/VoidedDocuments/cac:AccountingSupplierParty/cbc:AdditionalAccountID",
+              "tagUblOriginal": "/VoidedDocuments/cac:AccountingSupplierParty/cbc:AdditionalAccountID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 06)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2288-1",
+                  "codigo": "2288",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 15
+                  }
+                },
+                {
+                  "id": "RR-2287-1",
+                  "codigo": "2287",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de \"6\" (RUC)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 16
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.apellidos-y-nombres-o-denominacion-o-razon-social",
+          "numeros": [
+            8
+          ],
+          "dato": "Apellidos y nombres o denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/VoidedDocuments/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2229-1",
+                  "codigo": "2229",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 17
+                  }
+                },
+                {
+                  "id": "RR-2228-1",
+                  "codigo": "2228",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de 3 hasta 100 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 18
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos de Línea",
+      "campos": [
+        {
+          "id": "RR.numero-de-item",
+          "numeros": [
+            9
+          ],
+          "dato": "Número de ítem",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/cbc:LineID",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/cbc:LineID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..5",
+                "tipo": "n",
+                "max": 5
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2307-1",
+                  "codigo": "2307",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 20
+                  }
+                },
+                {
+                  "id": "RR-2305-1",
+                  "codigo": "2305",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es numérico positivo hasta 5 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 21
+                  }
+                },
+                {
+                  "id": "RR-2306-1",
+                  "codigo": "2306",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es menor a 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 22
+                  }
+                },
+                {
+                  "id": "RR-2752-1",
+                  "codigo": "2752",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /VoidedDocuments",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 23
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.tipo-de-documento",
+          "numeros": [
+            10
+          ],
+          "dato": "Tipo de Documento",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/cbc:DocumentTypeCode",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/cbc:DocumentTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 01)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2309-1",
+                  "codigo": "2309",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 24
+                  }
+                },
+                {
+                  "id": "RR-2308-1",
+                  "codigo": "2308",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"20\" y \"40\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 25
+                  }
+                },
+                {
+                  "id": "RR-2308-2",
+                  "codigo": "2308",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '20', '40' y '04'\nNo aplica para SEE-OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 26
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.serie-del-documento-dado-de-baja",
+          "numeros": [
+            11
+          ],
+          "dato": "Serie del documento dado de baja",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:DocumentSerialID",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:DocumentSerialID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2311-1",
+                  "codigo": "2311",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 27
+                  }
+                },
+                {
+                  "id": "RR-2674-1",
+                  "codigo": "2674",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es 20, el formato del Tag UBL es diferente a:\n- [R][A-Z0-9]{3}\n- [0-9]{1,4}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 28
+                  }
+                },
+                {
+                  "id": "RR-2675-1",
+                  "codigo": "2675",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es 40, el formato del Tag UBL es diferente a:\n- [P][A-Z0-9]{3}\n- [0-9]{1,4}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 29
+                  }
+                },
+                {
+                  "id": "RR-2345-1",
+                  "codigo": "2345",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Tipo de documento' es '04', el formato del Tag UBL es diferente a:\n- [L][A-Z0-9]{3}\n- [0-9]{1,4}\nNota: No aplica para SEE-OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 30
+                  }
+                },
+                {
+                  "id": "RR-2958-1",
+                  "codigo": "2958",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Tipo de documento' es '04' y la 'Serie del documento dado de baja' no inicia con número y la diferencia entre la fecha de recepción del resumen de reversión y la 'Fecha del CDR aceptado de la recepción del documento dado de baja' es mayor a 5 días\nNota: No aplica para SEE-OSE",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 31
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.numero-correlativo-del-documento-dado-de-baja",
+          "numeros": [
+            12
+          ],
+          "dato": "Número correlativo del documento dado de baja",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:DocumentNumberID",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:DocumentNumberID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..8",
+                "tipo": "n",
+                "max": 8
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2313-1",
+                  "codigo": "2313",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 32
+                  }
+                },
+                {
+                  "id": "RR-2312-1",
+                  "codigo": "2312",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es numérico de hasta 8 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 33
+                  }
+                },
+                {
+                  "id": "RR-2348-1",
+                  "codigo": "2348",
+                  "tipo": "ERR",
+                  "condicion": "El \"Tipo de documento\" concatenado con \"Serie del documento dado de baja\" concatenado con el Tag UBL se repite en el /VoidedDocuments",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 34
+                  }
+                },
+                {
+                  "id": "RR-2750-1",
+                  "codigo": "2750",
+                  "tipo": "ERR",
+                  "condicion": "El \"Tipo de documento\" concatenado con \"Serie del documento dado de baja\" concatenado con el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 35
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RR-2398-1",
+                  "codigo": "2398",
+                  "tipo": "ERR",
+                  "condicion": "El 'Tipo de documento' es '04' y 'Serie del documento dado de baja' concatenado con el Tag UBL se encuentra en el listado con estado '0'\nNota: No aplica para SEE-OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 36
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RR-2751-1",
+                  "codigo": "2751",
+                  "tipo": "ERR",
+                  "condicion": "El \"Tipo de documento\" concatenado con \"Serie del documento dado de baja\" concatenado con el Tag UBL se encuentra en el listado con estado 2",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 37
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RR-2471-1",
+                  "codigo": "2471",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Tipo de documento' es '04' y la 'Serie del documento dado de baja' concatenado con el Tag UBL tiene pagos registrados\nNota: No aplica para SEE-OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 38
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RR.motivo-de-baja",
+          "numeros": [
+            13
+          ],
+          "dato": "Motivo de baja",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:VoidReasonDescription",
+              "tagUblOriginal": "/VoidedDocuments/sac:VoidedDocumentsLine/sac:VoidReasonDescription",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RR-2315-1",
+                  "codigo": "2315",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 39
+                  }
+                },
+                {
+                  "id": "RR-4203-1",
+                  "codigo": "4203",
+                  "tipo": "OBS",
+                  "condicion": "La longitud del Tag UBL es menor de 3 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen de reversiones1_0",
+                    "fila": 40
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:reglas",
+  "title": "Reglas de validacion de un comprobante (una hoja del Excel)",
+  "description": "Jerarquia: secciones -> campos (N°, DATO) -> elementos (un tag UBL o atributo) -> reglas (una fila de VALIDACION). El mensaje de cada regla no se guarda: es la descripcion del codigo en codigos-retorno.json (en el Excel es un VLOOKUP).",
+  "type": "object",
+  "properties": {
+    "comprobante": { "$ref": "urn:reglas-sunat:comun#/$defs/claveComprobante" },
+    "hoja": { "type": "string" },
+    "secciones": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/seccion" }
+    }
+  },
+  "required": ["comprobante", "hoja", "secciones"],
+  "additionalProperties": false,
+  "$defs": {
+    "seccion": {
+      "type": "object",
+      "properties": {
+        "titulo": { "description": "Las subsecciones 'a) ...' llevan antepuesta su seccion: 'Padre / a) ...'", "type": "string" },
+        "campos": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/campo" } }
+      },
+      "required": ["titulo", "campos"],
+      "additionalProperties": false
+    },
+    "campo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "description": "Estable entre versiones: <PREFIJO>.<dato-normalizado>[-n]",
+          "type": "string",
+          "pattern": "^[A-Z]+\\.[a-z0-9-]+$"
+        },
+        "numeros": {
+          "description": "Columna N°. Una celda combinada puede agrupar varios (30 y 31)",
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1 }
+        },
+        "dato": { "type": "string" },
+        "nivel": { "enum": ["global", "item", null] },
+        "elementos": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/elemento" } }
+      },
+      "required": ["id", "numeros", "dato", "nivel", "elementos"],
+      "additionalProperties": false
+    },
+    "elemento": {
+      "type": "object",
+      "properties": {
+        "tagUbl": {
+          "description": "Ruta XPath completa, sin la descripcion entre parentesis; los atributos sueltos del Excel ('@currencyID') se resuelven contra el ultimo elemento",
+          "type": ["string", "null"]
+        },
+        "tagUblOriginal": { "description": "Texto de la celda TAG UBL", "type": ["string", "null"] },
+        "descripcionTag": { "description": "Texto entre parentesis que el Excel agrega al tag ('Numero de RUC')", "type": ["string", "null"] },
+        "condicion": { "description": "Condicion informatica: M = mandatorio, C = condicional, O = opcional", "enum": ["M", "C", "O", null] },
+        "tipoLongitud": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "properties": {
+                "texto": { "type": "string" },
+                "tipo": { "description": "an = alfanumerico, a = alfabetico, n = numerico", "enum": ["an", "a", "n"] },
+                "min": { "type": "integer" },
+                "max": { "type": "integer" },
+                "enteros": { "type": "integer" },
+                "decimales": { "type": "integer" }
+              },
+              "required": ["texto"],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "formato": { "type": ["string", "null"] },
+        "uso": { "description": "Uso del campo (cardinalidad): '1', '0..1', 'n'...", "type": ["string", "null"] },
+        "reglas": { "description": "Vacio cuando el Excel marca el elemento '<<SIN VALIDACION>>'", "type": "array", "items": { "$ref": "#/$defs/regla" } }
+      },
+      "required": ["tagUbl", "tagUblOriginal", "descripcionTag", "condicion", "tipoLongitud", "formato", "uso", "reglas"],
+      "additionalProperties": false
+    },
+    "regla": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "description": "Estable entre versiones: <PREFIJO>-<codigo>-<n>. n se asigna la primera vez y se conserva (SC = sin codigo)",
+          "type": "string",
+          "pattern": "^[A-Z]+-(\\d{4}|SC)-\\d+$"
+        },
+        "codigo": {
+          "oneOf": [{ "$ref": "urn:reglas-sunat:comun#/$defs/codigoRetorno" }, { "type": "null" }]
+        },
+        "tipo": {
+          "description": "Tipo de retorno vigente en esta version del Excel",
+          "oneOf": [{ "$ref": "urn:reglas-sunat:comun#/$defs/tipoRetorno" }, { "type": "null" }]
+        },
+        "tipoAnterior": {
+          "description": "Tipo tachado en la celda (p.ej. ~~OBSERV~~ ERROR): la regla cambio de tipo",
+          "$ref": "urn:reglas-sunat:comun#/$defs/tipoRetorno"
+        },
+        "severidadPorFecha": {
+          "description": "Derivado: tramos de tipo segun la fecha de emision. La fecha sale del Control de Cambios (fuente)",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "desde": { "oneOf": [{ "$ref": "urn:reglas-sunat:comun#/$defs/fecha" }, { "type": "null" }] },
+              "tipo": { "$ref": "urn:reglas-sunat:comun#/$defs/tipoRetorno" },
+              "fuente": { "description": "id de control-cambios.json", "type": "string" },
+              "fechasEnFuente": {
+                "description": "Todas las fechas de vigencia de la fuente cuando hay mas de una (se usa la ultima)",
+                "type": "array",
+                "items": { "$ref": "urn:reglas-sunat:comun#/$defs/fecha" }
+              }
+            },
+            "required": ["desde", "tipo"],
+            "additionalProperties": false
+          }
+        },
+        "condicion": { "description": "Texto vigente de VALIDACION / CONDICION (sin las partes tachadas)", "type": "string" },
+        "condicionEliminada": { "description": "Partes tachadas del texto (fragmentos separados por ' … ')", "type": "string" },
+        "estado": { "description": "eliminada = texto o codigo tachado en el Excel", "enum": ["vigente", "eliminada"] },
+        "resaltada": {
+          "description": "La celda tiene color de cambio. Si es nueva o modificada se determina comparando versiones",
+          "type": "boolean"
+        },
+        "aplicaOse": { "description": "Derivado: false si el texto dice 'Validacion no aplica para OSE'", "type": "boolean" },
+        "listados": { "type": "array", "items": { "$ref": "urn:reglas-sunat:comun#/$defs/claveListado" } },
+        "catalogos": { "type": "array", "items": { "$ref": "urn:reglas-sunat:comun#/$defs/numeroCatalogo" } },
+        "parametros": { "type": "array", "items": { "$ref": "urn:reglas-sunat:comun#/$defs/codigoParametro" } },
+        "listadosOriginal": { "description": "Texto de la columna LISTADOS", "type": "string" },
+        "origen": { "$ref": "urn:reglas-sunat:comun#/$defs/origen" }
+      },
+      "required": ["id", "codigo", "tipo", "condicion", "estado", "resaltada", "aplicaOse", "listados", "catalogos", "parametros", "origen"],
+      "additionalProperties": false
+    }
+  }
+}

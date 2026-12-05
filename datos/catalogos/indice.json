@@ -1,0 +1,367 @@
+{
+  "catalogos": [
+    {
+      "numero": "01",
+      "nombre": "Código de tipo de documento",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/01.json",
+      "cantidad": 41
+    },
+    {
+      "numero": "02",
+      "nombre": "Código de tipo de monedas",
+      "estado": "vigente",
+      "fuente": "externa",
+      "archivo": "catalogos/02.json",
+      "cantidad": 178
+    },
+    {
+      "numero": "03",
+      "nombre": "Código de tipo de unidad de medida comercial",
+      "estado": "vigente",
+      "fuente": "externa",
+      "archivo": "catalogos/03.json",
+      "cantidad": 2117
+    },
+    {
+      "numero": "04",
+      "nombre": "Código de país",
+      "estado": "vigente",
+      "fuente": "externa",
+      "archivo": "catalogos/04.json",
+      "cantidad": 249
+    },
+    {
+      "numero": "05",
+      "nombre": "Código de tipos de tributos y otros conceptos",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/05.json",
+      "cantidad": 10
+    },
+    {
+      "numero": "06",
+      "nombre": "Código de tipo de documento de identidad",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/06.json",
+      "cantidad": 13
+    },
+    {
+      "numero": "07",
+      "nombre": "Código de tipo de afectación del IGV",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/07.json",
+      "cantidad": 19
+    },
+    {
+      "numero": "08",
+      "nombre": "Código de tipos de sistema de cálculo del ISC",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/08.json",
+      "cantidad": 3
+    },
+    {
+      "numero": "09",
+      "nombre": "Códigos de tipo de nota de crédito electrónica",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/09.json",
+      "cantidad": 13
+    },
+    {
+      "numero": "10",
+      "nombre": "Códigos de tipo de nota de débito electrónica",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/10.json",
+      "cantidad": 6
+    },
+    {
+      "numero": "11",
+      "nombre": "Códigos de tipo de valor de venta (Resumen diario de boletas y notas)",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/11.json",
+      "cantidad": 9
+    },
+    {
+      "numero": "12",
+      "nombre": "Código de documentos relacionados tributarios",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/12.json",
+      "cantidad": 11
+    },
+    {
+      "numero": "13",
+      "nombre": "Código de ubicación geográfica (UBIGEO)",
+      "estado": "vigente",
+      "fuente": "externa",
+      "archivo": "catalogos/13.json",
+      "cantidad": 2104
+    },
+    {
+      "numero": "14",
+      "nombre": "Código de otros conceptos tributarios",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/14.json",
+      "cantidad": 12
+    },
+    {
+      "numero": "15",
+      "nombre": "Códigos de elementos adicionales en la factura y boleta electrónica",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/15.json",
+      "cantidad": 45
+    },
+    {
+      "numero": "16",
+      "nombre": "Código de tipo de precio de venta unitario",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/16.json",
+      "cantidad": 3
+    },
+    {
+      "numero": "17",
+      "nombre": "Código de tipo de operación",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/17.json",
+      "cantidad": 20
+    },
+    {
+      "numero": "18",
+      "nombre": "Código de modalidad de transporte",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/18.json",
+      "cantidad": 2
+    },
+    {
+      "numero": "19",
+      "nombre": "Código de estado del ítem (resumen diario)",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/19.json",
+      "cantidad": 3
+    },
+    {
+      "numero": "20",
+      "nombre": "Código de motivo de traslado",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/20.json",
+      "cantidad": 13
+    },
+    {
+      "numero": "21",
+      "nombre": "Código de documentos relacionados (sólo guía de remisión electrónica)",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/21.json",
+      "cantidad": 6
+    },
+    {
+      "numero": "22",
+      "nombre": "Código de regimen de percepciones",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/22.json",
+      "cantidad": 3
+    },
+    {
+      "numero": "23",
+      "nombre": "Código de regimen de retenciones",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/23.json",
+      "cantidad": 2
+    },
+    {
+      "numero": "24",
+      "nombre": "Código de tarifa de servicios públicos",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/24.json",
+      "cantidad": 49
+    },
+    {
+      "numero": "25",
+      "nombre": "Código de producto SUNAT",
+      "estado": "vigente",
+      "fuente": "externa",
+      "archivo": "catalogos/25.json",
+      "cantidad": 53316
+    },
+    {
+      "numero": "25.1",
+      "nombre": "Código de producto SUNAT",
+      "estado": "eliminado",
+      "fuente": "excel",
+      "archivo": "catalogos/25.1.json",
+      "cantidad": 62,
+      "padre": "25"
+    },
+    {
+      "numero": "25.2",
+      "nombre": "Código de producto SUNAT",
+      "estado": "eliminado",
+      "fuente": "excel",
+      "archivo": "catalogos/25.2.json",
+      "cantidad": 15,
+      "padre": "25"
+    },
+    {
+      "numero": "25.3",
+      "nombre": "Código de producto SUNAT",
+      "estado": "eliminado",
+      "fuente": "excel",
+      "archivo": "catalogos/25.3.json",
+      "cantidad": 14,
+      "padre": "25"
+    },
+    {
+      "numero": "26",
+      "nombre": "Tipo de préstamo (créditos hipotecarios)",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/26.json",
+      "cantidad": 3
+    },
+    {
+      "numero": "27",
+      "nombre": "Indicador de primera vivienda",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/27.json",
+      "cantidad": 4
+    },
+    {
+      "numero": "51",
+      "nombre": "Código de tipo de operación",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/51.json",
+      "cantidad": 31
+    },
+    {
+      "numero": "52",
+      "nombre": "Códigos de leyendas",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/52.json",
+      "cantidad": 15
+    },
+    {
+      "numero": "53",
+      "nombre": "Códigos de cargos, descuentos y otras deducciones",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/53.json",
+      "cantidad": 22
+    },
+    {
+      "numero": "54",
+      "nombre": "Códigos de bienes y servicios sujetos a detracciones",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/54.json",
+      "cantidad": 44
+    },
+    {
+      "numero": "55",
+      "nombre": "Código de identificación del concepto tributario",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/55.json",
+      "cantidad": 115
+    },
+    {
+      "numero": "56",
+      "nombre": "Código de tipo de servicio público",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/56.json",
+      "cantidad": 7
+    },
+    {
+      "numero": "57",
+      "nombre": "Código de tipo de servicio públicos - telecomunicaciones",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/57.json",
+      "cantidad": 4
+    },
+    {
+      "numero": "58",
+      "nombre": "Código de tipo de medidor (recibo de luz)",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/58.json",
+      "cantidad": 2
+    },
+    {
+      "numero": "59",
+      "nombre": "Medios de Pago",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/59.json",
+      "cantidad": 22
+    },
+    {
+      "numero": "60",
+      "nombre": "Código de tipo de dirección",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/60.json",
+      "cantidad": 5
+    },
+    {
+      "numero": "61",
+      "nombre": "Documentos relacionados al transporte de mercancías",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/61.json",
+      "cantidad": 26
+    },
+    {
+      "numero": "62",
+      "nombre": "Bienes normalizados",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/62.json",
+      "cantidad": 52
+    },
+    {
+      "numero": "63",
+      "nombre": "Puertos del Perú",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/63.json",
+      "cantidad": 21
+    },
+    {
+      "numero": "64",
+      "nombre": "Aeropuertos del Perú",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/64.json",
+      "cantidad": 31
+    },
+    {
+      "numero": "65",
+      "nombre": "Código de unidades de medida (para uso solo para la GRE en DAM o DS)",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/65.json",
+      "cantidad": 93
+    }
+  ]
+}

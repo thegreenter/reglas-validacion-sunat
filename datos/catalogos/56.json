@@ -1,0 +1,64 @@
+{
+  "numero": "56",
+  "nombre": "Código de tipo de servicio público",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 782
+  },
+  "entradas": [
+    {
+      "codigo": "1",
+      "descripcion": "Energía eléctrica",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2",
+      "descripcion": "Agua",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3",
+      "descripcion": "Cable",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4",
+      "descripcion": "Internet",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5",
+      "descripcion": "Otros servicios regulados por OSIPTEL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6",
+      "descripcion": "Gas natural",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7",
+      "descripcion": "Telefonía",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

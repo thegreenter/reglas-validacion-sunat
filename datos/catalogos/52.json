@@ -1,0 +1,112 @@
+{
+  "numero": "52",
+  "nombre": "Códigos de leyendas",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 568
+  },
+  "entradas": [
+    {
+      "codigo": "1000",
+      "descripcion": "Monto en Letras",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1002",
+      "descripcion": "Leyenda \"TRANSFERENCIA GRATUITA DE UN BIEN Y/O SERVICIO PRESTADO GRATUITAMENTE\"",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2000",
+      "descripcion": "Leyenda “COMPROBANTE DE PERCEPCIÓN”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2001",
+      "descripcion": "Leyenda “BIENES TRANSFERIDOS EN LA AMAZONÍA REGIÓN SELVA PARA SER CONSUMIDOS EN LA MISMA\"",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2002",
+      "descripcion": "Leyenda “SERVICIOS PRESTADOS EN LA AMAZONÍA REGIÓN SELVA PARA SER CONSUMIDOS EN LA MISMA”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2003",
+      "descripcion": "Leyenda “CONTRATOS DE CONSTRUCCIÓN EJECUTADOS EN LA AMAZONÍA REGIÓN SELVA”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2004",
+      "descripcion": "Leyenda “Agencia de Viaje - Paquete turístico”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2005",
+      "descripcion": "Leyenda “Venta realizada por emisor itinerante”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2006",
+      "descripcion": "Leyenda \"Operación sujeta a detracción\"",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2007",
+      "descripcion": "Leyenda \"Operación sujeta al IVAP\"",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2008",
+      "descripcion": "Leyenda: “VENTA EXONERADA DEL IGV-ISC-IPM. PROHIBIDA LA VENTA FUERA DE LA ZONA COMERCIAL DE TACNA”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2009",
+      "descripcion": "Leyenda: “PRIMERA VENTA DE MERCANCÍA IDENTIFICABLE ENTRE USUARIOS DE LA ZONA COMERCIAL”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2010",
+      "descripcion": "Restitucion Simplificado de Derechos Arancelarios",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2011",
+      "descripcion": "Leyenda “EXPORTACION DE SERVICIOS - DECRETO LEGISLATIVO Nº 919”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2012",
+      "descripcion": "Observaciones relacionadas con el traslado de mercaderías",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

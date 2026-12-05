@@ -1,0 +1,52 @@
+{
+  "numero": "60",
+  "nombre": "Código de tipo de dirección",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 834
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Punto de venta",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Producción",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Extracción",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Explotación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Otros",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

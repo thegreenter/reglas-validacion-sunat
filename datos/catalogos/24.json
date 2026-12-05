@@ -1,0 +1,369 @@
+{
+  "numero": "24",
+  "nombre": "Código de tarifa de servicios públicos",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código de tarifa"
+    },
+    {
+      "clave": "tarifa",
+      "titulo": "Código"
+    },
+    {
+      "clave": "servicioAplicable",
+      "titulo": "Servicio aplicable"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 344
+  },
+  "entradas": [
+    {
+      "codigo": "L001",
+      "tarifa": "AT2",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L002",
+      "tarifa": "MT2",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L003",
+      "tarifa": "MT3",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L004",
+      "tarifa": "MT4",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L005",
+      "tarifa": "BT2",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L006",
+      "tarifa": "BT3",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L007",
+      "tarifa": "BT4",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L008",
+      "tarifa": "BT5A",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L009",
+      "tarifa": "BT5B",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L010",
+      "tarifa": "BT6",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L011",
+      "tarifa": "BT5C-AP",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L012",
+      "tarifa": "BT5D",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L013",
+      "tarifa": "BT5E",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L014",
+      "tarifa": "BT7",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L015",
+      "tarifa": "BT8",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L016",
+      "tarifa": "BT5C",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L017",
+      "tarifa": "MT2L",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L018",
+      "tarifa": "MT2L_1 a MT2L21",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L019",
+      "tarifa": "MT2A a MT2Z",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L020",
+      "tarifa": "AT1",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L021",
+      "tarifa": "MT1",
+      "servicioAplicable": "LUZ",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "A011",
+      "tarifa": "COMERCIAL",
+      "servicioAplicable": "AGUA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "A012",
+      "tarifa": "INDUSTRIAL",
+      "servicioAplicable": "AGUA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "A013",
+      "tarifa": "ESTATAL",
+      "servicioAplicable": "AGUA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "A014",
+      "tarifa": "DOMÉSTICO",
+      "servicioAplicable": "AGUA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "A015",
+      "tarifa": "SOCIAL",
+      "servicioAplicable": "AGUA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "A016",
+      "tarifa": "MULTIFAMILIAR INDIVIDUALIZADO",
+      "servicioAplicable": "AGUA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "A017",
+      "tarifa": "MULTIFAMILIAR NO INDIVIDUALIZADO",
+      "servicioAplicable": "AGUA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G001",
+      "tarifa": "CAT – A1",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G002",
+      "tarifa": "CAT – A2",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G003",
+      "tarifa": "CAT – B",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G004",
+      "tarifa": "CAT - C",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G005",
+      "tarifa": "CAT – D",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G006",
+      "tarifa": "CAT – E",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G007",
+      "tarifa": "CAT – GE",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G008",
+      "tarifa": "CAT – IP",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G009",
+      "tarifa": "CAT – GNV",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G010",
+      "tarifa": "CAT - A",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G011",
+      "tarifa": "CAT - B1",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G012",
+      "tarifa": "CAT - B2",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G013",
+      "tarifa": "CAT - PESCA",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G014",
+      "tarifa": "CAT - TIPO I",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G015",
+      "tarifa": "CAT - TIPO II-A",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G016",
+      "tarifa": "CAT - TIPO II-B",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G017",
+      "tarifa": "CAT - TIPO III",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G018",
+      "tarifa": "CAT - TIPO IV",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G019",
+      "tarifa": "CAT - TIPO V",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G020",
+      "tarifa": "CAT - TIPO VI",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "G021",
+      "tarifa": "CAT - TIPO VII",
+      "servicioAplicable": "GAS",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

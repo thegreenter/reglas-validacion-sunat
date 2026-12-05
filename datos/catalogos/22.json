@@ -1,0 +1,47 @@
+{
+  "numero": "22",
+  "nombre": "Código de regimen de percepciones",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    },
+    {
+      "clave": "porcentaje",
+      "titulo": "Porcentaje %"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 329
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Percepción Venta Interna",
+      "porcentaje": "2",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Percepción a la adquisición de combustible",
+      "porcentaje": "1",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Percepción realizada al agente de percepción con tasa especial",
+      "porcentaje": "0.5",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

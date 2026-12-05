@@ -1,0 +1,3910 @@
+{
+  "comprobante": "dae-adquirente",
+  "hoja": "DAE-Adquirente2_0",
+  "secciones": [
+    {
+      "titulo": "Fecha de emisión y Mecanismo de seguridad",
+      "campos": [
+        {
+          "id": "DAEADQ.fecha-de-emision",
+          "numeros": [
+            1
+          ],
+          "dato": "Fecha de emisión",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:IssueDate",
+              "tagUblOriginal": "/Invoice/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2108-1",
+                  "codigo": "2108",
+                  "tipo": "ERR",
+                  "condicion": "Si serie del documento no inicia con número:\nLa diferencia entre la fecha de recepción del XML y el valor del Tag UBL es mayor al plazo máximo vigente.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 4
+                  }
+                },
+                {
+                  "id": "DAEADQ-2329-1",
+                  "codigo": "2329",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor a dos días de la fecha de envío del comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 5
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del documento autorizado - Adquirente en los sistemas de pago con tarjetas crédito y débito",
+      "campos": [
+        {
+          "id": "DAEADQ.version-del-ubl",
+          "numeros": [
+            3
+          ],
+          "dato": "Versión del UBL",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:UBLVersionID",
+              "tagUblOriginal": "/Invoice/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "\"2.1\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2075-1",
+                  "codigo": "2075",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 8
+                  }
+                },
+                {
+                  "id": "DAEADQ-2074-1",
+                  "codigo": "2074",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '2.1'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 9
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.version-de-la-estructura-del-documento",
+          "numeros": [
+            4
+          ],
+          "dato": "Versión de la estructura del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:CustomizationID",
+              "tagUblOriginal": "/Invoice/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "\"2.0\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2073-1",
+                  "codigo": "2073",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "DAEADQ-2072-1",
+                  "codigo": "2072",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '2.0'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 11
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:CustomizationID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4256-1",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 12
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.numeracion-conformada-por-serie-y-numero-correlativo",
+          "numeros": [
+            5
+          ],
+          "dato": "Numeración, conformada por serie y número correlativo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:ID",
+              "tagUblOriginal": "/Invoice/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-1035-1",
+                  "codigo": "1035",
+                  "tipo": "ERR",
+                  "condicion": "El número de serie del Tag UBL es diferente al número de serie del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 13
+                  }
+                },
+                {
+                  "id": "DAEADQ-1036-1",
+                  "codigo": "1036",
+                  "tipo": "ERR",
+                  "condicion": "El número de comprobante del Tag UBL es diferente al número de comprobante del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 14
+                  }
+                },
+                {
+                  "id": "DAEADQ-1001-1",
+                  "codigo": "1001",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL no tiene el formato:\n- [F][A-Z0-9]{3}-[0-9]{1,8}\n- [0-9]{4}-[0-9]{1,8}\n\nNota: En el caso de serie numérica, no se permite la serie cero y tampoco el correlativo cero",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 15
+                  }
+                },
+                {
+                  "id": "DAEADQ-1033-1",
+                  "codigo": "1033",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie no empieza con número, el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 1",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 16
+                  },
+                  "listadosOriginal": "Comprobantes de pago electrónico"
+                },
+                {
+                  "id": "DAEADQ-1032-1",
+                  "codigo": "1032",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 2\n\nSi la serie NO empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 0 o 2",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 17
+                  },
+                  "condicionEliminada": "El valor del Tag UBL se encuentra en el listado con indicador de estado igual a 0 o 2",
+                  "listadosOriginal": "Comprobantes de pago electrónico"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.hora-de-emision",
+          "numeros": [
+            6
+          ],
+          "dato": "Hora de emisión",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:IssueTime",
+              "tagUblOriginal": "/Invoice/cbc:IssueTime",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an8",
+                "tipo": "an",
+                "max": 8,
+                "min": 8
+              },
+              "formato": "hh:mm:ss",
+              "uso": null,
+              "reglas": []
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.tipo-de-documento-autorizado",
+          "numeros": [
+            7
+          ],
+          "dato": "Tipo de documento autorizado",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode",
+              "tagUblOriginal": "/Invoice/cbc:InvoiceTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "\"30\"\n\"42\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-1004-1",
+                  "codigo": "1004",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 19
+                  }
+                },
+                {
+                  "id": "DAEADQ-1003-1",
+                  "codigo": "1003",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '30' y '42'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 20
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.periodo-de-abono-fecha-desde",
+          "numeros": [
+            8
+          ],
+          "dato": "Periodo de abono: Fecha desde",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoicePeriod/cbc:StartDate",
+              "tagUblOriginal": "/Invoice/cac:InvoicePeriod/cbc:StartDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2472-1",
+                  "codigo": "2472",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 21
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.periodo-de-abono-fecha-hasta",
+          "numeros": [
+            9
+          ],
+          "dato": "Periodo de abono: Fecha hasta",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoicePeriod/cbc:EndDate",
+              "tagUblOriginal": "/Invoice/cac:InvoicePeriod/cbc:EndDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2473-1",
+                  "codigo": "2473",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 22
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.tipo-de-canal-facturado-fisico-virtual",
+          "numeros": [
+            10
+          ],
+          "dato": "Tipo de canal facturado (fisico/virtual)",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode/@listID",
+              "tagUblOriginal": "/Invoice/cbc:InvoiceTypeCode@listID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "\"01\" : Físico\n\"02\" : Virtual",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2474-1",
+                  "codigo": "2474",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 23
+                  }
+                },
+                {
+                  "id": "DAEADQ-2475-1",
+                  "codigo": "2475",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '01' y '02'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 24
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del Adquirente en los sistemas de pago con tarjeta crédito y débito",
+      "campos": [
+        {
+          "id": "DAEADQ.numero-de-ruc",
+          "numeros": [
+            11
+          ],
+          "dato": "Número de RUC",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID (Número de RUC)",
+              "descripcionTag": "Número de RUC",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-3089-1",
+                  "codigo": "3089",
+                  "tipo": "ERR",
+                  "condicion": "Existe más de un Tag UBL cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 26
+                  }
+                },
+                {
+                  "id": "DAEADQ-1034-1",
+                  "codigo": "1034",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al RUC del nombre del XML",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 27
+                  }
+                },
+                {
+                  "id": "DAEADQ-2010-1",
+                  "codigo": "2010",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL tiene un ind_estado diferente '00' en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 28
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DAEADQ-2011-1",
+                  "codigo": "2011",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL tiene un ind_condicion igual a '12' en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 29
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DAEADQ-1086-1",
+                  "codigo": "1086",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se encuentra en el listado de Sujetos sin capacidad operativa (ind_padron igual a \"02\") y \"Fecha de emisión\" del comprobante comprendida en el rango de vigencia",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "padrones-con-vigencia"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 30
+                  },
+                  "listadosOriginal": "Padrones con vigencia"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID@schemeID (Tipo de documento de identidad)",
+              "descripcionTag": "Tipo de documento de identidad",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"6\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-1008-1",
+                  "codigo": "1008",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 31
+                  }
+                },
+                {
+                  "id": "DAEADQ-1007-1",
+                  "codigo": "1007",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '6'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 32
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.apellidos-y-nombres-denominacion-o-razon-social",
+          "numeros": [
+            12
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-1037-1",
+                  "codigo": "1037",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 33
+                  }
+                },
+                {
+                  "id": "DAEADQ-4338-1",
+                  "codigo": "4338",
+                  "tipo": "OBS",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 34
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del Establecimiento afiliado (receptor)",
+      "campos": [
+        {
+          "id": "DAEADQ.numero-de-documento-de-identidad-del-receptor",
+          "numeros": [
+            13
+          ],
+          "dato": "Numero de documento de identidad del receptor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID (Número de documento)",
+              "descripcionTag": "Número de documento",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-3090-1",
+                  "codigo": "3090",
+                  "tipo": "ERR",
+                  "condicion": "Existe más de un Tag UBL en el XML cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 36
+                  }
+                },
+                {
+                  "id": "DAEADQ-2014-1",
+                  "codigo": "2014",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 37
+                  }
+                },
+                {
+                  "id": "DAEADQ-2017-1",
+                  "codigo": "2017",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Tipo de documento de identidad del adquiriente' es '6', el formato del Tag UBL es diferente a numérico de 11 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 38
+                  }
+                },
+                {
+                  "id": "DAEADQ-1083-1",
+                  "codigo": "1083",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Tipo de documento de identidad del adquiriente' es 6, el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 39
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DAEADQ-4013-1",
+                  "codigo": "4013",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Tipo de documento de identidad del adquiriente' es '6', el valor del Tag UBL tiene un ind_estado diferente a '00' en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 40
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DAEADQ-4014-1",
+                  "codigo": "4014",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Tipo de documento de identidad del adquiriente' es 6, el valor del Tag UBL tiene un ind_condicion igual a '12' en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 41
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DAEADQ-4207-1",
+                  "codigo": "4207",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Tipo de documento de identidad del adquiriente' es '1', el formato del Tag UBL es diferente a numérico de 8 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 42
+                  }
+                },
+                {
+                  "id": "DAEADQ-4208-1",
+                  "codigo": "4208",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Tipo de documento de identidad del adquiriente' es '4' o '7' o '0' o 'A' o 'B' o 'C' o 'D' o 'E', el formato del Tag UBL es diferente a alfanumérico de hasta 15 caracteres (se considera cualquier carácter, no permite 'whitespace character': espacio, salto de línea, fin de línea, tab, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 43
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID@schemeID (Tipo de documento de identidad)",
+              "descripcionTag": "Tipo de documento de identidad",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo No. 06)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2015-1",
+                  "codigo": "2015",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 44
+                  }
+                },
+                {
+                  "id": "DAEADQ-2800-1",
+                  "codigo": "2800",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "06"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 45
+                  },
+                  "listadosOriginal": "Catálogo\n(006)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.apellidos-y-nombres-denominacion-o-razon-social-del",
+          "numeros": [
+            14
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social del adquirente o usuario",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2021-1",
+                  "codigo": "2021",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 46
+                  }
+                },
+                {
+                  "id": "DAEADQ-2022-1",
+                  "codigo": "2022",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 47
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.nombre-comercial",
+          "numeros": [
+            15
+          ],
+          "dato": "Nombre Comercial",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyName/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyName/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4099-1",
+                  "codigo": "4099",
+                  "tipo": "OBS",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 48
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.direccion-del-adquiriente-o-usuario",
+          "numeros": [
+            16
+          ],
+          "dato": "Dirección del adquiriente o usuario",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:AddressLine/cbc:Line",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:AddressLine/cbc:Line (Dirección completa y detallada)",
+              "descripcionTag": "Dirección completa y detallada",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..200",
+                "tipo": "an",
+                "max": 200
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CitySubdivisionName",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CitySubdivisionName (Urbanización)",
+              "descripcionTag": "Urbanización",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..25",
+                "tipo": "an",
+                "max": 25
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CityName",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CityName (Provincia)",
+              "descripcionTag": "Provincia",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:ID (Código de ubigeo)",
+              "descripcionTag": "Código de ubigeo",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an6",
+                "tipo": "an",
+                "max": 6,
+                "min": 6
+              },
+              "formato": "(Catálogo No. 13)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4231-1",
+                  "codigo": "4231",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL debe estar en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "13"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 52
+                  },
+                  "listadosOriginal": "Catálogo\n(013)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:INEI\"",
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Ubigeos\"",
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CountrySubentity",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CountrySubentity (Departamento)",
+              "descripcionTag": "Departamento",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:District",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:District (Distrito)",
+              "descripcionTag": "Distrito",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode (Código de país)",
+              "descripcionTag": "Código de país",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo No. 04)",
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode/@listID",
+              "tagUblOriginal": "@listID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"ISO 3166-1\"",
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode/@listAgencyName",
+              "tagUblOriginal": "@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "'\"United Nations Economic Commission for Europe\"",
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode/@listName",
+              "tagUblOriginal": "@listName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Country\"",
+              "uso": null,
+              "reglas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Entidades financieras - Resumen de comisiones y gastos de emisores de las tarjetas",
+      "campos": [
+        {
+          "id": "DAEADQ.numero-de-orden",
+          "numeros": [
+            17
+          ],
+          "dato": "Número de orden",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..3",
+                "tipo": "n",
+                "max": 3
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2023-1",
+                  "codigo": "2023",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de numérico de hasta 3 dígitos, o es igual cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 62
+                  }
+                },
+                {
+                  "id": "DAEADQ-2752-1",
+                  "codigo": "2752",
+                  "tipo": "ERR",
+                  "condicion": "Existe otro ítem (cac:InvoiceLine) con el mismo valor del Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 63
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.indicador-de-tipo-de-comision",
+          "numeros": [
+            18
+          ],
+          "dato": "Indicador de tipo de comisión",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:SellersItemIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:SellersItemIdentification/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"1\"\n(Bancos emisores)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2476-1",
+                  "codigo": "2476",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 64
+                  }
+                },
+                {
+                  "id": "DAEADQ-2477-1",
+                  "codigo": "2477",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '1' y '2'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 65
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.indicador-de-institucion-financiera",
+          "numeros": [
+            19
+          ],
+          "dato": "Indicador de institución financiera",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:SellersItemIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:SellersItemIdentification/cbc:ID@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"1\" Emisor Local\n\"2\" Emisor Foráneo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2478-1",
+                  "codigo": "2478",
+                  "tipo": "ERR",
+                  "condicion": "Si el indicador de tipo de comisión es igual a '1' y el atributo no existe",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 66
+                  }
+                },
+                {
+                  "id": "DAEADQ-2479-1",
+                  "codigo": "2479",
+                  "tipo": "ERR",
+                  "condicion": "Si el indicador de tipo de comisión es igual a '1' y el valor del atributo es diferente de '1' y '2'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 67
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.total-comisiones",
+          "numeros": [
+            20
+          ],
+          "dato": "Total comisiones",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2370-1",
+                  "codigo": "2370",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 68
+                  }
+                },
+                {
+                  "id": "DAEADQ-4354-1",
+                  "codigo": "4354",
+                  "tipo": "OBS",
+                  "condicion": "El valor del Tag UBL es diferente de la sumatoria de 'Comisión del banco emisor' del detalle por banco emisor (/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cbc:LineExtensionAmount), con una tolerancia de + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 69
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-1",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 70
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.total-igv",
+          "numeros": [
+            21
+          ],
+          "dato": "Total IGV",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cbc:TaxAmount (Total IGV)",
+              "descripcionTag": "Total IGV",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-3021-1",
+                  "codigo": "3021",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales (se permite valor cero)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 71
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubTotal/cbc:TaxAmount (Total IGV)",
+              "descripcionTag": "Total IGV",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2033-1",
+                  "codigo": "2033",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 72
+                  }
+                },
+                {
+                  "id": "DAEADQ-4360-1",
+                  "codigo": "4360",
+                  "tipo": "OBS",
+                  "condicion": "El valor del Tag UBL es diferente de la sumatoria de los 'Monto de IGV' del detalle por banco emisor (/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount) con 'Código de tributo' igual a '1000', con una tolerancia de + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 73
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubTotal/cbc:TaxAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-2",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 74
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID (Código de tributo IGV)",
+              "descripcionTag": "Código de tributo IGV",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "\"1000\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2037-1",
+                  "codigo": "2037",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 75
+                  }
+                },
+                {
+                  "id": "DAEADQ-2036-1",
+                  "codigo": "2036",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '1000'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 76
+                  }
+                },
+                {
+                  "id": "DAEADQ-3067-1",
+                  "codigo": "3067",
+                  "tipo": "ERR",
+                  "condicion": "Existe en el ítem otro tag cac:TaxSubtotal con el mismo de código de tributo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 77
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Codigo de tributos\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4255-1",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, el valor ingresado es diferente a 'Codigo de tributos'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 78
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4256-2",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 79
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeURI",
+              "tagUblOriginal": "@schemeURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4257-1",
+                  "codigo": "4257",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 80
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.importe-total",
+          "numeros": [
+            22
+          ],
+          "dato": "Importe total",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:ItemPriceExtension/cbc:Amount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:ItemPriceExtension/cbc:Amount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2480-1",
+                  "codigo": "2480",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL /cac:InvoiceLine/cac:ItemPriceExtension",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 81
+                  }
+                },
+                {
+                  "id": "DAEADQ-2481-1",
+                  "codigo": "2481",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 82
+                  }
+                },
+                {
+                  "id": "DAEADQ-4348-1",
+                  "codigo": "4348",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente de la sumatoria del 'Total comisiones' más el 'Total del IGV' de corresponder, con una tolerancia + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 83
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:ItemPriceExtension/cbc:Amount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-3",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 84
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Entidades financieras - Detalle por banco emisor",
+      "campos": [
+        {
+          "id": "DAEADQ.numero-de-orden-2",
+          "numeros": [
+            23
+          ],
+          "dato": "Número de orden",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..3",
+                "tipo": "n",
+                "max": 3
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4364-1",
+                  "codigo": "4364",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Indicador de institución financiera' es igual a '1' (Emisor local) y no existe al menos un tag /cac:SubInvoiceLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 86
+                  }
+                },
+                {
+                  "id": "DAEADQ-2023-2",
+                  "codigo": "2023",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de numérico de hasta 3 dígitos, o es igual cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 87
+                  }
+                },
+                {
+                  "id": "DAEADQ-2752-2",
+                  "codigo": "2752",
+                  "tipo": "ERR",
+                  "condicion": "Existe otro subítem (cac:InvoiceLine/cac:SubInvoiceLine) con el mismo valor del Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 88
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.ruc-banco-emisor-de-la-tarjeta",
+          "numeros": [
+            24
+          ],
+          "dato": "RUC Banco emisor de la tarjeta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID (Número de RUC)",
+              "descripcionTag": "Número de RUC",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2484-1",
+                  "codigo": "2484",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Indicador de institución financiera' es igual a '1' (Emisor local) y el tag UBL no existe",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 89
+                  }
+                },
+                {
+                  "id": "DAEADQ-2605-1",
+                  "codigo": "2605",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Tipo de documento de identidad del emisor' es '6', el valor del tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 90
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID@schemeID (Tipo de documento de identidad)",
+              "descripcionTag": "Tipo de documento de identidad",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"6\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2516-1",
+                  "codigo": "2516",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Indicador de institución financiera' es igual a '1' (Emisor local) y el tag UBL no existe",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 91
+                  }
+                },
+                {
+                  "id": "DAEADQ-2485-1",
+                  "codigo": "2485",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Indicador de institución financiera' es igual a '1' (Emisor local) y el valor del tag UBL es diferente de '6'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 92
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.nombre-banco-emisor-de-la-tarjeta",
+          "numeros": [
+            25
+          ],
+          "dato": "Nombre Banco emisor de la tarjeta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:OriginatorParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:OriginatorParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:Item/cbc:Description",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:Item/cbc:Description",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4350-1",
+                  "codigo": "4350",
+                  "tipo": "OBS",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 94
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.comision-del-banco-emisor",
+          "numeros": [
+            26
+          ],
+          "dato": "Comisión del banco emisor",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cbc:LineExtensionAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cbc:LineExtensionAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2486-1",
+                  "codigo": "2486",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales (se permite valor cero)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 95
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.tipo-de-moneda-de-la-comision",
+          "numeros": [
+            27
+          ],
+          "dato": "Tipo de moneda de la comisión",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cbc:LineExtensionAmount/@currencyID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cbc:LineExtensionAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-4",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 96
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.monto-de-igv",
+          "numeros": [
+            28
+          ],
+          "dato": "Monto de IGV",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cbc:TaxAmount (Monto de IGV)",
+              "descripcionTag": "Monto de IGV",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2497-1",
+                  "codigo": "2497",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 97
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cbc:TaxAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-5",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 98
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount (Base imponible de IGV)",
+              "descripcionTag": "Base imponible de IGV",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2590-1",
+                  "codigo": "2590",
+                  "tipo": "ERR",
+                  "condicion": "Si el tag existe, el formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 99
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-6",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 100
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount (Monto de IGV)",
+              "descripcionTag": "Monto de IGV",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2033-2",
+                  "codigo": "2033",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales (se permite valor cero)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 101
+                  }
+                },
+                {
+                  "id": "DAEADQ-4365-1",
+                  "codigo": "4365",
+                  "tipo": "OBS",
+                  "condicion": "Si el valor del tag es mayor a cero y es diferente del resultado de multiplicar la 'Base Imponible de IGV' por la tasa vigente del IGV a la fecha de emisión, con una tolerancia + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 102
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-7",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 103
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID (Código de tributo IGV)",
+              "descripcionTag": "Código de tributo IGV",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "\"1000\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2037-2",
+                  "codigo": "2037",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 104
+                  }
+                },
+                {
+                  "id": "DAEADQ-2036-2",
+                  "codigo": "2036",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '1000'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 105
+                  }
+                },
+                {
+                  "id": "DAEADQ-3067-2",
+                  "codigo": "3067",
+                  "tipo": "ERR",
+                  "condicion": "Existe otro tag cac:TaxSubtotal con el mismo código de tributo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 106
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Codigo de tributos\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4255-2",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Codigo de tributos'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 107
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4256-3",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 108
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeURI",
+              "tagUblOriginal": "@schemeURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4257-2",
+                  "codigo": "4257",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 109
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.importe-total-entidad-emisor",
+          "numeros": [
+            29
+          ],
+          "dato": "Importe total Entidad Emisor",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:ItemPriceExtension/cbc:Amount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:ItemPriceExtension/cbc:Amount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2482-1",
+                  "codigo": "2482",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Indicador de institución financiera' es igual a '1' (Banco local) y no existe el Tag UBL cac:InvoiceLine/cac:SubInvoiceLine/cac:ItemPriceExtension",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 110
+                  }
+                },
+                {
+                  "id": "DAEADQ-2483-1",
+                  "codigo": "2483",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales (se permite valor cero)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 111
+                  }
+                },
+                {
+                  "id": "DAEADQ-4349-1",
+                  "codigo": "4349",
+                  "tipo": "OBS",
+                  "condicion": "Si el tag existe, el valor del Tag UBL es diferente de la sumatoria de 'Comisión del banco emisor' (cbc:LineExtensionAmount) más 'Monto del IGV' (cbc:TaxAmount), con una tolerancia de +- 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 112
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:SubInvoiceLine/cac:ItemPriceExtension/cbc:Amount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-8",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 113
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Adquirente en los sistemas de pago - Resumen de comisiones y gastos",
+      "campos": [
+        {
+          "id": "DAEADQ.numero-de-orden-del-item",
+          "numeros": [
+            30
+          ],
+          "dato": "Número de orden del Ítem",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..3",
+                "tipo": "n",
+                "max": 3
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2023-3",
+                  "codigo": "2023",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de numérico de hasta 3 dígitos, o es igual cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 115
+                  }
+                },
+                {
+                  "id": "DAEADQ-2752-3",
+                  "codigo": "2752",
+                  "tipo": "ERR",
+                  "condicion": "Existe otro ítem (cac:InvoiceLine) con el mismo valor del Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 116
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.monto-de-la-comision",
+          "numeros": [
+            31
+          ],
+          "dato": "Monto de la Comisión",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2370-2",
+                  "codigo": "2370",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales (se permite valor cero)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 117
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.tipo-de-moneda-de-la-comision-2",
+          "numeros": [
+            32
+          ],
+          "dato": "Tipo de moneda de la comisión",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount/@currencyID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-9",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 118
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.indicador-de-tipo-de-comision-2",
+          "numeros": [
+            33
+          ],
+          "dato": "Indicador de tipo de comisión",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:SellersItemIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:SellersItemIdentification/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"2\"\n(Operador de tarjeta)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2476-2",
+                  "codigo": "2476",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 119
+                  }
+                },
+                {
+                  "id": "DAEADQ-2477-2",
+                  "codigo": "2477",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '1' y '2'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 120
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.otros-abonos-otros-cargos-descuentos",
+          "numeros": [
+            34
+          ],
+          "dato": "Otros Abonos\nOtros Cargos/descuentos",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:ID (Descripción de abono, cargo/descuento)",
+              "descripcionTag": "Descripción de abono, cargo/descuento",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": []
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:ChargeIndicator",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:ChargeIndicator (Indicador de cargo/descuento)",
+              "descripcionTag": "Indicador de cargo/descuento",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..5",
+                "tipo": "an",
+                "max": 5
+              },
+              "formato": "\"true\" / \"false\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-3114-1",
+                  "codigo": "3114",
+                  "tipo": "ERR",
+                  "condicion": "Si valor del tag es diferente de 'true' para 'Código de motivo de cargo' igual a '47' y '48'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 122
+                  }
+                },
+                {
+                  "id": "DAEADQ-3114-2",
+                  "codigo": "3114",
+                  "tipo": "ERR",
+                  "condicion": "Si valor del tag es diferente 'false' para 'Código de motivo de descuento' igual a '00' y '01'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 123
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:AllowanceChargeReasonCode",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:AllowanceChargeReasonCode (Código de cargo/descuento)",
+              "descripcionTag": "Código de cargo/descuento",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo No. 53)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-3073-1",
+                  "codigo": "3073",
+                  "tipo": "ERR",
+                  "condicion": "Si existe 'Indicador de cargo/descuento', y no existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 124
+                  }
+                },
+                {
+                  "id": "DAEADQ-4268-1",
+                  "codigo": "4268",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es distinto a '00', '01', '47' y '48'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "53"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 125
+                  },
+                  "listadosOriginal": "Catálogo\n(053)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:AllowanceChargeReasonCode/@listAgencyName",
+              "tagUblOriginal": "@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4251-1",
+                  "codigo": "4251",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 126
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:AllowanceChargeReasonCode/@listName",
+              "tagUblOriginal": "@listName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Cargo/descuento\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4252-1",
+                  "codigo": "4252",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, el valor ingresado es diferente a 'Cargo/descuento'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 127
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:AllowanceChargeReasonCode/@listURI",
+              "tagUblOriginal": "@listURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo53\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4253-1",
+                  "codigo": "4253",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo53'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 128
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:Amount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:Amount (Monto de cargo/descuento)",
+              "descripcionTag": "Monto de cargo/descuento",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2955-1",
+                  "codigo": "2955",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 129
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Allowancecharge/cbc:Amount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-10",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 130
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.total-de-igv",
+          "numeros": [
+            35
+          ],
+          "dato": "Total de IGV",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cbc:TaxAmount (Total IGV)",
+              "descripcionTag": "Total IGV",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-3195-1",
+                  "codigo": "3195",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Indicador de tipo de comisión' es igual a '2' y no existe el tag cac:InvoiceLine/cac:TaxTotal",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 131
+                  }
+                },
+                {
+                  "id": "DAEADQ-3026-1",
+                  "codigo": "3026",
+                  "tipo": "ERR",
+                  "condicion": "Existe más de un tag cac:TaxTotal en el ítem",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 132
+                  }
+                },
+                {
+                  "id": "DAEADQ-3021-2",
+                  "codigo": "3021",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 133
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cbc:TaxAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-11",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 134
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount (Base imponible de IGV)",
+              "descripcionTag": "Base imponible de IGV",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-3031-1",
+                  "codigo": "3031",
+                  "tipo": "ERR",
+                  "condicion": "Si el tag existe, el formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 135
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-12",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 136
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubTotal/cbc:TaxAmount (Total IGV)",
+              "descripcionTag": "Total IGV",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2033-3",
+                  "codigo": "2033",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 137
+                  }
+                },
+                {
+                  "id": "DAEADQ-4360-2",
+                  "codigo": "4360",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente del resultado de multiplicar la 'Base Imponible de IGV' por la tasa vigente del IGV a la fecha de emisión, con una tolerancia + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 138
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubTotal/cbc:TaxAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-13",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 139
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID (Código de tributo IGV)",
+              "descripcionTag": "Código de tributo IGV",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "\"1000\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2042-1",
+                  "codigo": "2042",
+                  "tipo": "ERR",
+                  "condicion": "No existe en la línea un tag cac:TaxTotal/cac:TaxSubtotal con cac:TaxCategory/cac:TaxScheme/cbc:ID igual a '1000'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 140
+                  }
+                },
+                {
+                  "id": "DAEADQ-2037-3",
+                  "codigo": "2037",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 141
+                  }
+                },
+                {
+                  "id": "DAEADQ-2036-3",
+                  "codigo": "2036",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '1000'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 142
+                  }
+                },
+                {
+                  "id": "DAEADQ-3067-3",
+                  "codigo": "3067",
+                  "tipo": "ERR",
+                  "condicion": "Existe en el ítem otro tag cac:TaxSubtotal con el mismo de código de tributo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 143
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Codigo de tributos\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4255-3",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Codigo de tributos'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 144
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4256-4",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 145
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeURI",
+              "tagUblOriginal": "@schemeURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-4257-3",
+                  "codigo": "4257",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 146
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.importe-total-2",
+          "numeros": [
+            36
+          ],
+          "dato": "Importe total",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:ItemPriceExtension/cbc:Amount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:ItemPriceExtension/cbc:Amount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2480-2",
+                  "codigo": "2480",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL /cac:InvoiceLine/cac:ItemPriceExtension",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 147
+                  }
+                },
+                {
+                  "id": "DAEADQ-2481-2",
+                  "codigo": "2481",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 148
+                  }
+                },
+                {
+                  "id": "DAEADQ-4348-2",
+                  "codigo": "4348",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag diferente de la sumatoria de 'Monto de la comisión' más el 'Total del IGV' más 'Otros Abonos' más 'Otros cargos' menos 'Otros descuentos' de corresponder, con una tolerancia + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 149
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:ItemPriceExtension/cbc:Amount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-14",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 150
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Importes Totales del Documento Electrónico Autorizado",
+      "campos": [
+        {
+          "id": "DAEADQ.importe-total-procesado-en-el-periodo",
+          "numeros": [
+            37
+          ],
+          "dato": "Importe total procesado en el periodo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:LegalMonetaryTotal/cbc:LineExtensionAmount",
+              "tagUblOriginal": "/Invoice/cac:LegalMonetaryTotal/cbc:LineExtensionAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2487-1",
+                  "codigo": "2487",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 152
+                  }
+                },
+                {
+                  "id": "DAEADQ-2488-1",
+                  "codigo": "2488",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 153
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:LegalMonetaryTotal/cbc:LineExtensionAmount/@currencyID",
+              "tagUblOriginal": "/Invoice/cac:LegalMonetaryTotal/cbc:LineExtensionAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-3088-1",
+                  "codigo": "3088",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 154
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAEADQ.monto-abonado-en-el-periodo-facturado",
+          "numeros": [
+            38
+          ],
+          "dato": "Monto abonado en el periodo facturado",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount",
+              "tagUblOriginal": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2062-1",
+                  "codigo": "2062",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales (se permite valor cero)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 155
+                  }
+                },
+                {
+                  "id": "DAEADQ-4363-1",
+                  "codigo": "4363",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente del siguiente cálculo:\n'Importe total procesado en el periodo'\nmenos\n'Importe Total' de Entidades financieras - Resumen de comisiones y gastos de emisores de las tarjetas de bancos locales\nmenos\n'Importe Total' de Entidades financieras - Resumen de comisiones y gastos de emisores de las tarjetas de bancos foraneos\nmenos 'Importe Total' de Adquirente en los sistemas de pago - Resumen de comisiones y gastos\ncon una tolerancia de + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 156
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount/@currencyID",
+              "tagUblOriginal": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo No. 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAEADQ-2337-15",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Importe total procesado en el periodo'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-Adquirente2_0",
+                    "fila": 157
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

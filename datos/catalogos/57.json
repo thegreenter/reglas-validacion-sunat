@@ -1,0 +1,46 @@
+{
+  "numero": "57",
+  "nombre": "Código de tipo de servicio públicos - telecomunicaciones",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 793
+  },
+  "entradas": [
+    {
+      "codigo": "1",
+      "descripcion": "Servicios Portadores",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2",
+      "descripcion": "Teleservicios o Servicios Finales",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3",
+      "descripcion": "Servicios de Difusión",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4",
+      "descripcion": "Servicios de valor añadido",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

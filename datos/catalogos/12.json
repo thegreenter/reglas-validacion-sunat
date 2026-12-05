@@ -1,0 +1,88 @@
+{
+  "numero": "12",
+  "nombre": "Código de documentos relacionados tributarios",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 172
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Factura – emitida para corregir error en el RUC",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Factura – emitida por anticipos",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Boleta de Venta – emitida por anticipos",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Ticket de Salida - ENAPU",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Código SCOP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "06",
+      "descripcion": "Factura electrónica remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "07",
+      "descripcion": "Guia de remisión remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "08",
+      "descripcion": "Declaración de salida del depósito franco",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "09",
+      "descripcion": "Declaración simplificada de importación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "10",
+      "descripcion": "Liquidación de compra - emitida por anticipos",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "99",
+      "descripcion": "Otros",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

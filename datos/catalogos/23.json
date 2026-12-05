@@ -1,0 +1,34 @@
+{
+  "numero": "23",
+  "nombre": "Código de regimen de retenciones",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 337
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Tasa 3%",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Tasa 6%",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

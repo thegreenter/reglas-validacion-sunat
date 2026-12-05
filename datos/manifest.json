@@ -1,0 +1,36 @@
+{
+  "version": "2026.08.26",
+  "publicacionSunat": "2026-08-26",
+  "fuente": {
+    "archivo": "fuente/excel/Reglasdevalidacion-26.08.2026.xlsx",
+    "sha256": "cb5e871cfe3b81abea7faf25b156e5d35b21e8c4837979350919926612da73b6"
+  },
+  "extractor": "0.1.0",
+  "hojasExtraidas": [
+    "Boleta2_0",
+    "CDR-OSE-Comprobante",
+    "CDR-OSE-Resumen",
+    "Comunicación de Baja1_0",
+    "DAE-Adquirente2_0",
+    "DAE-Operador2_0",
+    "DAE-SEAE",
+    "DOAE-Atribución",
+    "Factura2_0",
+    "Firma",
+    "General",
+    "LiquidacionCompra2_0",
+    "NotaCredito2_0",
+    "NotaDebito2_0",
+    "Percepciones1_0",
+    "Resumen Diario1_1",
+    "Resumen de reversiones1_0",
+    "Retenciones1_0"
+  ],
+  "conteos": {
+    "reglas": 3977,
+    "codigosRetorno": 2077,
+    "catalogos": 45,
+    "listados": 11,
+    "cambios": 562
+  }
+}

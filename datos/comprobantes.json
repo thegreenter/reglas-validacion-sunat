@@ -1,0 +1,190 @@
+{
+  "comprobantes": [
+    {
+      "clave": "general",
+      "hoja": "General",
+      "prefijo": "GEN",
+      "tipoDocumento": null,
+      "versionEstructura": null,
+      "versionUbl": null,
+      "elementoRaiz": null,
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "firma",
+      "hoja": "Firma",
+      "prefijo": "FIRMA",
+      "tipoDocumento": null,
+      "versionEstructura": null,
+      "versionUbl": null,
+      "elementoRaiz": "Invoice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "retencion",
+      "hoja": "Retenciones1_0",
+      "prefijo": "RET",
+      "tipoDocumento": "20",
+      "versionEstructura": "1.0",
+      "versionUbl": "2.0",
+      "elementoRaiz": "Retention",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "percepcion",
+      "hoja": "Percepciones1_0",
+      "prefijo": "PER",
+      "tipoDocumento": "40",
+      "versionEstructura": "1.0",
+      "versionUbl": "2.0",
+      "elementoRaiz": "Perception",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "comunicacion-baja",
+      "hoja": "Comunicación de Baja1_0",
+      "prefijo": "RA",
+      "tipoDocumento": null,
+      "versionEstructura": "1.0",
+      "versionUbl": "2.0",
+      "elementoRaiz": "VoidedDocuments",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "resumen-diario",
+      "hoja": "Resumen Diario1_1",
+      "prefijo": "RC",
+      "tipoDocumento": null,
+      "versionEstructura": "1.1",
+      "versionUbl": "2.0",
+      "elementoRaiz": "SummaryDocuments",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "resumen-reversiones",
+      "hoja": "Resumen de reversiones1_0",
+      "prefijo": "RR",
+      "tipoDocumento": null,
+      "versionEstructura": "1.0",
+      "versionUbl": "2.0",
+      "elementoRaiz": "VoidedDocuments",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "factura",
+      "hoja": "Factura2_0",
+      "prefijo": "FAC",
+      "tipoDocumento": "01",
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "Invoice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "boleta",
+      "hoja": "Boleta2_0",
+      "prefijo": "BOL",
+      "tipoDocumento": "03",
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "Invoice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "nota-credito",
+      "hoja": "NotaCredito2_0",
+      "prefijo": "NC",
+      "tipoDocumento": "07",
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "CreditNote",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "nota-debito",
+      "hoja": "NotaDebito2_0",
+      "prefijo": "ND",
+      "tipoDocumento": "08",
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "DebitNote",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "liquidacion-compra",
+      "hoja": "LiquidacionCompra2_0",
+      "prefijo": "LIQ",
+      "tipoDocumento": "04",
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "SelfBilledInvoice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "dae-adquirente",
+      "hoja": "DAE-Adquirente2_0",
+      "prefijo": "DAEADQ",
+      "tipoDocumento": null,
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "Invoice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "dae-operador",
+      "hoja": "DAE-Operador2_0",
+      "prefijo": "DAEOP",
+      "tipoDocumento": null,
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "Invoice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "dae-seae",
+      "hoja": "DAE-SEAE",
+      "prefijo": "DAESEAE",
+      "tipoDocumento": null,
+      "versionEstructura": null,
+      "versionUbl": "2.1",
+      "elementoRaiz": "Invoice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "doae-atribucion",
+      "hoja": "DOAE-Atribución",
+      "prefijo": "DOAE",
+      "tipoDocumento": null,
+      "versionEstructura": null,
+      "versionUbl": "2.1",
+      "elementoRaiz": "Invoice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "cdr-ose-resumen",
+      "hoja": "CDR-OSE-Resumen",
+      "prefijo": "CDRRES",
+      "tipoDocumento": null,
+      "versionEstructura": null,
+      "versionUbl": "2.1",
+      "elementoRaiz": "ApplicationResponse",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "cdr-ose-comprobante",
+      "hoja": "CDR-OSE-Comprobante",
+      "prefijo": "CDRCPE",
+      "tipoDocumento": null,
+      "versionEstructura": null,
+      "versionUbl": "2.1",
+      "elementoRaiz": "ApplicationResponse",
+      "reglasExtraidas": true
+    }
+  ],
+  "clavesAdicionales": [
+    "guia-remision",
+    "servicios-publicos",
+    "catalogos",
+    "varios"
+  ]
+}

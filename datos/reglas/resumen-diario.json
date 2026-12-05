@@ -1,0 +1,4136 @@
+{
+  "comprobante": "resumen-diario",
+  "hoja": "Resumen Diario1_1",
+  "secciones": [
+    {
+      "titulo": "",
+      "campos": [
+        {
+          "id": "RC.campo",
+          "numeros": [],
+          "dato": "",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": null,
+              "tagUblOriginal": null,
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-0127-1",
+                  "codigo": "0127",
+                  "tipo": "ERR",
+                  "condicion": "El ticket no existe",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 4
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del resumen diario",
+      "campos": [
+        {
+          "id": "RC.version-del-ubl-utilizado-para-establecer-el-formato-xml",
+          "numeros": [
+            1
+          ],
+          "dato": "Versión del UBL utilizado para establecer el formato XML",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/cbc:UBLVersionID",
+              "tagUblOriginal": "/SummaryDocuments/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "\"2.0\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2075-1",
+                  "codigo": "2075",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 6
+                  }
+                },
+                {
+                  "id": "RC-2074-1",
+                  "codigo": "2074",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de \"2.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 7
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.version-de-la-estructura-del-documento",
+          "numeros": [
+            2
+          ],
+          "dato": "Versión de la estructura del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/cbc:CustomizationID",
+              "tagUblOriginal": "/SummaryDocuments/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "\"1.1\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2072-1",
+                  "codigo": "2072",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de \"1.1\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 8
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.identificador-del-resumen",
+          "numeros": [
+            3
+          ],
+          "dato": "Identificador del resumen",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/cbc:ID",
+              "tagUblOriginal": "/SummaryDocuments/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..17",
+                "tipo": "an",
+                "max": 17
+              },
+              "formato": "[R][C]-[0-9]{8}-[0-9]{1,5}",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2220-1",
+                  "codigo": "2220",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al nombre del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 9
+                  }
+                },
+                {
+                  "id": "RC-2223-1",
+                  "codigo": "2223",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL ya ha sido presentado anteriormente",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 10
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.fecha-de-generacion-del-resumen",
+          "numeros": [
+            4
+          ],
+          "dato": "Fecha de generación del resumen",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/cbc:IssueDate",
+              "tagUblOriginal": "/SummaryDocuments/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2346-1",
+                  "codigo": "2346",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a la fecha del nombre del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "RC-2236-1",
+                  "codigo": "2236",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor que el día de hoy",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 12
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.fecha-de-emision-de-los-documentos",
+          "numeros": [
+            5
+          ],
+          "dato": "Fecha de emisión de los documentos",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/cbc:ReferenceDate",
+              "tagUblOriginal": "/SummaryDocuments/cbc:ReferenceDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2671-1",
+                  "codigo": "2671",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor a la \"Fecha de generación del resumen\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 13
+                  }
+                },
+                {
+                  "id": "RC-4443-1",
+                  "codigo": "4443",
+                  "tipo": "OBS",
+                  "condicion": "El valor del Tag UBL es mayor a 7 días desde la fecha de recepción del resumen",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 14
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.numero-de-ruc",
+          "numeros": [],
+          "dato": "Número de RUC",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/cac:AccountingSupplierParty/cbc:CustomerAssignedAccountID",
+              "tagUblOriginal": "/SummaryDocuments/cac:AccountingSupplierParty/cbc:CustomerAssignedAccountID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-1034-1",
+                  "codigo": "1034",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío o el valor del Tagl UBL es diferente al RUC del nombre del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 17
+                  }
+                },
+                {
+                  "id": "RC-1078-1",
+                  "codigo": "1078",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se encuentra en el padrón de obligados a emitir a través de SEE-OSE\nValidación no aplica para OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": false,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 18
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/cac:AccountingSupplierParty/cbc:AdditionalAccountID",
+              "tagUblOriginal": "/SummaryDocuments/cac:AccountingSupplierParty/cbc:AdditionalAccountID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 06)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2219-1",
+                  "codigo": "2219",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 19
+                  }
+                },
+                {
+                  "id": "RC-2218-1",
+                  "codigo": "2218",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a 6 (RUC)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 20
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.apellidos-y-nombres-o-denominacion-o-razon-social",
+          "numeros": [],
+          "dato": "Apellidos y nombres o denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/SummaryDocuments/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2229-1",
+                  "codigo": "2229",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 21
+                  }
+                },
+                {
+                  "id": "RC-2228-1",
+                  "codigo": "2228",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de 3 hasta 100 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 22
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Linea de documento",
+      "campos": [
+        {
+          "id": "RC.numero-de-fila",
+          "numeros": [
+            8
+          ],
+          "dato": "Número de fila",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cbc:LineID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cbc:LineID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..5",
+                "tipo": "n",
+                "max": 5
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2238-1",
+                  "codigo": "2238",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es numérico hasta 5 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 24
+                  }
+                },
+                {
+                  "id": "RC-2239-1",
+                  "codigo": "2239",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es menor a 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 25
+                  }
+                },
+                {
+                  "id": "RC-2752-1",
+                  "codigo": "2752",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL no puede repetirse en /SummaryDocuments",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 26
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.serie-y-numero-de-correlativo-del-documento",
+          "numeros": [],
+          "dato": "Serie y número de correlativo del documento",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cbc:ID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an…13"
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2512-1",
+                  "codigo": "2512",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 28
+                  }
+                },
+                {
+                  "id": "RC-2513-1",
+                  "codigo": "2513",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es 03, 07 o 08, el formato del Tag UBL es diferente:\n- ([B][A-Z0-9]{3})-(?!0+$)([0-9]{1,8})\n- [0-9]{1,4}-[0-9]{1,8}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 29
+                  }
+                },
+                {
+                  "id": "RC-2663-1",
+                  "codigo": "2663",
+                  "tipo": "ERR",
+                  "condicion": "Si el comprobante no existe en el listado y el 'Código de operacion del ítem' es '2' o '3'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 30
+                  },
+                  "listadosOriginal": "Comprobantes de pagos electrónicos"
+                },
+                {
+                  "id": "RC-4204-1",
+                  "codigo": "4204",
+                  "tipo": "OBS",
+                  "condicion": "Si \"Tipo de documento\" es 03, 07 o 08 y la serie empieza con número, el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-contingencia"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 31
+                  },
+                  "listadosOriginal": "Autorizaciones de comprobantes contingencia"
+                },
+                {
+                  "id": "RC-3207-1",
+                  "codigo": "3207",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es 03, 07 o 08 y la serie empieza con número, el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-fisicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 32
+                  },
+                  "listadosOriginal": "Autorizaciones de comprobantes físicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.tipo-de-comprobante",
+          "numeros": [],
+          "dato": "Tipo de Comprobante",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cbc:DocumentTypeCode",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cbc:DocumentTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 01)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2242-1",
+                  "codigo": "2242",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 33
+                  }
+                },
+                {
+                  "id": "RC-2241-1",
+                  "codigo": "2241",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a 03, 07, 08",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 34
+                  }
+                },
+                {
+                  "id": "RC-2987-1",
+                  "codigo": "2987",
+                  "tipo": "ERR",
+                  "condicion": "Si el comprobante existe en el listado:\nel comprobante tiene el estado igual a (0 ó 2)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 35
+                  },
+                  "listadosOriginal": "Comprobantes de pago electrónico"
+                },
+                {
+                  "id": "RC-2282-1",
+                  "codigo": "2282",
+                  "tipo": "ERR",
+                  "condicion": "Si el comprobante existe en el listado y el 'Código de operación del ítem' es '1'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 36
+                  },
+                  "listadosOriginal": "Comprobantes de pago electrónico"
+                },
+                {
+                  "id": "RC-2957-1",
+                  "codigo": "2957",
+                  "tipo": "ERR",
+                  "condicion": "Si la 'Serie del documento' no inicia con número y el 'Código de operación del ítem' es igual a '3':\nLa diferencia entre la fecha de recepción del resumen y la 'Fecha de emisión de los documentos' es mayor 7 días",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 37
+                  },
+                  "listadosOriginal": "Comprobantes de pago electrónico"
+                },
+                {
+                  "id": "RC-3094-1",
+                  "codigo": "3094",
+                  "tipo": "ERR",
+                  "condicion": "El 'Tipo de Comprobante', 'Serie y número de correlativo del documento' y 'Código de operación del ítem' se repite en otra línea /SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 38
+                  }
+                },
+                {
+                  "id": "RC-3095-1",
+                  "codigo": "3095",
+                  "tipo": "ERR",
+                  "condicion": "El comprobante es adicionado y modificado en el mismo envio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 39
+                  }
+                },
+                {
+                  "id": "RC-3096-1",
+                  "codigo": "3096",
+                  "tipo": "ERR",
+                  "condicion": "El comprobante es modificado y anulado en el mismo envio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 40
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.adquirente-o-usuario",
+          "numeros": [
+            10
+          ],
+          "dato": "Adquirente o usuario",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2514-1",
+                  "codigo": "2514",
+                  "tipo": "ERR",
+                  "condicion": "Si el campo 'Importe total de la venta' es mayor a 700 nuevos soles y no existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 41
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.numero-de-documento-de-identidad",
+          "numeros": [],
+          "dato": "Número de documento de Identidad",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty/cbc:CustomerAssignedAccountID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty/cbc:CustomerAssignedAccountID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an20",
+                "tipo": "an",
+                "max": 20,
+                "min": 20
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2014-1",
+                  "codigo": "2014",
+                  "tipo": "ERR",
+                  "condicion": "Si existe tag de \"Adquiriente o usuario\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 42
+                  }
+                },
+                {
+                  "id": "RC-2017-1",
+                  "codigo": "2017",
+                  "tipo": "ERR",
+                  "condicion": "Si existe tag de \"Adquiriente o usuario\" y \"Tipo de documento de identidad del adquiriente\" es \"6\", el formato del Tag UBL es diferente a numérico de 11 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 43
+                  }
+                },
+                {
+                  "id": "RC-4207-1",
+                  "codigo": "4207",
+                  "tipo": "OBS",
+                  "condicion": "Si existe tag de \"Adquiriente o usuario\" y \"Tipo de documento de identidad del adquiriente\" es \"1\", el formato del Tag UBL es diferente a numérico de 8 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 44
+                  }
+                },
+                {
+                  "id": "RC-4208-1",
+                  "codigo": "4208",
+                  "tipo": "OBS",
+                  "condicion": "Si existe tag de \"Adquiriente o usuario\" y \"Tipo de documento del adquiriente o usuario\" es \"4\" o \"7\" o \"0\" o \"A\" o \"B\" o \"C\" o \"D\" o \"E\" o \"F\" o \"G\", el formato del Tag UBL es diferente a alfanumérico de hasta 20 caracteres (se considera cualquier carácter, no permite 'whitespace character': espacio, salto de línea, fin de línea, tab, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 45
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.tipo-de-documento-de-identidad",
+          "numeros": [],
+          "dato": "Tipo de documento de Identidad",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty/cbc:AdditionalAccountID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty/cbc:AdditionalAccountID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2015-1",
+                  "codigo": "2015",
+                  "tipo": "ERR",
+                  "condicion": "Si existe tag de \"Adquiriente o usuario\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 46
+                  }
+                },
+                {
+                  "id": "RC-2016-1",
+                  "codigo": "2016",
+                  "tipo": "ERR",
+                  "condicion": "Si existe tag de \"Adquiriente o usuario\", el valor del Tag UBL es diferente al listado y guión (-)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "006"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 47
+                  },
+                  "listadosOriginal": "Parámetros (006)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.apellidos-y-nombres-denominacion-o-razon-social-del",
+          "numeros": [],
+          "dato": "Apellidos y nombres, denominación o razón social del adquiriente o usuario",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2022-1",
+                  "codigo": "2022",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el tag, el formato del Tag UBL es diferente a alfanumérico de 3 hasta 250 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.). No se permiten solo espacios en blanco.",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 48
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.comprobante-de-referencia",
+          "numeros": [
+            11
+          ],
+          "dato": "Comprobante de referencia",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:BillingReference",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:BillingReference",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2582-1",
+                  "codigo": "2582",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el nodo y el tipo de comprobante es diferente de '07' y '08'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 49
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.serie-y-numero-de-documento-de-la-boleta-de-venta-que",
+          "numeros": [],
+          "dato": "Serie y número de documento de la boleta de venta que modifica",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:BillingReference/cac:InvoiceDocumentReference/cbc:ID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:BillingReference/cac:InvoiceDocumentReference/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an…13"
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2524-1",
+                  "codigo": "2524",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es '07' o '08' y 'Tipo de operación' es diferente de '3', el Tag UBL es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 50
+                  }
+                },
+                {
+                  "id": "RC-2920-1",
+                  "codigo": "2920",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento que modifica\" es '12', '16' o '55' y 'Tipo de operación' es diferente de '3', el formato del Tag UBL es diferente a:\n- [a-zA-Z0-9-]{1,20}-[a-zA-Z0-9-]{1,20}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 51
+                  }
+                },
+                {
+                  "id": "RC-2920-2",
+                  "codigo": "2920",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento que modifica\" es '03' y 'Tipo de operación' es diferente de '3', el formato del Tag UBL es diferente a:\n- ([B][A-Z0-9]{3})-(?!0+$)([0-9]{1,8})\n- (EB01)-[0-9]{1,8}\n- [0-9]{1,4}-[0-9]{1,8}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 52
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.tipo-de-documento-que-modifica",
+          "numeros": [],
+          "dato": "Tipo de documento que modifica",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:BillingReference/cac:InvoiceDocumentReference/cbc:DocumentTypeCode",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:BillingReference/cac:InvoiceDocumentReference/cbc:DocumentTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 01)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2583-1",
+                  "codigo": "2583",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es '07' o '08' y 'Tipo de operación' es diferente de '3', no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 53
+                  }
+                },
+                {
+                  "id": "RC-2513-2",
+                  "codigo": "2513",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento\" es '07' o '08' y 'Tipo de operación' es diferente de '3', el valor del Tag UBL es diferente a '03', '12', '16' y '55'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 54
+                  }
+                },
+                {
+                  "id": "RC-2988-1",
+                  "codigo": "2988",
+                  "tipo": "OBS",
+                  "condicion": "Si \"Tipo de documento que modifica\" es \"03\" y \"Serie del documento que modifica\" empieza con número, el comprobante de referencia UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-fisicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 55
+                  },
+                  "listadosOriginal": "Autorizaciones de comprobantes físicos"
+                },
+                {
+                  "id": "RC-2989-1",
+                  "codigo": "2989",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo del documento del documento que modifica\" es \"03\" y \"Serie del documento que modifica\" empieza con B, el comprobante de referencia no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 56
+                  },
+                  "listadosOriginal": "Comprobantes de pago electrónico"
+                },
+                {
+                  "id": "RC-2990-1",
+                  "codigo": "2990",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo del documento del documento que modifica\" es \"03\" y \"Serie del documento que modifica\" empieza con B, el comprobante de referencia se encuentra en el listado con estado \"Anulado\" o \"Rechazado\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 57
+                  },
+                  "listadosOriginal": "Comprobantes de pago electrónico"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.informacion-de-percepcion",
+          "numeros": [
+            12
+          ],
+          "dato": "Informacion de percepcion",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2986-1",
+                  "codigo": "2986",
+                  "tipo": "ERR",
+                  "condicion": "Si existe nodo y el tipo de comprobante no es boleta (diferente de 03) o es una operación de modificación (cac:Status/cbc:ConditionCode = 2)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 58
+                  }
+                },
+                {
+                  "id": "RC-2605-1",
+                  "codigo": "2605",
+                  "tipo": "ERR",
+                  "condicion": "Si existe informacion de percepcion y \"Tipo de documento de identidad del adquiriente\" es 6 y el \"Numero de documento de identidad del adquiriente\" no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 59
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "RC-4089-1",
+                  "codigo": "4089",
+                  "tipo": "OBS",
+                  "condicion": "Si existe informacion de percepcion y existe ind_padron = \"03\" en el listado para el \"Número de documento de identidad del adquiriente\" de la misma línea (/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty/cbc:CustomerAssignedAccountID)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 60
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "RC-4090-1",
+                  "codigo": "4090",
+                  "tipo": "OBS",
+                  "condicion": "Si existe informacion de percepcion y existe ind_padron = \"04\" en el listado para el \"Número de documento de identidad del adquiriente\" de la misma línea (/SummaryDocuments/sac:SummaryDocumentsLine/cac:AccountingCustomerParty/cbc:CustomerAssignedAccountID)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 61
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "RC-4086-1",
+                  "codigo": "4086",
+                  "tipo": "OBS",
+                  "condicion": "Si existe informacion de percepcion, y existe ind_padron = \"02\" en el listado para el \"Número de documento de identidad del adquiriente\" de la misma línea, y existe ind_padron = \"02\" en el listado para el \"Número de RUC\" del emisor",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 62
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.regimen-de-percepcion",
+          "numeros": [],
+          "dato": "Regimen de percepción",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/sac:SUNATPerceptionSystemCode",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/sac:SUNATPerceptionSystemCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n2",
+                "tipo": "n",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 22)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2517-1",
+                  "codigo": "2517",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "019"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 63
+                  },
+                  "listadosOriginal": "Parámetros (019)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.tasa-de-la-percepcion",
+          "numeros": [],
+          "dato": "Tasa de la percepción",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/sac:SUNATPerceptionPercent",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/sac:SUNATPerceptionPercent",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,3)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2891-1",
+                  "codigo": "2891",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a la tasa del listado para el \"Regimen de percepción\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "019"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 64
+                  },
+                  "listadosOriginal": "Parámetros (019)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.monto-de-la-percepcion",
+          "numeros": [],
+          "dato": "Monto de la percepción",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/cbc:TotalInvoiceAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/cbc:TotalInvoiceAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2893-1",
+                  "codigo": "2893",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a númerico de 12 enteros y 2 decimales",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 65
+                  }
+                },
+                {
+                  "id": "RC-2893-2",
+                  "codigo": "2893",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es menor o igual a cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 66
+                  }
+                },
+                {
+                  "id": "RC-2601-1",
+                  "codigo": "2601",
+                  "tipo": "ERR",
+                  "condicion": "Si el valor del Tag es mayor a cero y no existe ind_padrón igual a \"01\" o “02” en el listado para el \"Numero de RUC\" del emisor",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "padrones"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 67
+                  },
+                  "listadosOriginal": "Padrones de Contribuyentes"
+                },
+                {
+                  "id": "RC-2608-1",
+                  "codigo": "2608",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del comprobante\" es \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/cbc:TaxableAmount\" multiplicado por \"Tasa de percepción\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 68
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/cbc:TotalInvoiceAmount/@currencyID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/cbc:TotalInvoiceAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "A3"
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2685-1",
+                  "codigo": "2685",
+                  "tipo": "ERR",
+                  "condicion": "El valor de la propiedad no existe o es diferente \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 69
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.monto-total-a-cobrar-incluida-la-percepcion",
+          "numeros": [],
+          "dato": "Monto total a cobrar incluida la percepción",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/sac:SUNATTotalCashed",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/sac:SUNATTotalCashed",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2895-1",
+                  "codigo": "2895",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a númerico de 12 enteros y 2 decimales",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 70
+                  }
+                },
+                {
+                  "id": "RC-2895-2",
+                  "codigo": "2895",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es menor o igual a cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 71
+                  }
+                },
+                {
+                  "id": "RC-2608-2",
+                  "codigo": "2608",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del comprobante\" es \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"/SummaryDocuments/sac:SummaryDocumentsLine/sac:TotalAmount\" más \"Monto de la percepción\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 72
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/sac:SUNATTotalCashed/@currencyID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/sac:SUNATTotalCashed@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2690-1",
+                  "codigo": "2690",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 73
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.base-imponible-percepcion",
+          "numeros": [],
+          "dato": "Base imponible percepción",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/cbc:TaxableAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:SUNATPerceptionSummaryDocumentReference/cbc:TaxableAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2897-1",
+                  "codigo": "2897",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a númerico de 12 enteros y 2 decimales",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 74
+                  }
+                },
+                {
+                  "id": "RC-2897-2",
+                  "codigo": "2897",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es menor o igual a cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 75
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigo-de-operacion-del-item",
+          "numeros": [
+            13
+          ],
+          "dato": "Código de operación del ítem",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:Status/cbc:ConditionCode",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:Status/cbc:ConditionCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 19)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2522-1",
+                  "codigo": "2522",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 76
+                  }
+                },
+                {
+                  "id": "RC-2896-1",
+                  "codigo": "2896",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "018"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 77
+                  },
+                  "listadosOriginal": "Parámetros (018)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.importe-total-de-la-venta-tipo-de-moneda-del-comprobante",
+          "numeros": [
+            14
+          ],
+          "dato": "Importe total de la venta\n\nTipo de moneda del Comprobante",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:TotalAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:TotalAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2251-1",
+                  "codigo": "2251",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal de 12 enteros y hasta 2 decimales o menor a cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 78
+                  }
+                },
+                {
+                  "id": "RC-4027-1",
+                  "codigo": "4027",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente al resultado del siguiente cálculo:\nTotal valor de venta-operaciones gravadas + Total valor de venta-operaciones inafectas + Total valor de venta-operaciones exoneradas + Total valor de venta-operaciones Exportacion + Sumatoria IGV/IVAP + Sumatoria ISC + Sumatoria otros tributos + Total impuestos a las bolsas plásticas + Sumatoria otros Cargos\nUtilizar una tolerancia de +/- 5 para realizar la comparación.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 79
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:TotalAmount/@currencyID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:TotalAmount@currencyID (Tipo de moneda del comprobante)",
+              "descripcionTag": "Tipo de moneda del comprobante",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2071-1",
+                  "codigo": "2071",
+                  "tipo": "ERR",
+                  "condicion": "Si existe algún atributo currencyID en la misma línea /SummaryDocuments/sac:SummaryDocumentsLine/ con valor diferente a \"Tipo de moneda del comprobante\" (excepto las monedas contenidas en el tag sac:SUNATPerceptionSummaryDocumentReference/)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 80
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.operaciones-gravadas",
+          "numeros": [
+            15
+          ],
+          "dato": "Operaciones gravadas",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-1",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "Solo de corresponder. Sumatoria de valor de venta de las operaciones gravadas con IGV\nsac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID[text()='01']",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 81
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-valor-de-venta",
+          "numeros": [],
+          "dato": "Total valor de venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2255-1",
+                  "codigo": "2255",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 82
+                  }
+                },
+                {
+                  "id": "RC-2254-1",
+                  "codigo": "2254",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 83
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigos-de-tipo-de-valor-de-venta",
+          "numeros": [],
+          "dato": "Códigos de tipo de valor de venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 11)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2257-1",
+                  "codigo": "2257",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 84
+                  }
+                },
+                {
+                  "id": "RC-2256-1",
+                  "codigo": "2256",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "017"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 85
+                  },
+                  "listadosOriginal": "Parámetros (017)"
+                },
+                {
+                  "id": "RC-2357-1",
+                  "codigo": "2357",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 86
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.operaciones-exoneradas",
+          "numeros": [
+            16
+          ],
+          "dato": "Operaciones exoneradas",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-2",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "Solo de corresponder. Sumatoria de valor de venta de las operaciones exoneradas con IGV\nsac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID[text()='02']",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 87
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-valor-de-venta-2",
+          "numeros": [],
+          "dato": "Total valor de venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2255-2",
+                  "codigo": "2255",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 88
+                  }
+                },
+                {
+                  "id": "RC-2254-2",
+                  "codigo": "2254",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 89
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigos-de-tipo-de-valor-de-venta-2",
+          "numeros": [],
+          "dato": "Códigos de tipo de valor de venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 11)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2257-2",
+                  "codigo": "2257",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 90
+                  }
+                },
+                {
+                  "id": "RC-2256-2",
+                  "codigo": "2256",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "017"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 91
+                  },
+                  "listadosOriginal": "Parámetros (017)"
+                },
+                {
+                  "id": "RC-2357-2",
+                  "codigo": "2357",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 92
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.operaciones-inafectas",
+          "numeros": [
+            17
+          ],
+          "dato": "Operaciones inafectas",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-3",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "Solo de corresponder. Sumatoria de valor de venta de las operaciones inafectas con IGV\nsac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID[text()='03']",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 93
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-valor-de-venta-3",
+          "numeros": [],
+          "dato": "Total valor de venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2255-3",
+                  "codigo": "2255",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 94
+                  }
+                },
+                {
+                  "id": "RC-2254-3",
+                  "codigo": "2254",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 95
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigos-de-tipo-de-valor-de-venta-3",
+          "numeros": [],
+          "dato": "Códigos de tipo de valor de venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 11)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2257-3",
+                  "codigo": "2257",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 96
+                  }
+                },
+                {
+                  "id": "RC-2256-3",
+                  "codigo": "2256",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "017"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 97
+                  },
+                  "listadosOriginal": "Parámetros (017)"
+                },
+                {
+                  "id": "RC-2357-3",
+                  "codigo": "2357",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 98
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.operaciones-gratuitas-gravadas-operaciones-gratuita",
+          "numeros": [
+            18
+          ],
+          "dato": "Operaciones Gratuitas Gravadas, Operaciones Gratuita Exoneradas, Operaciones Gratuitas Inafectas,\nOperaciones Gratuitas Exportación",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-4",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID igual a '06' o '07' o '08' o '09'",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 99
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-valor-venta",
+          "numeros": [],
+          "dato": "Total Valor Venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2255-4",
+                  "codigo": "2255",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 100
+                  }
+                },
+                {
+                  "id": "RC-2254-4",
+                  "codigo": "2254",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 101
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigos-de-tipo-de-valor-de-venta-4",
+          "numeros": [],
+          "dato": "Códigos de tipo de valor de venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 11)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2257-4",
+                  "codigo": "2257",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 102
+                  }
+                },
+                {
+                  "id": "RC-2256-4",
+                  "codigo": "2256",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "017"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 103
+                  },
+                  "listadosOriginal": "Parámetros (017)"
+                },
+                {
+                  "id": "RC-2357-4",
+                  "codigo": "2357",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 104
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.operaciones-exportacion",
+          "numeros": [
+            19
+          ],
+          "dato": "Operaciones Exportación",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-5",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID[text()='04']",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 105
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-valor-venta-2",
+          "numeros": [],
+          "dato": "Total Valor Venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:PaidAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2255-5",
+                  "codigo": "2255",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 106
+                  }
+                },
+                {
+                  "id": "RC-2254-5",
+                  "codigo": "2254",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 107
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigos-de-tipo-de-valor-de-venta-5",
+          "numeros": [],
+          "dato": "Códigos de tipo de valor de venta",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/sac:BillingPayment/cbc:InstructionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 11)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2257-5",
+                  "codigo": "2257",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 108
+                  }
+                },
+                {
+                  "id": "RC-2256-5",
+                  "codigo": "2256",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "017"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 109
+                  },
+                  "listadosOriginal": "Parámetros (017)"
+                },
+                {
+                  "id": "RC-2357-5",
+                  "codigo": "2357",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 110
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.indicador-de-cargo",
+          "numeros": [],
+          "dato": "Indicador de cargo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AllowanceCharge/cbc:ChargeIndicator",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AllowanceCharge/cbc:ChargeIndicator",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..5",
+                "tipo": "an",
+                "max": 5
+              },
+              "formato": "true/false",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2263-1",
+                  "codigo": "2263",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de \"true\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 112
+                  }
+                },
+                {
+                  "id": "RC-2411-1",
+                  "codigo": "2411",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 113
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.importe-total",
+          "numeros": [],
+          "dato": "Importe total",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AllowanceCharge/cbc:Amount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:AllowanceCharge/cbc:Amount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2261-1",
+                  "codigo": "2261",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 114
+                  }
+                },
+                {
+                  "id": "RC-2266-1",
+                  "codigo": "2266",
+                  "tipo": "OBS",
+                  "condicion": "El valor del Tag UBL es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 115
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.igv-ivap",
+          "numeros": [
+            21
+          ],
+          "dato": "IGV/IVAP",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2278-1",
+                  "codigo": "2278",
+                  "tipo": "ERR",
+                  "condicion": "Si no existe /SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID = \"1000\" o \"1016\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 116
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-igv-ivap",
+          "numeros": [],
+          "dato": "Total IGV/IVAP",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2048-1",
+                  "codigo": "2048",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 117
+                  }
+                },
+                {
+                  "id": "RC-4019-1",
+                  "codigo": "4019",
+                  "tipo": "OBS",
+                  "condicion": "Si Código de tributo es \"1000\", y \"Tipo de comprobante\" es igual a \"03\", y el valor del tag es mayor a 0 y el valor del tag es diferente de (\"Total valor de venta - operaciones gravadas\" + \"Sumatoria ISC\") x TASA VIGENTE A LA FECHA DE EMISION (18.00 o 10.50) con una tolerancia de +/-5\n\nNota: Dado que la tasa vigente del IGV es de 10.5 % y 18%, la validación debe cumplir realizando el cálculo haciendo uso de alguna de las dos tasas",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 118
+                  }
+                },
+                {
+                  "id": "RC-4019-2",
+                  "codigo": "4019",
+                  "tipo": "OBS",
+                  "condicion": "Si Código de tributo es \"1000\", y \"Tipo de comprobante\" es diferente de \"03\" y el valor del tag es mayor a 0 y el valor del tag es diferente de (\"Total valor de venta - operaciones gravadas\" + \"Sumatoria ISC\") x TASA VIGENTE A LA FECHA DE EMISION (18.00, 10.50 o 10.00) con una tolerancia de +/-5\n\nNota: Dado que la tasa del IGV del Comprobante de referencia puede ser 10.00%, 10.5 % y 18% debe realizar el cálculo haciendo uso de alguna de ellas.",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 119
+                  }
+                },
+                {
+                  "id": "RC-4302-1",
+                  "codigo": "4302",
+                  "tipo": "OBS",
+                  "condicion": "Si Código de tributo es \"1016\" y el valor del tag es mayor a 0 y el valor del tag es diferente de (\"Total valor de venta - operaciones gravadas\") x TASA VIGENTE A LA FECHA DE EMISION con una tolerancia de +/-5",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 120
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2344-1",
+                  "codigo": "2344",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al Tag anterior",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 121
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent (Tasa del tributo)",
+              "descripcionTag": "Tasa del tributo",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..9",
+                "tipo": "an",
+                "max": 9
+              },
+              "formato": "n(3,5)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2992-1",
+                  "codigo": "2992",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es \"1000\" y no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 122
+                  }
+                },
+                {
+                  "id": "RC-3504-1",
+                  "codigo": "3504",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es \"1000\" o \"9996\" y \"Tipo de comprobante\" es \"03\", el valor del Tag UBL es diferente de 10.5 y 18",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 123
+                  }
+                },
+                {
+                  "id": "RC-3504-2",
+                  "codigo": "3504",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es \"1000\" o \"9996\" y \"Tipo de comprobante\" es diferente de \"03\", el valor del Tag UBL es diferente de 10, 10.5 y 18",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 124
+                  }
+                },
+                {
+                  "id": "RC-3102-1",
+                  "codigo": "3102",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el tag, el formato del Tag UBL es diferente de decimal positivo de hasta 3 enteros y hasta 5 decimales",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 125
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigo-de-tributo",
+          "numeros": [],
+          "dato": "Código de tributo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2269-1",
+                  "codigo": "2269",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 126
+                  }
+                },
+                {
+                  "id": "RC-2268-1",
+                  "codigo": "2268",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "005"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 127
+                  },
+                  "listadosOriginal": "Parámetros (005)"
+                },
+                {
+                  "id": "RC-2355-1",
+                  "codigo": "2355",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 128
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.nombre-de-tributo",
+          "numeros": [],
+          "dato": "Nombre de tributo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:Name",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2271-1",
+                  "codigo": "2271",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 129
+                  }
+                },
+                {
+                  "id": "RC-2276-1",
+                  "codigo": "2276",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es 1000, el valor del Tag UBL es diferente a \"IGV\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 130
+                  }
+                },
+                {
+                  "id": "RC-3051-1",
+                  "codigo": "3051",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es 1016, el valor del Tag UBL es diferente a \"IVAP\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 131
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.isc",
+          "numeros": [
+            22
+          ],
+          "dato": "ISC",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-6",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID = 2000",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 133
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-isc",
+          "numeros": [],
+          "dato": "Total ISC",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2048-2",
+                  "codigo": "2048",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 134
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2344-2",
+                  "codigo": "2344",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al Tag anterior",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 135
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigo-de-tributo-2",
+          "numeros": [],
+          "dato": "Código de tributo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2269-2",
+                  "codigo": "2269",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 136
+                  }
+                },
+                {
+                  "id": "RC-2268-2",
+                  "codigo": "2268",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "005"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 137
+                  },
+                  "listadosOriginal": "Parámetros (005)"
+                },
+                {
+                  "id": "RC-2355-2",
+                  "codigo": "2355",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 138
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.nombre-de-tributo-2",
+          "numeros": [],
+          "dato": "Nombre de tributo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:Name",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:Name",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2275-1",
+                  "codigo": "2275",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es 2000, el valor del Tag UBL es diferente a \"ISC\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 139
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.otros-tributos",
+          "numeros": [
+            23
+          ],
+          "dato": "Otros tributos",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-7",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID = 9999",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 141
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-otros-tributos",
+          "numeros": [],
+          "dato": "Total Otros tributos",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2048-3",
+                  "codigo": "2048",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 142
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2344-3",
+                  "codigo": "2344",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al Tag anterior",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 143
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigo-de-tributo-3",
+          "numeros": [],
+          "dato": "Código de tributo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2269-3",
+                  "codigo": "2269",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 144
+                  }
+                },
+                {
+                  "id": "RC-2268-3",
+                  "codigo": "2268",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "005"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 145
+                  },
+                  "listadosOriginal": "Parámetros (005)"
+                },
+                {
+                  "id": "RC-2355-3",
+                  "codigo": "2355",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 146
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.impuesto-a-las-bolsas-plasticas",
+          "numeros": [
+            24
+          ],
+          "dato": "Impuesto a las bolsas plásticas",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-8",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID = 7152",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 149
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-icbper",
+          "numeros": [],
+          "dato": "Total ICBPER",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2048-4",
+                  "codigo": "2048",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 150
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2344-4",
+                  "codigo": "2344",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al Tag anterior",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 151
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigo-de-tributo-4",
+          "numeros": [],
+          "dato": "Código de tributo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2269-4",
+                  "codigo": "2269",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 152
+                  }
+                },
+                {
+                  "id": "RC-2268-4",
+                  "codigo": "2268",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "005"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 153
+                  },
+                  "listadosOriginal": "Parámetros (005)"
+                },
+                {
+                  "id": "RC-2355-4",
+                  "codigo": "2355",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 154
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.igv-gratuitas",
+          "numeros": [
+            25
+          ],
+          "dato": "IGV Gratuitas",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "Nodo",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-SC-9",
+                  "codigo": null,
+                  "tipo": null,
+                  "condicion": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID = 9996",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 157
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.total-igv-gratuitas",
+          "numeros": [],
+          "dato": "Total IGV Gratuitas",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-4019-3",
+                  "codigo": "4019",
+                  "tipo": "OBS",
+                  "condicion": "Si Código de tributo es \"9996\" y \"Tipo de comprobante\" es igual a \"03\", y el valor del tag es mayor a 0, el valor del tag es diferente de (\"Total valor de venta - operaciones gratuitas gravadas\") x TASA VIGENTE A LA FECHA DE EMISION (18.00 o 10.50) con una tolerancia de +/-5\n\nNota: Dado que la tasa vigente del IGV es de 10.5 % y 18%, la validación debe cumplir realizando el cálculo haciendo uso de alguna de las dos tasas",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 158
+                  }
+                },
+                {
+                  "id": "RC-4019-4",
+                  "codigo": "4019",
+                  "tipo": "OBS",
+                  "condicion": "Si Código de tributo es \"9996\" y \"Tipo de comprobante\" es diferente de \"03\" y el valor del tag es mayor a 0, el valor del tag es diferente de (\"Total valor de venta - operaciones gratuitas gravadas\") x TASA VIGENTE A LA FECHA DE EMISION (18.00 o 10.50 o 10.00) con una tolerancia de +/-5\n\nNota: Dado que la tasa del IGV del Comprobante de referencia puede ser 10.00%, 10.5 % y 18% debe realizar el cálculo haciendo uso de alguna de ellas.",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 159
+                  }
+                },
+                {
+                  "id": "RC-2048-5",
+                  "codigo": "2048",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 160
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2344-5",
+                  "codigo": "2344",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al Tag anterior",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 161
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent (Tasa del tributo)",
+              "descripcionTag": "Tasa del tributo",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..9",
+                "tipo": "an",
+                "max": 9
+              },
+              "formato": "n(3,5)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2992-2",
+                  "codigo": "2992",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es \"1000\" o \"9996\" y no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 162
+                  }
+                },
+                {
+                  "id": "RC-3504-3",
+                  "codigo": "3504",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es \"1000\" o \"9996\" y \"Tipo de comprobante\" es \"03\", el valor del Tag UBL es diferente de 10.5 y 18",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 163
+                  }
+                },
+                {
+                  "id": "RC-3504-4",
+                  "codigo": "3504",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es \"1000\" o \"9996\" y \"Tipo de comprobante\" es diferente de \"03\", el valor del Tag UBL es diferente de 10, 10.5 y 18",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 164
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.codigo-de-tributo-5",
+          "numeros": [],
+          "dato": "Código de tributo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2269-5",
+                  "codigo": "2269",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 165
+                  }
+                },
+                {
+                  "id": "RC-2268-5",
+                  "codigo": "2268",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "005"
+                  ],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 166
+                  },
+                  "listadosOriginal": "Parámetros (005)"
+                },
+                {
+                  "id": "RC-2355-5",
+                  "codigo": "2355",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL se repite en el /SummaryDocuments/sac:SummaryDocumentsLine",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 167
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RC.nombre-de-tributo-3",
+          "numeros": [],
+          "dato": "Nombre de tributo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:Name",
+              "tagUblOriginal": "/SummaryDocuments/sac:SummaryDocumentsLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "RC-2271-2",
+                  "codigo": "2271",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 168
+                  }
+                },
+                {
+                  "id": "RC-3051-2",
+                  "codigo": "3051",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Código de tributo\" es \"9996\", el valor del Tag UBL es diferente a \"GRA\"",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Resumen Diario1_1",
+                    "fila": 169
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

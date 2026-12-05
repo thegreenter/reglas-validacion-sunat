@@ -1,0 +1,30 @@
+name: Verificar datos
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r scripts/requirements.txt
+
+      - name: datos/ al dia con el Excel y conforme a los esquemas
+        run: python3 scripts/extraer_datos.py --verificar --avisos
+
+      - name: Visor web (sintaxis y armado)
+        run: |
+          node --check web/app.js
+          python3 scripts/construir_web.py --salida _site

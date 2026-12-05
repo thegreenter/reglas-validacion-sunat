@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:parametros",
+  "title": "Estructura de los parametros de SUNAT (hoja Parametros)",
+  "description": "Solo la estructura (cod_parametro, argumento y valor); los valores son internos de SUNAT.",
+  "type": "object",
+  "properties": {
+    "parametros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "codigo": { "$ref": "urn:reglas-sunat:comun#/$defs/codigoParametro" },
+          "nombre": { "type": "string" },
+          "argumento": { "$ref": "#/$defs/definicion" },
+          "valor": { "$ref": "#/$defs/definicion" },
+          "catalogo": { "description": "Catalogo que el parametro replica", "$ref": "urn:reglas-sunat:comun#/$defs/numeroCatalogo" }
+        },
+        "required": ["codigo", "nombre", "argumento", "valor"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["parametros"],
+  "additionalProperties": false,
+  "$defs": {
+    "definicion": {
+      "type": "object",
+      "properties": {
+        "descripcion": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+        "tipo": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+        "formato": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" }
+      },
+      "required": ["descripcion", "tipo", "formato"],
+      "additionalProperties": false
+    }
+  }
+}

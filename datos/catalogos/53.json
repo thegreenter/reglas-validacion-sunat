@@ -1,0 +1,180 @@
+{
+  "numero": "53",
+  "nombre": "Códigos de cargos, descuentos y otras deducciones",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    },
+    {
+      "clave": "nivel",
+      "titulo": "Nível"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 587
+  },
+  "entradas": [
+    {
+      "codigo": "00",
+      "descripcion": "Descuentos que afectan la base imponible del IGV/IVAP",
+      "nivel": "Item",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "01",
+      "descripcion": "Descuentos que no afectan la base imponible del IGV/IVAP",
+      "nivel": "Item",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Descuentos globales que afectan la base imponible del IGV/IVAP",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Descuentos globales que no afectan la base imponible del IGV/IVAP",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Descuentos globales por anticipos gravados que afectan la base imponible del IGV/IVAP",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Descuentos globales por anticipos exonerados",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "06",
+      "descripcion": "Descuentos globales por anticipos inafectos",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "07",
+      "descripcion": "Factor de compensación - Decreto de urgencia N. 010-2004",
+      "nivel": "Item",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "20",
+      "descripcion": "Anticipo de ISC",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "45",
+      "descripcion": "FISE",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "46",
+      "descripcion": "Recargo al consumo y/o propinas",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "47",
+      "descripcion": "Cargos que afectan la base imponible del IGV/IVAP",
+      "nivel": "Item",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "48",
+      "descripcion": "Cargos que no afectan la base imponible del IGV/IVAP",
+      "nivel": "Item",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "49",
+      "descripcion": "Cargos globales que afectan la base imponible del IGV/IVAP",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "50",
+      "descripcion": "Cargos globales que no afectan la base imponible del IGV/IVAP",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "51",
+      "descripcion": "Percepción venta interna",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "52",
+      "descripcion": "Percepción a la adquisición de combustible",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "53",
+      "descripcion": "Percepción realizada al agente de percepción con tasa especial",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "54",
+      "descripcion": "Factor de aportación - Decreto de urgencia N. 010-2004",
+      "nivel": "Item",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "61",
+      "descripcion": "Retención de renta por anticipos",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "62",
+      "descripcion": "Retención del IGV",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "63",
+      "descripcion": "Rentención de renta de segunda categoría",
+      "nivel": "Global",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

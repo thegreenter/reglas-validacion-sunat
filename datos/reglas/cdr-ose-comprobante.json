@@ -1,0 +1,1981 @@
+{
+  "comprobante": "cdr-ose-comprobante",
+  "hoja": "CDR-OSE-Comprobante",
+  "secciones": [
+    {
+      "titulo": "",
+      "campos": [
+        {
+          "id": "CDRCPE.numero-de-version-de-ubl",
+          "numeros": [
+            1
+          ],
+          "dato": "Número de versión de UBL",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:UBLVersionID",
+              "tagUblOriginal": "/ApplicationResponse/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "2.1",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2111-1",
+                  "codigo": "2111",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 3
+                  }
+                },
+                {
+                  "id": "CDRCPE-2110-1",
+                  "codigo": "2110",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente de \"2.1\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 4
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.numero-de-version-del-cdr-ose",
+          "numeros": [
+            2
+          ],
+          "dato": "Número de versión del CDR OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:CustomizationID",
+              "tagUblOriginal": "/ApplicationResponse/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "1.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2113-1",
+                  "codigo": "2113",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 5
+                  }
+                },
+                {
+                  "id": "CDRCPE-2112-1",
+                  "codigo": "2112",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente de \"1.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.numero-de-autorizacion-del-comprobante-uuid",
+          "numeros": [
+            3
+          ],
+          "dato": "Número de autorización del comprobante (UUID)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:ID",
+              "tagUblOriginal": "/ApplicationResponse/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..36",
+                "tipo": "an",
+                "max": 36
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-1002-1",
+                  "codigo": "1002",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 7
+                  }
+                },
+                {
+                  "id": "CDRCPE-2803-1",
+                  "codigo": "2803",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con:\nEstructura: 8-4-4-4-12 (hexadecimal)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 8
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.fecha-de-recepcion-del-comprobante-por-ose",
+          "numeros": [
+            4
+          ],
+          "dato": "Fecha de recepción del comprobante por OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:IssueDate",
+              "tagUblOriginal": "/ApplicationResponse/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-1009-1",
+                  "codigo": "1009",
+                  "tipo": "OBS",
+                  "condicion": "El formato del tag es diferente de YYYY-MM-DD",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 9
+                  }
+                },
+                {
+                  "id": "CDRCPE-2804-1",
+                  "codigo": "2804",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es mayor a la fecha de recepción en SUNAT",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "CDRCPE-2876-1",
+                  "codigo": "2876",
+                  "tipo": "OBS",
+                  "condicion": "Para Factura, Boleta, Notas y DAE-Operador, DAE-Adquirente, DAE-SEAE y DAE-DOAE:\n- La fecha de recepción es menor a la fecha de emisión del comprobante enviado menos dos días\nPara resto de documentos:\n- La fecha de recepción es menor a la fecha de emisión del comprobante enviado",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "CDRCPE-2950-1",
+                  "codigo": "2950",
+                  "tipo": "OBS",
+                  "condicion": "Si tipo de comprobante es Factura, Retenciones, Percepciones, DAE-Operador, DAE-Adquirente, DAE-SEAE (solo tipo 56) y DAE-DOAE, y serie no inicia en número:\nLa diferencia entre la 'Fecha de recepción del comprobante por OSE' y la 'Fecha de emisión del comprobante' es mayor al límite del listado",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 12
+                  }
+                },
+                {
+                  "id": "CDRCPE-2950-2",
+                  "codigo": "2950",
+                  "tipo": "OBS",
+                  "condicion": "Si tipo de comprobante es Boleta y serie no inicia en número:\nLa diferencia entre la 'Fecha de recepción del comprobante por OSE' y la 'Fecha de emisión del comprobante' es mayor a 5 días",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 13
+                  }
+                },
+                {
+                  "id": "CDRCPE-2950-3",
+                  "codigo": "2950",
+                  "tipo": "OBS",
+                  "condicion": "Si tipo de comprobante es Nota de Crédito o Nota de Débito y serie no inicia en número:\nSi serie no empieza con \"B\":\nLa diferencia entre la 'Fecha de recepción del comprobante por OSE' y la 'Fecha de emisión del comprobante' es mayor al límite del listado\n\nSi serie empieza con \"B\":\nLa diferencia entre la 'Fecha de recepción del comprobante por OSE' y la 'Fecha de emisión del comprobante' es mayor a 5 días",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 14
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.hora-de-recepcion-del-comprobante-por-ose",
+          "numeros": [
+            5
+          ],
+          "dato": "Hora de recepción del comprobante por OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:IssueTime",
+              "tagUblOriginal": "/ApplicationResponse/cbc:IssueTime",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..12",
+                "tipo": "an",
+                "max": 12
+              },
+              "formato": "hh:mm:ss.sssss",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2805-1",
+                  "codigo": "2805",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 15
+                  }
+                },
+                {
+                  "id": "CDRCPE-2806-1",
+                  "codigo": "2806",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 16
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.fecha-de-comprobacion-del-comprobante-ose",
+          "numeros": [
+            6
+          ],
+          "dato": "Fecha de comprobación del comprobante (OSE)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:ResponseDate",
+              "tagUblOriginal": "/ApplicationResponse/cbc:ResponseDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2807-1",
+                  "codigo": "2807",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 17
+                  }
+                },
+                {
+                  "id": "CDRCPE-2808-1",
+                  "codigo": "2808",
+                  "tipo": "ERR",
+                  "condicion": "El valor del tag no cumple con el formato",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 18
+                  }
+                },
+                {
+                  "id": "CDRCPE-2809-1",
+                  "codigo": "2809",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es menor a la 'Fecha de recepción del comprobante por OSE'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 19
+                  }
+                },
+                {
+                  "id": "CDRCPE-2810-1",
+                  "codigo": "2810",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es mayor a la fecha de recepción en SUNAT (TODAY)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 20
+                  }
+                },
+                {
+                  "id": "CDRCPE-4196-1",
+                  "codigo": "4196",
+                  "tipo": "OBS",
+                  "condicion": "La fecha de recepción en SUNAT es mayor a 1 hora respecto a la fecha de comprobación por OSE\n(se compara la fecha y hora de comprobación OSE contra la fecha y hora de procesamiento )",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 21
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.hora-de-comprobacion-del-comprobante-ose",
+          "numeros": [
+            7
+          ],
+          "dato": "Hora de comprobación del comprobante (OSE)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:ResponseTime",
+              "tagUblOriginal": "/ApplicationResponse/cbc:ResponseTime",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..12",
+                "tipo": "an",
+                "max": 12
+              },
+              "formato": "hh:mm:ss.sssss",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2811-1",
+                  "codigo": "2811",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 22
+                  }
+                },
+                {
+                  "id": "CDRCPE-2812-1",
+                  "codigo": "2812",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 23
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.numero-de-documento-de-identificacion-del-que-envia-el-cpe",
+          "numeros": [
+            8
+          ],
+          "dato": "Número de documento de identificación del que envía el CPE (emisor o PSE)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "tagUblOriginal": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2813-1",
+                  "codigo": "2813",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 24
+                  }
+                },
+                {
+                  "id": "CDRCPE-2814-1",
+                  "codigo": "2814",
+                  "tipo": "OBS",
+                  "condicion": "El formato del tag es diferente de alfanumérico de hasta 15 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 25
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.tipo-de-documento-de-identidad-del-que-envia-el-cpe-emisor-o",
+          "numeros": [
+            9
+          ],
+          "dato": "Tipo de documento de identidad del que envía el CPE (emisor o PSE)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "tagUblOriginal": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "Catálogo 06",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2816-1",
+                  "codigo": "2816",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo schemeID",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 26
+                  }
+                },
+                {
+                  "id": "CDRCPE-2817-1",
+                  "codigo": "2817",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de '6'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 27
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeAgencyName",
+              "tagUblOriginal": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2818-1",
+                  "codigo": "2818",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 28
+                  }
+                },
+                {
+                  "id": "CDRCPE-2819-1",
+                  "codigo": "2819",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"PE:SUNAT\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 29
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeURI",
+              "tagUblOriginal": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeURI",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2820-1",
+                  "codigo": "2820",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 30
+                  }
+                },
+                {
+                  "id": "CDRCPE-2821-1",
+                  "codigo": "2821",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo6\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 31
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.numero-de-documento-de-identificacion-del-ose",
+          "numeros": [
+            10
+          ],
+          "dato": "Número de documento de identificación del OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "tagUblOriginal": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..11",
+                "tipo": "an",
+                "max": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2822-1",
+                  "codigo": "2822",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 32
+                  }
+                },
+                {
+                  "id": "CDRCPE-2823-1",
+                  "codigo": "2823",
+                  "tipo": "ERR",
+                  "condicion": "El formato del tag es diferente de numérico de 11 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 33
+                  }
+                },
+                {
+                  "id": "CDRCPE-2824-1",
+                  "codigo": "2824",
+                  "tipo": "OBS",
+                  "condicion": "El certificado digital con el que se firma el CDR OSE no corresponde al RUC del OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 34
+                  }
+                },
+                {
+                  "id": "CDRCPE-2825-1",
+                  "codigo": "2825",
+                  "tipo": "ERR",
+                  "condicion": "El número de RUC no corresponde a un OSE registrado en el padrón",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 35
+                  }
+                },
+                {
+                  "id": "CDRCPE-2874-1",
+                  "codigo": "2874",
+                  "tipo": "OBS",
+                  "condicion": "El OSE no se encuentra vinculado al Emisor del comprobante, a la fecha de recepción en SUNAT.\nLa relación OSE y emisor, se considera vigente hasta el 7mo día calendario del mes siguiente de solicitado la baja.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 36
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.tipo-de-documento-de-identidad-del-ose",
+          "numeros": [
+            11
+          ],
+          "dato": "Tipo de documento de identidad del OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "tagUblOriginal": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "Catálogo 06",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2826-1",
+                  "codigo": "2826",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo schemeID o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 37
+                  }
+                },
+                {
+                  "id": "CDRCPE-2827-1",
+                  "codigo": "2827",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de '6'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 38
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeAgencyName",
+              "tagUblOriginal": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2828-1",
+                  "codigo": "2828",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 39
+                  }
+                },
+                {
+                  "id": "CDRCPE-2829-1",
+                  "codigo": "2829",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"PE:SUNAT\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 40
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeURI",
+              "tagUblOriginal": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeURI",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2830-1",
+                  "codigo": "2830",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 41
+                  }
+                },
+                {
+                  "id": "CDRCPE-2831-1",
+                  "codigo": "2831",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo6\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 42
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.codigo-de-respuesta",
+          "numeros": [
+            12
+          ],
+          "dato": "Código de Respuesta",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:ResponseCode",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:ResponseCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2832-1",
+                  "codigo": "2832",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 43
+                  }
+                },
+                {
+                  "id": "CDRCPE-2833-1",
+                  "codigo": "2833",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente de '0' (Valor fijo: '0', indica que el documento electrónico fue aceptado)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 44
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:ResponseCode/@listAgencyName",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:ResponseCode/@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2834-1",
+                  "codigo": "2834",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 45
+                  }
+                },
+                {
+                  "id": "CDRCPE-2835-1",
+                  "codigo": "2835",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"PE:SUNAT\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 46
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.descripcion-de-la-respuesta",
+          "numeros": [
+            13
+          ],
+          "dato": "Descripción de la Respuesta",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:Description",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:Description",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2836-1",
+                  "codigo": "2836",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 47
+                  }
+                },
+                {
+                  "id": "CDRCPE-2837-1",
+                  "codigo": "2837",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag tiene más de 250 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 48
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.codigo-de-observacion",
+          "numeros": [
+            14
+          ],
+          "dato": "Código de observación",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReasonCode",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReasonCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "n4",
+                "tipo": "n",
+                "max": 4,
+                "min": 4
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2838-1",
+                  "codigo": "2838",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato de numérico de 4 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 49
+                  }
+                },
+                {
+                  "id": "CDRCPE-2844-1",
+                  "codigo": "2844",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 50
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReasonCode/@listURI",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReasonCode/@listURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "n4",
+                "tipo": "n",
+                "max": 4,
+                "min": 4
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2839-1",
+                  "codigo": "2839",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el 'Código de observación' (cbc:Status ReasonCode) y no existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 51
+                  }
+                },
+                {
+                  "id": "CDRCPE-2840-1",
+                  "codigo": "2840",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"urn:pe:gob:sunat:cpe:see:gem:codigos:codigoretorno\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 52
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.descripcion-de-la-observacion",
+          "numeros": [
+            15
+          ],
+          "dato": "Descripción de la observación",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReason",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReason",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..1000",
+                "tipo": "an",
+                "max": 1000
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2841-1",
+                  "codigo": "2841",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el 'Código de observación' (cbc:Status ReasonCode) y no existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 53
+                  }
+                },
+                {
+                  "id": "CDRCPE-2842-1",
+                  "codigo": "2842",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el 'Código de observación' (cbc:Status ReasonCode) y el valor del tag contiene más de 1000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 54
+                  }
+                },
+                {
+                  "id": "CDRCPE-2843-1",
+                  "codigo": "2843",
+                  "tipo": "OBS",
+                  "condicion": "Si existe más de un tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 55
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.serie-y-numero-del-comprobante",
+          "numeros": [
+            16
+          ],
+          "dato": "Serie y número del comprobante",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:ID",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": "####-########",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2845-1",
+                  "codigo": "2845",
+                  "tipo": "ERR",
+                  "condicion": "Existe más de un tag cac:DocumentReference",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 56
+                  }
+                },
+                {
+                  "id": "CDRCPE-2846-1",
+                  "codigo": "2846",
+                  "tipo": "ERR",
+                  "condicion": "El tag es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 57
+                  }
+                },
+                {
+                  "id": "CDRCPE-1001-1",
+                  "codigo": "1001",
+                  "tipo": "ERR",
+                  "condicion": "El valor del tag no cumple con el formato <Serie>-<Número>",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 58
+                  }
+                },
+                {
+                  "id": "CDRCPE-2848-1",
+                  "codigo": "2848",
+                  "tipo": "ERR",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 59
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.fecha-de-emision-del-comprobante",
+          "numeros": [
+            17
+          ],
+          "dato": "Fecha de emisión del comprobante",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:IssueDate",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2849-1",
+                  "codigo": "2849",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 60
+                  }
+                },
+                {
+                  "id": "CDRCPE-1009-2",
+                  "codigo": "1009",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato YYYY-MM-DD",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 61
+                  }
+                },
+                {
+                  "id": "CDRCPE-2851-1",
+                  "codigo": "2851",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 62
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.hora-de-emision-del-comprobante",
+          "numeros": [
+            18
+          ],
+          "dato": "Hora de emisión del comprobante",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:IssueTime",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:IssueTime",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..12",
+                "tipo": "an",
+                "max": 12
+              },
+              "formato": "hh:mm:ss.sssss",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2852-1",
+                  "codigo": "2852",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 63
+                  }
+                },
+                {
+                  "id": "CDRCPE-2853-1",
+                  "codigo": "2853",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 64
+                  }
+                },
+                {
+                  "id": "CDRCPE-2854-1",
+                  "codigo": "2854",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 65
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.tipo-de-comprobante",
+          "numeros": [
+            19
+          ],
+          "dato": "Tipo de comprobante",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:DocumentTypeCode",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:DocumentTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n2",
+                "tipo": "n",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "Catálogo 01",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2855-1",
+                  "codigo": "2855",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 66
+                  }
+                },
+                {
+                  "id": "CDRCPE-2856-1",
+                  "codigo": "2856",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no corresponde a un tipo de comprobante válido",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 67
+                  }
+                },
+                {
+                  "id": "CDRCPE-2857-1",
+                  "codigo": "2857",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 68
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.hash-del-comprobante",
+          "numeros": [
+            20
+          ],
+          "dato": "Hash del comprobante",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cac:Attachment/cac:ExternalReference/cbc:DocumentHash",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cac:Attachment/cac:ExternalReference/cbc:DocumentHash",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2858-1",
+                  "codigo": "2858",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 69
+                  }
+                },
+                {
+                  "id": "CDRCPE-2859-1",
+                  "codigo": "2859",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato de mínimo 3 caracteres y hasta una longitud máxima de 250 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 70
+                  }
+                },
+                {
+                  "id": "CDRCPE-2860-1",
+                  "codigo": "2860",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 71
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.numero-de-documento-de-identificacion-del-emisor",
+          "numeros": [
+            21
+          ],
+          "dato": "Número de documento de identificación del emisor",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:IssuerParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:IssuerParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2861-1",
+                  "codigo": "2861",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 72
+                  }
+                },
+                {
+                  "id": "CDRCPE-2862-1",
+                  "codigo": "2862",
+                  "tipo": "ERR",
+                  "condicion": "El formato del tag es diferente de alfanumérico de hasta 15 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 73
+                  }
+                },
+                {
+                  "id": "CDRCPE-2863-1",
+                  "codigo": "2863",
+                  "tipo": "ERR",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 74
+                  }
+                },
+                {
+                  "id": "CDRCPE-2873-1",
+                  "codigo": "2873",
+                  "tipo": "OBS",
+                  "condicion": "Validar solo si el envío es realizado por un PSE:\nEl PSE no se encuentra vinculado al Emisor del comprobante, a la fecha de comprobación.\nLa relación PSE y emisor, se considera vigente hasta el 7mo día calendario del mes siguiente de solicitado la baja.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 75
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.tipo-de-documento-de-identidad-del-emisor",
+          "numeros": [
+            22
+          ],
+          "dato": "Tipo de documento de identidad del emisor",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:IssuerParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:IssuerParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "Catálogo 06",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2864-1",
+                  "codigo": "2864",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 76
+                  }
+                },
+                {
+                  "id": "CDRCPE-2865-1",
+                  "codigo": "2865",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente al catálogo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 77
+                  }
+                },
+                {
+                  "id": "CDRCPE-2866-1",
+                  "codigo": "2866",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 78
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.numero-de-documento-de-identificacion-del-receptor",
+          "numeros": [
+            23
+          ],
+          "dato": "Número de documento de identificación del receptor",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:RecipientParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:RecipientParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2867-1",
+                  "codigo": "2867",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 79
+                  }
+                },
+                {
+                  "id": "CDRCPE-2869-1",
+                  "codigo": "2869",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 80
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRCPE.tipo-de-documento-de-identidad-del-receptor",
+          "numeros": [
+            24
+          ],
+          "dato": "Tipo de documento de identidad del receptor",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:RecipientParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:RecipientParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "Catálogo 06",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRCPE-2870-1",
+                  "codigo": "2870",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 81
+                  }
+                },
+                {
+                  "id": "CDRCPE-2871-1",
+                  "codigo": "2871",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente al catálogo y guion \"-\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 82
+                  }
+                },
+                {
+                  "id": "CDRCPE-2872-1",
+                  "codigo": "2872",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Comprobante",
+                    "fila": 83
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:catalogo",
+  "title": "Un catalogo del Anexo 8",
+  "description": "Cada catalogo declara sus columnas. La columna llave siempre tiene clave 'codigo'; el resto usa la clave de 'columnas'.",
+  "type": "object",
+  "properties": {
+    "numero": { "$ref": "urn:reglas-sunat:comun#/$defs/numeroCatalogo" },
+    "nombre": { "type": "string" },
+    "estado": { "enum": ["vigente", "eliminado"] },
+    "padre": { "description": "Subcatalogo (25.1 -> 25)", "$ref": "urn:reglas-sunat:comun#/$defs/numeroCatalogo" },
+    "columnas": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "clave": { "type": "string", "pattern": "^[a-z][A-Za-z0-9]*$" },
+          "titulo": { "type": "string" },
+          "referencia": { "description": "La columna contiene codigos de otro catalogo", "$ref": "urn:reglas-sunat:comun#/$defs/numeroCatalogo" }
+        },
+        "required": ["clave", "titulo"],
+        "additionalProperties": false
+      }
+    },
+    "fuente": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "tipo": { "const": "excel" },
+            "hoja": { "type": "string" },
+            "fila": { "type": "integer", "minimum": 1 }
+          },
+          "required": ["tipo", "hoja", "fila"],
+          "additionalProperties": false
+        },
+        {
+          "description": "El Excel solo nombra el estandar (ISO 4217, UN/ECE Rec 20...). Los datos vienen de otra fuente con su propia version",
+          "type": "object",
+          "properties": {
+            "tipo": { "const": "externa" },
+            "referencias": { "type": "array", "items": { "type": "string" } },
+            "datos": {
+              "type": "object",
+              "properties": {
+                "origen": { "type": "string" },
+                "archivo": { "type": "string" },
+                "duplicadosOmitidos": { "type": "integer", "minimum": 0 }
+              },
+              "required": ["origen", "archivo"],
+              "additionalProperties": false
+            }
+          },
+          "required": ["tipo", "referencias"],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "entradas": { "type": "array", "items": { "$ref": "#/$defs/entrada" } },
+    "entradasEn": { "description": "Catalogos grandes: las entradas estan en este CSV (codigo,descripcion) y 'entradas' va vacio", "type": "string" }
+  },
+  "required": ["numero", "nombre", "estado", "columnas", "fuente", "entradas"],
+  "additionalProperties": false,
+  "$defs": {
+    "entrada": {
+      "type": "object",
+      "properties": {
+        "codigo": { "type": "string", "minLength": 1 },
+        "grupo": { "description": "Titulo de grupo bajo el que aparece (catalogo 25.1)", "type": "string" },
+        "estado": { "enum": ["vigente", "eliminada"] },
+        "resaltada": { "type": "boolean" }
+      },
+      "required": ["codigo", "estado", "resaltada"],
+      "additionalProperties": {
+        "oneOf": [
+          { "type": "string" },
+          {
+            "description": "Texto normalizado a claves de comprobante (catalogo 51)",
+            "type": "object",
+            "properties": {
+              "texto": { "type": "string" },
+              "comprobantes": { "type": "array", "items": { "$ref": "urn:reglas-sunat:comun#/$defs/claveComprobante" } }
+            },
+            "required": ["texto", "comprobantes"],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  }
+}

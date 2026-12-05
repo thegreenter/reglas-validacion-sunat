@@ -1,0 +1,58 @@
+{
+  "numero": "10",
+  "nombre": "Códigos de tipo de nota de débito electrónica",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 147
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Intereses por mora",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Aumento en el valor",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "otros conceptos",
+      "estado": "vigente",
+      "resaltada": true
+    },
+    {
+      "codigo": "11",
+      "descripcion": "Ajustes de operaciones de exportación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12",
+      "descripcion": "Ajustes afectos al IVAP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "13",
+      "descripcion": "Penalidades",
+      "estado": "vigente",
+      "resaltada": true
+    }
+  ]
+}

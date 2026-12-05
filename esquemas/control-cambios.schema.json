@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:control-cambios",
+  "title": "Control de Cambios normalizado",
+  "description": "Cada entrada conserva el texto original en 'original'. El id cc-<fechaVersion>-<n> es estable: las entradas de versiones pasadas no cambian.",
+  "type": "object",
+  "properties": {
+    "cambios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "pattern": "^cc-(\\d{4}-\\d{2}-\\d{2}|sin-fecha)-\\d+$" },
+          "fechaVersion": { "oneOf": [{ "$ref": "urn:reglas-sunat:comun#/$defs/fecha" }, { "type": "null" }] },
+          "codigos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "tipo": { "oneOf": [{ "$ref": "urn:reglas-sunat:comun#/$defs/tipoRetorno" }, { "type": "null" }] },
+                "codigo": { "$ref": "urn:reglas-sunat:comun#/$defs/codigoRetorno" }
+              },
+              "required": ["tipo", "codigo"],
+              "additionalProperties": false
+            }
+          },
+          "campo": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+          "tipoCambio": {
+            "enum": [
+              "cambio-obs-a-err", "cambio-err-a-obs", "agrega-validacion", "modifica-validacion", "elimina-validacion",
+              "modifica-texto-validacion", "modifica-descripcion-retorno", "modifica-codigo", "agrega-codigo",
+              "elimina-codigo", "agrega-campo", "elimina-campo", "modifica-formato", "actualiza-catalogo", "otro", null
+            ]
+          },
+          "detalle": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+          "comprobantes": { "type": "array", "items": { "$ref": "urn:reglas-sunat:comun#/$defs/claveComprobante" } },
+          "versionUbl": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+          "vigencias": { "type": "array", "items": { "$ref": "urn:reglas-sunat:comun#/$defs/fecha" } },
+          "original": {
+            "type": "object",
+            "properties": {
+              "fechaVersion": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+              "codigos": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+              "tipoCambio": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+              "comprobantes": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+              "vigencia": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" }
+            },
+            "required": ["fechaVersion", "codigos", "tipoCambio", "comprobantes", "vigencia"],
+            "additionalProperties": false
+          },
+          "textoEliminado": {
+            "description": "Partes tachadas de las celdas",
+            "type": "object",
+            "additionalProperties": { "type": "string" }
+          },
+          "origen": { "$ref": "urn:reglas-sunat:comun#/$defs/origen" }
+        },
+        "required": ["id", "fechaVersion", "codigos", "campo", "tipoCambio", "detalle", "comprobantes", "versionUbl", "vigencias", "original", "origen"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["cambios"],
+  "additionalProperties": false
+}

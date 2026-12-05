@@ -1,0 +1,419 @@
+{
+  "numero": "51",
+  "nombre": "Código de tipo de operación",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    },
+    {
+      "clave": "comprobantesAsociados",
+      "titulo": "Tipo de Comprobante asociado"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 533
+  },
+  "entradas": [
+    {
+      "codigo": "0101",
+      "descripcion": "Venta interna no sujeta a Detracción o Percepción",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": true
+    },
+    {
+      "codigo": "0112",
+      "descripcion": "Venta Interna - Sustenta Gastos Deducibles Persona Natural",
+      "comprobantesAsociados": {
+        "texto": "Factura",
+        "comprobantes": [
+          "factura"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0113",
+      "descripcion": "Venta Interna-NRUS",
+      "comprobantesAsociados": {
+        "texto": "Boleta",
+        "comprobantes": [
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0200",
+      "descripcion": "Exportación de Bienes",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0201",
+      "descripcion": "Exportación de Servicios – Prestación servicios realizados íntegramente en el país",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0202",
+      "descripcion": "Exportación de Servicios – Prestación de servicios de hospedaje No Domiciliado",
+      "comprobantesAsociados": {
+        "texto": "Factura",
+        "comprobantes": [
+          "factura"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0203",
+      "descripcion": "Exportación de Servicios – Transporte de navieras",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0204",
+      "descripcion": "Exportación de Servicios – Servicios a naves y aeronaves de bandera extranjera",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0205",
+      "descripcion": "Exportación de Servicios - Servicios que conformen un Paquete Turístico",
+      "comprobantesAsociados": {
+        "texto": "Factura",
+        "comprobantes": [
+          "factura"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0206",
+      "descripcion": "Exportación de Servicios – Servicios complementarios al transporte de carga",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0207",
+      "descripcion": "Exportación de Servicios – Suministro de energía eléctrica a favor de sujetos domiciliados en ZED",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0208",
+      "descripcion": "Exportación de Servicios – Prestación servicios realizados parcialmente en el extranjero",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0301",
+      "descripcion": "Operaciones con Carta de porte aéreo (emitidas en el ámbito nacional)",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0302",
+      "descripcion": "Operaciones de Transporte ferroviario de pasajeros",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0401",
+      "descripcion": "Ventas no domiciliados que no califican como exportación",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0501",
+      "descripcion": "Compra interna",
+      "comprobantesAsociados": {
+        "texto": "Liquidación de compra",
+        "comprobantes": [
+          "liquidacion-compra"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0502",
+      "descripcion": "Anticipos",
+      "comprobantesAsociados": {
+        "texto": "Liquidación de compra",
+        "comprobantes": [
+          "liquidacion-compra"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "0503",
+      "descripcion": "Compra de oro",
+      "comprobantesAsociados": {
+        "texto": "Liquidación de compra",
+        "comprobantes": [
+          "liquidacion-compra"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1001",
+      "descripcion": "Operación Sujeta a Detracción",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1002",
+      "descripcion": "Operación Sujeta a Detracción- Recursos Hidrobiológicos",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1003",
+      "descripcion": "Operación Sujeta a Detracción- Servicios de Transporte Pasajeros",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1004",
+      "descripcion": "Operación Sujeta a Detracción- Servicios de Transporte Carga",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2001",
+      "descripcion": "Operación Sujeta a Percepción",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2002",
+      "descripcion": "Operación sujeta a Retención de Renta de segunda categoría",
+      "comprobantesAsociados": {
+        "texto": "Factura",
+        "comprobantes": [
+          "factura"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2100",
+      "descripcion": "Créditos a empresas",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2101",
+      "descripcion": "Créditos de consumo revolvente",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2102",
+      "descripcion": "Créditos de consumo no revolvente",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2103",
+      "descripcion": "Otras operaciones no gravadas - Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2104",
+      "descripcion": "Otras operaciones no gravadas - Empresas del sistema de seguros",
+      "comprobantesAsociados": {
+        "texto": "Factura, Boletas",
+        "comprobantes": [
+          "factura",
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2105",
+      "descripcion": "Comprobante emitido por AFP",
+      "comprobantesAsociados": {
+        "texto": "Boleta",
+        "comprobantes": [
+          "boleta"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2106",
+      "descripcion": "Venta Nacional a Turistas - Tax Free",
+      "comprobantesAsociados": {
+        "texto": "Factura",
+        "comprobantes": [
+          "factura"
+        ]
+      },
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

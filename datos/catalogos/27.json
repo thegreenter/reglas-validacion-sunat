@@ -1,0 +1,46 @@
+{
+  "numero": "27",
+  "nombre": "Indicador de primera vivienda",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 525
+  },
+  "entradas": [
+    {
+      "codigo": "0",
+      "descripcion": "Sin indicador",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1",
+      "descripcion": "Calificado para crédito Mi Vivienda / Techo Propio",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2",
+      "descripcion": "Libre disposición de la AFP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3",
+      "descripcion": "Calificado como primera vivienda de acuerdo a la información proporcionada por el cliente (para créditos otorgados a partir del 01.01.2013)",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

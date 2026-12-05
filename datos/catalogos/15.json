@@ -1,0 +1,292 @@
+{
+  "numero": "15",
+  "nombre": "Códigos de elementos adicionales en la factura y boleta electrónica",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 209
+  },
+  "entradas": [
+    {
+      "codigo": "1000",
+      "descripcion": "Monto en Letras",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1002",
+      "descripcion": "Leyenda \"TRANSFERENCIA GRATUITA DE UN BIEN Y/O SERVICIO PRESTADO GRATUITAMENTE\"",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2000",
+      "descripcion": "Leyenda “COMPROBANTE DE PERCEPCIÓN”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2001",
+      "descripcion": "Leyenda “BIENES TRANSFERIDOS EN LA AMAZONÍA REGIÓN SELVAPARA SER CONSUMIDOS EN LA MISMA\"",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2002",
+      "descripcion": "Leyenda “SERVICIOS PRESTADOS EN LA AMAZONÍA REGIÓN SELVA PARA SER CONSUMIDOS EN LA MISMA”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2003",
+      "descripcion": "Leyenda “CONTRATOS DE CONSTRUCCIÓN EJECUTADOS EN LA AMAZONÍA REGIÓN SELVA”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2004",
+      "descripcion": "Leyenda “Agencia de Viaje - Paquete turístico”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2005",
+      "descripcion": "Leyenda “Venta realizada por emisor itinerante”",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2006",
+      "descripcion": "Leyenda: Operación sujeta a detracción",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2007",
+      "descripcion": "Leyenda: Operación sujeta a IVAP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2010",
+      "descripcion": "Restitución Simplificado de Derechos Arancelarios",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3000",
+      "descripcion": "Detracciones: CODIGO DE BB Y SS SUJETOS A DETRACCION",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3001",
+      "descripcion": "Detracciones: NUMERO DE CTA EN EL BN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3002",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos-Nombre y matrícula de la embarcación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3003",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos-Tipo y cantidad de especie vendida",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3004",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos -Lugar de descarga",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3005",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos -Fecha de descarga",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3006",
+      "descripcion": "Detracciones: Transporte Bienes vía terrestre – Numero Registro MTC",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3007",
+      "descripcion": "Detracciones: Transporte Bienes vía terrestre – configuración vehicular",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3008",
+      "descripcion": "Detracciones: Transporte Bienes vía terrestre – punto de origen",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3009",
+      "descripcion": "Detracciones: Transporte Bienes vía terrestre – punto destino",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3010",
+      "descripcion": "Detracciones: Transporte Bienes vía terrestre – valor referencial preliminar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4000",
+      "descripcion": "Beneficio hospedajes: Código País de emisión del pasaporte",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4001",
+      "descripcion": "Beneficio hospedajes: Código País de residencia del sujeto no domiciliado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4002",
+      "descripcion": "Beneficio Hospedajes: Fecha de ingreso al país",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4003",
+      "descripcion": "Beneficio Hospedajes: Fecha de ingreso al establecimiento",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4004",
+      "descripcion": "Beneficio Hospedajes: Fecha de salida del establecimiento",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4005",
+      "descripcion": "Beneficio Hospedajes: Número de días de permanencia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4006",
+      "descripcion": "Beneficio Hospedajes: Fecha de consumo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4007",
+      "descripcion": "Beneficio Hospedajes: Paquete turístico - Nombres y Apellidos del Huésped",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4008",
+      "descripcion": "Beneficio Hospedajes: Paquete turístico – Tipo documento identidad del huésped",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4009",
+      "descripcion": "Beneficio Hospedajes: Paquete turístico – Numero de documento identidad de huésped",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5000",
+      "descripcion": "Proveedores Estado: Número de Expediente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5001",
+      "descripcion": "Proveedores Estado : Código de unidad ejecutora",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5002",
+      "descripcion": "Proveedores Estado : N° de proceso de selección",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5003",
+      "descripcion": "Proveedores Estado : N° de contrato",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6000",
+      "descripcion": "Comercialización de Oro : Código Unico Concesión Minera",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6001",
+      "descripcion": "Comercialización de Oro : N° declaración compromiso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6002",
+      "descripcion": "Comercialización de Oro : N° Reg. Especial .Comerci. Oro",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6003",
+      "descripcion": "Comercialización de Oro : N° Resolución que autoriza Planta de Beneficio",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6004",
+      "descripcion": "Comercialización de Oro : Ley Mineral (% concent. oro)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6005",
+      "descripcion": "Comercialización de Oro : Naturaleza del mineral",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6006",
+      "descripcion": "Comercialización de Oro : Nombre del derecho minero",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7000",
+      "descripcion": "Primera venta de mercancia identificable entre usuarios de la zona comercial",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7001",
+      "descripcion": "Venta exonerada del IGV-ISC-IPM. Prohibida la venta fuera de la zona comercial de Tacna",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

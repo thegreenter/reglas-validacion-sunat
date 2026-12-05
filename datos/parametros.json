@@ -1,0 +1,358 @@
+{
+  "parametros": [
+    {
+      "codigo": "001",
+      "nombre": "Tipo de cambio",
+      "argumento": {
+        "descripcion": "Moneda+Fecha de cambio",
+        "tipo": "an14",
+        "formato": "XXX-YYYYMMDD\nDonde: XXX es moneda\nYYYYMMDD es fecha de cambio"
+      },
+      "valor": {
+        "descripcion": "Monto del tipo de cambio",
+        "tipo": "n..8",
+        "formato": "(5 enteros, 3 decimales)"
+      }
+    },
+    {
+      "codigo": "002",
+      "nombre": "Regimen de percepción",
+      "argumento": {
+        "descripcion": "Código de tipo de regimen de percepción",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Porcentaje de la percepción",
+        "tipo": "n..8",
+        "formato": "(5 enteros, 3 decimales)"
+      }
+    },
+    {
+      "codigo": "003",
+      "nombre": "Regimen de retención",
+      "argumento": {
+        "descripcion": "Código de tipo de regimen de retención",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Porcentaje de la retención",
+        "tipo": "n..8",
+        "formato": "(5 enteros, 3 decimales)"
+      }
+    },
+    {
+      "codigo": "004",
+      "nombre": "Plazo máximo de envío",
+      "argumento": {
+        "descripcion": "Código de comprobante",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Número de días",
+        "tipo": "n..3",
+        "formato": "(3 enteros)"
+      }
+    },
+    {
+      "codigo": "005",
+      "nombre": "Catálogo 5",
+      "argumento": {
+        "descripcion": "Código de tipos de tributos",
+        "tipo": "n4",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Código internacional + Categoría de impuesto",
+        "tipo": null,
+        "formato": "XXX-Y\nDonde: XXX: es código internacional\nY: es categoría de impuesto"
+      },
+      "catalogo": "05"
+    },
+    {
+      "codigo": "006",
+      "nombre": "Catálogo 6",
+      "argumento": {
+        "descripcion": "Código de tipo de documento de identidad",
+        "tipo": "an1",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción del tipo de documento de identidad",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "06"
+    },
+    {
+      "codigo": "007",
+      "nombre": "Catálogo 7",
+      "argumento": {
+        "descripcion": "Código de tipo de afectación del IGV",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción del tipo de afectación del IGV",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "07"
+    },
+    {
+      "codigo": "008",
+      "nombre": "Catálogo 8",
+      "argumento": {
+        "descripcion": "Código de tipos de sistema de cálculo del ISC",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de tipos de sistemas de cálculo del ISC",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "08"
+    },
+    {
+      "codigo": "009",
+      "nombre": "Catálogo 14",
+      "argumento": {
+        "descripcion": "Código de otros conceptos tributarios",
+        "tipo": "n4",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de otros conceptos tributarios",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "14"
+    },
+    {
+      "codigo": "010",
+      "nombre": "Catálogo 16",
+      "argumento": {
+        "descripcion": "Código de tipo de precio de venta unitario",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de tipo de precio de venta unitario",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "16"
+    },
+    {
+      "codigo": "011",
+      "nombre": "Catálogo 17",
+      "argumento": {
+        "descripcion": "Código de tipo de operación",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de tipo de operación",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "17"
+    },
+    {
+      "codigo": "012",
+      "nombre": "Tasa IGV",
+      "argumento": {
+        "descripcion": "Fecha de inicio de tasa IGV",
+        "tipo": "n8",
+        "formato": "YYYYMMDD"
+      },
+      "valor": {
+        "descripcion": "Tasa de IGV",
+        "tipo": "n..8",
+        "formato": "(5 enteros, 3 decimales)"
+      }
+    },
+    {
+      "codigo": "013",
+      "nombre": "Catálogo 9",
+      "argumento": {
+        "descripcion": "Código de tipo de nota de crédito",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de tipo de nota de crédito",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "09"
+    },
+    {
+      "codigo": "014",
+      "nombre": "Catálogo 10",
+      "argumento": {
+        "descripcion": "Código de tipo de nota de débito",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de tipo de nota de débito",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "10"
+    },
+    {
+      "codigo": "015",
+      "nombre": "Catálogo 1",
+      "argumento": {
+        "descripcion": "Código de tipo de documento",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de tipo de documento",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "01"
+    },
+    {
+      "codigo": "016",
+      "nombre": "Catálogo 13",
+      "argumento": {
+        "descripcion": "Código de ubigeo",
+        "tipo": "n6",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de ubigeo",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "13"
+    },
+    {
+      "codigo": "017",
+      "nombre": "Catálogo 11",
+      "argumento": {
+        "descripcion": "Códigos de tipo de valor de venta (resumen diario)",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de tipo de valor de venta",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "11"
+    },
+    {
+      "codigo": "018",
+      "nombre": "Catálogo 19",
+      "argumento": {
+        "descripcion": "Código de estado del ítem (resumen diario)",
+        "tipo": "n1",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de estado del ítem",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "19"
+    },
+    {
+      "codigo": "019",
+      "nombre": "Catálogo 22",
+      "argumento": {
+        "descripcion": "Código de regimen de percepciones",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de regimen de percepciones",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "22"
+    },
+    {
+      "codigo": "020",
+      "nombre": "Catálogo 21",
+      "argumento": {
+        "descripcion": "Código de documentos relacionados (sólo guía de remisión electrónica)",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de documentos relacionados",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "21"
+    },
+    {
+      "codigo": "021",
+      "nombre": "Catálogo 20",
+      "argumento": {
+        "descripcion": "Código de motivo de traslado",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de motivo de traslado",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "20"
+    },
+    {
+      "codigo": "022",
+      "nombre": "Catálogo 18",
+      "argumento": {
+        "descripcion": "Código de modalidad de transporte",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Descripción de modalidad de transporte",
+        "tipo": "an..100",
+        "formato": null
+      },
+      "catalogo": "18"
+    },
+    {
+      "codigo": "023",
+      "nombre": "Catálogo 23",
+      "argumento": {
+        "descripcion": "Código de regimen de retenciones",
+        "tipo": "n2",
+        "formato": null
+      },
+      "valor": {
+        "descripcion": "Tasa de retenciones",
+        "tipo": "n..8",
+        "formato": "(5 enteros, 3 decimales)"
+      },
+      "catalogo": "23"
+    },
+    {
+      "codigo": "024",
+      "nombre": "Tasa Vigente del IVAP",
+      "argumento": {
+        "descripcion": "Fecha",
+        "tipo": "an14",
+        "formato": "YYYYMMDD\nDonde: YYYYMMDD es fecha."
+      },
+      "valor": {
+        "descripcion": "Tasa Vigente",
+        "tipo": "n..8",
+        "formato": "(5 enteros, 3 decimales)"
+      }
+    }
+  ]
+}

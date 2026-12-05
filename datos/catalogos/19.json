@@ -1,0 +1,40 @@
+{
+  "numero": "19",
+  "nombre": "Código de estado del ítem (resumen diario)",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 295
+  },
+  "entradas": [
+    {
+      "codigo": "1",
+      "descripcion": "Adicionar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2",
+      "descripcion": "Modificar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3",
+      "descripcion": "Anulado",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

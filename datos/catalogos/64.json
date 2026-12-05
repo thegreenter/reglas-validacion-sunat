@@ -1,0 +1,244 @@
+{
+  "numero": "64",
+  "nombre": "Aeropuertos del Perú",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "nombre",
+      "titulo": "Nombre"
+    },
+    {
+      "clave": "ubigeo",
+      "titulo": "Ubigeo",
+      "referencia": "13"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 959
+  },
+  "entradas": [
+    {
+      "codigo": "AQP",
+      "nombre": "Rodríguez Ballón",
+      "ubigeo": "040104",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ANS",
+      "nombre": "Andahuaylas",
+      "ubigeo": "030201",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ATA",
+      "nombre": "Comandante FAP Germán Arias Graciani",
+      "ubigeo": "020604",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AYP",
+      "nombre": "Coronel FAP Alfredo Mendívil Duarte",
+      "ubigeo": "050113",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CJA",
+      "nombre": "Mayor Gral. FAP Armando Revoredo Iglesias",
+      "ubigeo": "060108",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CHM",
+      "nombre": "Tnte. FAP Jaime De Montruil M.",
+      "ubigeo": "021809",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CUZ",
+      "nombre": "Alejandro Velazco Astete",
+      "ubigeo": "080108",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CHH",
+      "nombre": "Chachapoyas",
+      "ubigeo": "010101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CIX",
+      "nombre": "Capitán FAP José Quiñones G.",
+      "ubigeo": "140101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HUU",
+      "nombre": "Alférez FAP David Figueroa Fernandini",
+      "ubigeo": "100101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ILO",
+      "nombre": "Ilo",
+      "ubigeo": "180301",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IQT",
+      "nombre": "Coronel FAP Francisco Secada Vignetta",
+      "ubigeo": "160101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JAE",
+      "nombre": "Jaén - Shumba",
+      "ubigeo": "060802",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JJI",
+      "nombre": "Juanjuí",
+      "ubigeo": "220601",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JUL",
+      "nombre": "Manco Cápac",
+      "ubigeo": "211101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JAU",
+      "nombre": "Francisco Carlé",
+      "ubigeo": "120430",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LIM",
+      "nombre": "Internacional Jorge Chávez",
+      "ubigeo": "070101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MBP",
+      "nombre": "Moyobamba",
+      "ubigeo": "220101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PIO",
+      "nombre": "Capitán FAP Renán Elías Olivera",
+      "ubigeo": "110506",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PIU",
+      "nombre": "Capitán FAP Carlos Concha Iberico",
+      "ubigeo": "200104",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PCL",
+      "nombre": "Capitán FAP David Abensur Rengifo",
+      "ubigeo": "250105",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PEM",
+      "nombre": "Padre Aldamiz",
+      "ubigeo": "170101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RIJ",
+      "nombre": "Juan Simons Vela - Rioja",
+      "ubigeo": "220801",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TCQ",
+      "nombre": "Coronel FAP Carlos Ciriani Santa Rosa",
+      "ubigeo": "230101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TYL",
+      "nombre": "Capitán FAP Montes Arias",
+      "ubigeo": "200701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TPP",
+      "nombre": "Cadete FAP Guillermo del Castillo Paredes",
+      "ubigeo": "220901",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TIG",
+      "nombre": "Tingo María",
+      "ubigeo": "100601",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TRU",
+      "nombre": "Capitán FAP Carlos Martínez Pinillos",
+      "ubigeo": "130104",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TBP",
+      "nombre": "Capitán FAP Pedro Canga Rodríguez",
+      "ubigeo": "240101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ATG",
+      "nombre": "Atalaya - Tnte. Gral. Gerardo Pérez Pinedo",
+      "ubigeo": "250201",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YMS",
+      "nombre": "Moisés Benzaquen Rengifo",
+      "ubigeo": "160201",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

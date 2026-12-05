@@ -1,0 +1,712 @@
+{
+  "numero": "55",
+  "nombre": "Código de identificación del concepto tributario",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 662
+  },
+  "entradas": [
+    {
+      "codigo": "3001",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos-Matrícula de la embarcación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3002",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos-Nombre de la embarcación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3003",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos-Tipo de especie vendida",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3004",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos-Lugar de descarga",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3005",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos-Fecha de descarga",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3006",
+      "descripcion": "Detracciones: Recursos Hidrobiológicos-Cantidad de especie vendida",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3050",
+      "descripcion": "Transportre Terreste - Número de asiento",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3051",
+      "descripcion": "Transporte Terrestre - Información de manifiesto de pasajeros",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3052",
+      "descripcion": "Transporte Terrestre - Número de documento de identidad del pasajero",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3053",
+      "descripcion": "Transporte Terrestre - Tipo de documento de identidad del pasajero",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3054",
+      "descripcion": "Transporte Terrestre - Nombres y apellidos del pasajero",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3055",
+      "descripcion": "Transporte Terrestre - Ciudad o lugar de destino - Ubigeo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3056",
+      "descripcion": "Transporte Terrestre - Ciudad o lugar de destino - Dirección detallada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3057",
+      "descripcion": "Transporte Terrestre - Ciudad o lugar de origen - Ubigeo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3058",
+      "descripcion": "Transporte Terrestre - Ciudad o lugar de origen - Dirección detallada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3059",
+      "descripcion": "Transporte Terrestre - Fecha de inicio programado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "3060",
+      "descripcion": "Transporte Terrestre - Hora de inicio programado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4000",
+      "descripcion": "Beneficio Hospedajes-Paquete turístico: Código de país de emisión del pasaporte",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4001",
+      "descripcion": "Beneficio Hospedajes: Código de país de residencia del sujeto no domiciliado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4002",
+      "descripcion": "Beneficio Hospedajes: Fecha de ingreso al país",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4003",
+      "descripcion": "Beneficio Hospedajes: Fecha de Ingreso al Establecimiento",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4004",
+      "descripcion": "Beneficio Hospedajes: Fecha de Salida del Establecimiento",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4005",
+      "descripcion": "Beneficio Hospedajes: Número de Días de Permanencia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4006",
+      "descripcion": "Beneficio Hospedajes: Fecha de Consumo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4007",
+      "descripcion": "Beneficio Hospedajes-Paquete turístico: Nombres y apellidos del huesped",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4008",
+      "descripcion": "Beneficio Hospedajes-Paquete turístico: Tipo de documento de identidad del huesped",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4009",
+      "descripcion": "Beneficio Hospedajes-Paquete turístico: Número de documento de identidad del huesped",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4030",
+      "descripcion": "Carta Porte Aéreo: Lugar de origen - Código de ubigeo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4031",
+      "descripcion": "Carta Porte Aéreo: Lugar de origen - Dirección detallada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4032",
+      "descripcion": "Carta Porte Aéreo: Lugar de destino - Código de ubigeo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4033",
+      "descripcion": "Carta Porte Aéreo: Lugar de destino - Dirección detallada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4040",
+      "descripcion": "BVME transporte ferroviario: Pasajero - Apellidos y Nombres",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4041",
+      "descripcion": "BVME transporte ferroviario: Pasajero - Tipo de documento de identidad",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4042",
+      "descripcion": "BVME transporte ferroviario: Servicio transporte: Ciudad o lugar de origen - Código de ubigeo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4043",
+      "descripcion": "BVME transporte ferroviario: Servicio transporte: Ciudad o lugar de origen - Dirección detallada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4044",
+      "descripcion": "BVME transporte ferroviario: Servicio transporte: Ciudad o lugar de destino - Código de ubigeo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4045",
+      "descripcion": "BVME transporte ferroviario: Servicio transporte: Ciudad o lugar de destino - Dirección detallada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4046",
+      "descripcion": "BVME transporte ferroviario: Servicio transporte:Número de asiento",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4047",
+      "descripcion": "BVME transporte ferroviario: Servicio transporte: Hora programada de inicio de viaje",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4048",
+      "descripcion": "BVME transporte ferroviario: Servicio transporte: Fecha programada de inicio de viaje",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4049",
+      "descripcion": "BVME transporte ferroviario: Pasajero - Número de documento de identidad",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4060",
+      "descripcion": "Regalía Petrolera: Decreto Supremo de aprobación del contrato",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4061",
+      "descripcion": "Regalía Petrolera: Area de contrato (Lote)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4062",
+      "descripcion": "Regalía Petrolera: Periodo de pago - Fecha de inicio",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4063",
+      "descripcion": "Regalía Petrolera: Periodo de pago - Fecha de fin",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "4064",
+      "descripcion": "Regalía Petrolera: Fecha de Pago",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5000",
+      "descripcion": "Proveedores Estado: Número de Expediente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5001",
+      "descripcion": "Proveedores Estado: Código de Unidad Ejecutora",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5002",
+      "descripcion": "Proveedores Estado: N° de Proceso de Selección",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5003",
+      "descripcion": "Proveedores Estado: N° de Contrato",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5010",
+      "descripcion": "Numero de Placa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5011",
+      "descripcion": "Categoria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5012",
+      "descripcion": "Marca",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5013",
+      "descripcion": "Modelo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5014",
+      "descripcion": "Color",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5015",
+      "descripcion": "Motor",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5016",
+      "descripcion": "Combustible",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5017",
+      "descripcion": "Form. Rodante",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5018",
+      "descripcion": "VIN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5019",
+      "descripcion": "Serie/Chasis",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5020",
+      "descripcion": "Año fabricacion",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5021",
+      "descripcion": "Año modelo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5022",
+      "descripcion": "Version",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5023",
+      "descripcion": "Ejes",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5024",
+      "descripcion": "Asientos",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5025",
+      "descripcion": "Pasajeros",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5026",
+      "descripcion": "Ruedas",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5027",
+      "descripcion": "Carroceria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5028",
+      "descripcion": "Potencia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5029",
+      "descripcion": "Cilindros",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5030",
+      "descripcion": "Ciliindrada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5031",
+      "descripcion": "Peso Bruto",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5032",
+      "descripcion": "Peso Neto",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5033",
+      "descripcion": "Carga Util",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5034",
+      "descripcion": "Longitud",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5035",
+      "descripcion": "Altura",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5036",
+      "descripcion": "Ancho",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5060",
+      "descripcion": "Gas Natural - Lectura Anterior",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5061",
+      "descripcion": "Gas Natural - Lectura Actual",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5062",
+      "descripcion": "Gas Natural - Volumen consumido a Condiciones de lectura",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5063",
+      "descripcion": "Gas Natural - Factor de correccion del volumen",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5064",
+      "descripcion": "Gas Natural - Volumen a condiciones Estandares",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5065",
+      "descripcion": "Gas Natural - Volumen facturado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "5066",
+      "descripcion": "Gas Natural - Poder Calorifico Superior Promedio del Gas",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6000",
+      "descripcion": "Comercialización de Oro: Código Unico Concesión Minera",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6001",
+      "descripcion": "Comercialización de Oro: N° declaración compromiso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6002",
+      "descripcion": "Comercialización de Oro: N° Reg. Especial .Comerci. Oro",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6003",
+      "descripcion": "Comercialización de Oro: N° Resolución que autoriza Planta de Beneficio",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6004",
+      "descripcion": "Comercialización de Oro: Ley Mineral (% concent. oro)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6005",
+      "descripcion": "Comercialización de Oro : Naturaleza del mineral",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "6006",
+      "descripcion": "Comercialización de Oro : Nombre del derecho minero",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7000",
+      "descripcion": "Gastos Art. 37 Renta: Número de Placa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7001",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Tipo de préstamo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7002",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Indicador de Primera Vivienda",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7003",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Partida Registral",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7004",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Número de contrato",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7005",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Fecha de otorgamiento del crédito",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7006",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Dirección del predio - Código de ubigeo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7007",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Dirección del predio - Dirección completa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7008",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Dirección del predio - Urbanización",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7009",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Dirección del predio - Provincia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7010",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Dirección del predio - Distrito",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7011",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Dirección del predio - Departamento",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7012",
+      "descripcion": "Empresas del sistema financiero y cooperativas de ahorro y crédito no autorizadas a captar recursos del público: Monto del crédito otorgado (capital)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7013",
+      "descripcion": "Empresas del sistema de seguro: Número de póliza",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7014",
+      "descripcion": "Empresas del sistema de seguro: Fecha de inicio/término de vigencia de cobertura",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7015",
+      "descripcion": "Empresas del sistema de seguro: Tipo de seguro",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7016",
+      "descripcion": "Empresas del sistema de seguro: Suma asegurada / alcance de cobertura o monto",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7017",
+      "descripcion": "AFP: CUSPP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7018",
+      "descripcion": "AFP: Periodo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7019",
+      "descripcion": "AFP: Monto del interes moratorio",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7020",
+      "descripcion": "Partida arancelaria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7021",
+      "descripcion": "Numero de declaracion aduanera (DAM)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7022",
+      "descripcion": "Indicador de bien normalizado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "7023",
+      "descripcion": "Numero de serie en la DAM o DS",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

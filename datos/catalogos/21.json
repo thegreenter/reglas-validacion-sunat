@@ -1,0 +1,58 @@
+{
+  "numero": "21",
+  "nombre": "Código de documentos relacionados (sólo guía de remisión electrónica)",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 319
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Numeración DAM",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Número de orden de entrega",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Número SCOP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Número de manifiesto de carga",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Número de constancia de detracción",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "06",
+      "descripcion": "Otros",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

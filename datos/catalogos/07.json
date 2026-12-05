@@ -1,0 +1,160 @@
+{
+  "numero": "07",
+  "nombre": "Código de tipo de afectación del IGV",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    },
+    {
+      "clave": "codigoTributo",
+      "titulo": "Codigo de tributo",
+      "referencia": "05"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 100
+  },
+  "entradas": [
+    {
+      "codigo": "10",
+      "descripcion": "Gravado - Operación Onerosa",
+      "codigoTributo": "1000",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "11",
+      "descripcion": "Gravado – Retiro por premio",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12",
+      "descripcion": "Gravado – Retiro por donación",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "13",
+      "descripcion": "Gravado – Retiro",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "14",
+      "descripcion": "Gravado – Retiro por publicidad",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "15",
+      "descripcion": "Gravado – Bonificaciones",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "16",
+      "descripcion": "Gravado – Retiro por entrega a trabajadores",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "17",
+      "descripcion": "Gravado - IVAP",
+      "codigoTributo": "1016 o 9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "20",
+      "descripcion": "Exonerado - Operación Onerosa",
+      "codigoTributo": "9997",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "21",
+      "descripcion": "Exonerado - Transferencia gratuita",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "30",
+      "descripcion": "Inafecto - Operación Onerosa",
+      "codigoTributo": "9998",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "31",
+      "descripcion": "Inafecto – Retiro por Bonificación",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "32",
+      "descripcion": "Inafecto – Retiro",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "33",
+      "descripcion": "Inafecto – Retiro por Muestras Médicas",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "34",
+      "descripcion": "Inafecto - Retiro por Convenio Colectivo",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "35",
+      "descripcion": "Inafecto – Retiro por premio",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "36",
+      "descripcion": "Inafecto - Retiro por publicidad",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "37",
+      "descripcion": "Inafecto - Transferencia gratuita",
+      "codigoTributo": "9996",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "40",
+      "descripcion": "Exportación de Bienes o Servicios",
+      "codigoTributo": "9995 o 9996",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

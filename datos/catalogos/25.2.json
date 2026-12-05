@@ -1,0 +1,113 @@
+{
+  "numero": "25.2",
+  "nombre": "Código de producto SUNAT",
+  "estado": "eliminado",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código de Producto SUNAT"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Bien sujeto a detracción"
+    }
+  ],
+  "padre": "25",
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 480
+  },
+  "entradas": [
+    {
+      "codigo": "10171503",
+      "descripcion": "Harina, polvo y \"pellets\" de pescado, crustáceos, moluscos y demás invertebrados acuáticos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "11101600",
+      "descripcion": "Minerales metálicos no auríferos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "11101714",
+      "descripcion": "Plomo",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "11111600",
+      "descripcion": "Piedra",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "11111700",
+      "descripcion": "Arena",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "11121600",
+      "descripcion": "Madera",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "11140000",
+      "descripcion": "Chatarra y materiales de desecho",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50111500",
+      "descripcion": "Carnes y despojos comestibles",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50120000",
+      "descripcion": "Recursos hidrobiológicos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50151600",
+      "descripcion": "Aceite de pescado",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50161509",
+      "descripcion": "Caña de Azúcar",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50171500",
+      "descripcion": "Páprika",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50203205",
+      "descripcion": "Lecha cruda entera",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "50403200",
+      "descripcion": "Maíz amarillo",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "codigo": "11111111",
+      "descripcion": "Bienes gravados con el IGV por renuncia a la exoneración",
+      "estado": "eliminada",
+      "resaltada": true
+    }
+  ]
+}

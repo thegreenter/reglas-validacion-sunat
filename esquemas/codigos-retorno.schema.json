@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:codigos-retorno",
+  "title": "Codigos de retorno (hoja CodigosRetorno)",
+  "type": "object",
+  "properties": {
+    "codigos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "codigo": { "$ref": "urn:reglas-sunat:comun#/$defs/codigoRetorno" },
+          "descripcion": { "type": "string" },
+          "categoria": {
+            "description": "Derivada del rango del codigo. La severidad efectiva es el 'tipo' de cada regla",
+            "enum": ["excepcion", "error", "observacion"]
+          },
+          "estado": { "enum": ["vigente", "eliminado"] },
+          "resaltado": { "type": "boolean" }
+        },
+        "required": ["codigo", "descripcion", "categoria", "estado", "resaltado"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["codigos"],
+  "additionalProperties": false
+}

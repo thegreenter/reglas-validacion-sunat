@@ -1,0 +1,476 @@
+{
+  "listados": [
+    {
+      "clave": "contribuyentes",
+      "nombre": "Listado de contribuyentes",
+      "alcance": "Todo los contribuyentes",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Numero del RUC del contribuyente",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "ind_estado",
+          "descripcion": "Indicador de estado del contribuyente",
+          "pk": false,
+          "tipo": "n2"
+        },
+        {
+          "nombre": "ind_condicion",
+          "descripcion": "Indicador de condición del domicilio fiscal",
+          "pk": false,
+          "tipo": "n2"
+        }
+      ]
+    },
+    {
+      "clave": "padrones",
+      "nombre": "Listado de los padrones de los contribuyentes",
+      "alcance": "Todo los contribuyentes",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Numero del RUC del contribuyente",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "ind_padron",
+          "descripcion": "Indicador del padrón del contribuyente",
+          "pk": true,
+          "tipo": "n2",
+          "formato": "01: Agente de percepción de ventas internas\n02: Agente de percepción de combustibles\n03: Agente de retención\n04: Exceptuada de la percepción\n05: Exportador de Servicios\n10: Buen contribuyente\n11: Autorizado a versión UBL 2.0\n12: Obligado a enviar código de producto\n13: Afiliados al SEE-Empresas supervisadas\n14: Inscrito en el Registro de Establecimientos Autorizados (REA)"
+        }
+      ]
+    },
+    {
+      "clave": "contribuyentes-asociados",
+      "nombre": "Listado de contribuyentes asociados a los emisores",
+      "alcance": "De los contribuyentes asociados al OSE",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Número de RUC del emisor",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "num_ruc_asociado",
+          "descripcion": "Número de RUC del asociado",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "ind_tip_asociacion",
+          "descripcion": "Indicador de tipo de asociación",
+          "pk": true,
+          "tipo": "n1",
+          "observaciones": "1: PSE\n2: OSE"
+        },
+        {
+          "nombre": "fec_inicio",
+          "descripcion": "Fecha de inicio",
+          "pk": true,
+          "tipo": "an10",
+          "observaciones": "YYYY-MM-DD"
+        },
+        {
+          "nombre": "fec_fin",
+          "descripcion": "Fecha de fin (fecha de solicitud de la baja)",
+          "pk": false,
+          "tipo": "an10",
+          "observaciones": "YYYY-MM-DD"
+        }
+      ]
+    },
+    {
+      "clave": "certificados-emisor",
+      "nombre": "Listado de certificados del emisor",
+      "alcance": "De los contribuyentes asociados al OSE",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Número de RUC del emisor",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "num_id_ca",
+          "descripcion": "Número del ID del CA",
+          "pk": true,
+          "tipo": "n10"
+        },
+        {
+          "nombre": "num_id_cd",
+          "descripcion": "Número del ID de la serie del certificado digital",
+          "pk": true,
+          "tipo": "an..100"
+        },
+        {
+          "nombre": "fec_alta",
+          "descripcion": "Fecha de alta",
+          "pk": true,
+          "tipo": "an25",
+          "observaciones": "YYYY-MM-DD HH:MM:SS.nnnnn"
+        },
+        {
+          "nombre": "fec_baja",
+          "descripcion": "Fecha de baja",
+          "pk": false,
+          "tipo": "an25",
+          "observaciones": "YYYY-MM-DD HH:MM:SS.nnnnn"
+        }
+      ]
+    },
+    {
+      "clave": "comprobantes-electronicos",
+      "nombre": "Listado de comprobantes de pago electrónicos",
+      "alcance": "De los contribuyentes asociados al OSE",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Numero de RUC del emisor",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "cod_cpe",
+          "descripcion": "Código de tipo de comprobante",
+          "pk": true,
+          "tipo": "n2"
+        },
+        {
+          "nombre": "num_serie_cpe",
+          "descripcion": "Numero de serie del comprobante",
+          "pk": true,
+          "tipo": "an4"
+        },
+        {
+          "nombre": "num_cpe",
+          "descripcion": "Numero del comprobante",
+          "pk": true,
+          "tipo": "n..8"
+        },
+        {
+          "nombre": "ind_estado_cpe",
+          "descripcion": "Indicador de estado del comprobante",
+          "pk": false,
+          "tipo": "n1",
+          "observaciones": "2: Anulado\n1: Aceptado\n0: Rechazado"
+        },
+        {
+          "nombre": "fec_emision_cpe",
+          "descripcion": "Fecha y hora de emisión del comprobante",
+          "pk": false,
+          "tipo": "an25",
+          "observaciones": "YYYY-MM-DD HH:MM:SS.nnnnn"
+        },
+        {
+          "nombre": "mto_importe_cpe",
+          "descripcion": "Monto del importe total",
+          "pk": false,
+          "tipo": "n..23",
+          "observaciones": "Para mantener la estructura del archivo, se enviará con cero (0) este campo"
+        },
+        {
+          "nombre": "cod_moneda_cpe",
+          "descripcion": "Codigo de moneda del comprobante",
+          "pk": false,
+          "tipo": "an3",
+          "observaciones": "Para mantener la estructura del archivo, se enviará con valor vacío este campo"
+        },
+        {
+          "nombre": "cod_mot_traslado",
+          "descripcion": "Código de motivo de traslado",
+          "pk": false,
+          "tipo": "n2",
+          "observaciones": "Información exclusiva si el comprobante es guía de remisión."
+        },
+        {
+          "nombre": "cod_mod_traslado",
+          "descripcion": "Código de modalidad de traslado",
+          "pk": false,
+          "tipo": "n2",
+          "observaciones": "Información exclusiva si el comprobante es guía de remisión."
+        },
+        {
+          "nombre": "ind_transbordo",
+          "descripcion": "Indicador de transbordo programado",
+          "pk": false,
+          "tipo": "n1",
+          "observaciones": "Información exclusiva si el comprobante es guía de remisión.\n1: Con transbordo programado\n0: Sin transbordo programado"
+        },
+        {
+          "nombre": "fec_ini_traslado",
+          "descripcion": "Fecha de inicio de traslado",
+          "pk": false,
+          "tipo": "n1",
+          "observaciones": "Información exclusiva si el comprobante es guía de remisión."
+        },
+        {
+          "nombre": "ind_for_pag",
+          "descripcion": "Indicador de forma de pago",
+          "pk": false,
+          "tipo": "n1",
+          "observaciones": "Información exclusiva si el comprobante es factura.\n0: Contado\n1: Crédito"
+        },
+        {
+          "nombre": "Ind_percepcion",
+          "descripcion": "Indicador de percepción",
+          "pk": false,
+          "tipo": "n1",
+          "observaciones": "Información exclusiva si el comprobante es factura o boleta (envío individual)\n0: No tiene percepción\n1: Si tiene percepción"
+        }
+      ]
+    },
+    {
+      "clave": "autorizaciones-fisicos",
+      "nombre": "Listado de autorizaciones de comprobantes de pago físicos",
+      "alcance": "De los contribuyentes asociados al OSE",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Número de RUC del emisor",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "cod_cpe",
+          "descripcion": "Código de tipo de comprobante",
+          "pk": true,
+          "tipo": "n2"
+        },
+        {
+          "nombre": "num_serie_cpe",
+          "descripcion": "Número de serie del comprobante",
+          "pk": true,
+          "tipo": "n4"
+        },
+        {
+          "nombre": "num_ini_cpe",
+          "descripcion": "Número de inicio del comprobante",
+          "pk": true,
+          "tipo": "n8"
+        },
+        {
+          "nombre": "num_fin_cpe",
+          "descripcion": "Número de fin del comprobante",
+          "pk": false,
+          "tipo": "n8"
+        }
+      ]
+    },
+    {
+      "clave": "autorizaciones-contingencia",
+      "nombre": "Listado de autorizaciones de rangos de contingencia",
+      "alcance": "De los contribuyentes asociados al OSE",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Número de RUC del emisor",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "cod_cpe",
+          "descripcion": "Código de tipo de comprobante",
+          "pk": true,
+          "tipo": "n2"
+        },
+        {
+          "nombre": "num_serie_cpe",
+          "descripcion": "Número de serie del comprobante",
+          "pk": true,
+          "tipo": "n4"
+        },
+        {
+          "nombre": "num_ini_cpe",
+          "descripcion": "Número de inicio del comprobante",
+          "pk": true,
+          "tipo": "n8"
+        },
+        {
+          "nombre": "num_fin_cpe",
+          "descripcion": "Número de fin del comprobante",
+          "pk": false,
+          "tipo": "n8"
+        }
+      ]
+    },
+    {
+      "clave": "parametros",
+      "nombre": "Parámetros",
+      "alcance": "Para todos los OSEs",
+      "campos": [
+        {
+          "nombre": "cod_parametro",
+          "descripcion": "Código de parámetro",
+          "pk": true,
+          "tipo": "n3",
+          "observaciones": "001: Tipo de cambio\n002: Regimen de percepción\n003: Regimen de retención"
+        },
+        {
+          "nombre": "cod_argumento",
+          "descripcion": "Código de argumento",
+          "pk": true,
+          "tipo": "an..25",
+          "observaciones": "Ver hoja de parámetros"
+        },
+        {
+          "nombre": "des_argumento",
+          "descripcion": "Descripción del argumento",
+          "pk": false,
+          "tipo": "an..100",
+          "observaciones": "Ver hoja de parámetros"
+        }
+      ]
+    },
+    {
+      "clave": "establecimientos-anexos",
+      "nombre": "Listado de Establecimientos Anexos",
+      "alcance": "De los contribuyentes asociados al OSE",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Numero de RUC del emisor",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "cod_estab",
+          "descripcion": "Código de establecimiento anexo",
+          "pk": true,
+          "tipo": "n4"
+        },
+        {
+          "nombre": "cod_tip_estab",
+          "descripcion": "Tipo de establecimiento anexo",
+          "pk": false,
+          "tipo": "n2"
+        }
+      ]
+    },
+    {
+      "clave": "padrones-con-vigencia",
+      "nombre": "Listado de padrones con vigencia",
+      "alcance": "De los contribuyentes asociados al OSE",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Numero del RUC del contribuyente",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "ind_padron",
+          "descripcion": "Tipo de padrón",
+          "pk": true,
+          "tipo": "n2",
+          "observaciones": "01: Autorizado a IGV 10%\n02: Sujetos sin capacidad operativa (SSCO)"
+        },
+        {
+          "nombre": "fec_inivig",
+          "descripcion": "Fecha de inicio de vigencia",
+          "pk": true,
+          "tipo": "an10",
+          "observaciones": "YYYY-MM-DD"
+        },
+        {
+          "nombre": "fec_finvig",
+          "descripcion": "Fecha de fin de vigencia",
+          "pk": false,
+          "tipo": "an10",
+          "observaciones": "YYYY-MM-DD"
+        }
+      ]
+    },
+    {
+      "clave": "otros-documentos-electronicos",
+      "nombre": "Listado de otros documentos electrónicos",
+      "alcance": "De los contribuyentes asociados al OSE",
+      "campos": [
+        {
+          "nombre": "num_ruc",
+          "descripcion": "Numero de RUC del emisor",
+          "pk": true,
+          "tipo": "n11"
+        },
+        {
+          "nombre": "cod_cpe",
+          "descripcion": "Código de tipo de documento",
+          "pk": true,
+          "tipo": "n2"
+        },
+        {
+          "nombre": "num_serie",
+          "descripcion": "Numero de serie del comprobante",
+          "pk": true,
+          "tipo": "an4"
+        },
+        {
+          "nombre": "num_cpe",
+          "descripcion": "Numero del comprobante",
+          "pk": true,
+          "tipo": "n..8"
+        },
+        {
+          "nombre": "ind_estado_cpe",
+          "descripcion": "Indicador de estado del comprobante",
+          "pk": false,
+          "tipo": "n1",
+          "observaciones": "2: Anulado\n1: Aceptado\n0: Rechazado"
+        },
+        {
+          "nombre": "fec_emision_cpe",
+          "descripcion": "Fecha y hora de emisión del comprobante",
+          "pk": false,
+          "tipo": "an19",
+          "observaciones": "YYYY-MM-DD HH:MM:SS"
+        },
+        {
+          "nombre": "campo libre",
+          "descripcion": "Campo no usado",
+          "observaciones": "Se envía cero (0)"
+        },
+        {
+          "nombre": "cod_moneda_cpe",
+          "descripcion": "Codigo de moneda del comprobante",
+          "pk": false,
+          "tipo": "an3"
+        },
+        {
+          "nombre": "campo libre",
+          "descripcion": "Campo no usado",
+          "observaciones": "Se envía vacío"
+        },
+        {
+          "nombre": "campo libre",
+          "descripcion": "Campo no usado",
+          "observaciones": "Se envía vacío"
+        },
+        {
+          "nombre": "campo libre",
+          "descripcion": "Campo no usado",
+          "observaciones": "Se envía vacío"
+        },
+        {
+          "nombre": "campo libre",
+          "descripcion": "Campo no usado",
+          "observaciones": "Se envía vacío"
+        },
+        {
+          "nombre": "campo libre",
+          "descripcion": "Campo no usado",
+          "observaciones": "Se envía vacío"
+        },
+        {
+          "nombre": "campo libre",
+          "descripcion": "Campo no usado",
+          "observaciones": "Se envía vacío"
+        }
+      ]
+    }
+  ]
+}

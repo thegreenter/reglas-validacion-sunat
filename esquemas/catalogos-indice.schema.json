@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:catalogos-indice",
+  "title": "Indice de catalogos",
+  "type": "object",
+  "properties": {
+    "catalogos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "numero": { "$ref": "urn:reglas-sunat:comun#/$defs/numeroCatalogo" },
+          "nombre": { "type": "string" },
+          "estado": { "enum": ["vigente", "eliminado"] },
+          "fuente": { "enum": ["excel", "externa"] },
+          "archivo": { "type": "string" },
+          "cantidad": { "type": "integer", "minimum": 0 },
+          "padre": { "$ref": "urn:reglas-sunat:comun#/$defs/numeroCatalogo" }
+        },
+        "required": ["numero", "nombre", "estado", "fuente", "archivo", "cantidad"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["catalogos"],
+  "additionalProperties": false
+}

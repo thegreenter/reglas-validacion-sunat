@@ -1,0 +1,330 @@
+{
+  "comprobante": "general",
+  "hoja": "General",
+  "secciones": [
+    {
+      "titulo": "",
+      "campos": [
+        {
+          "id": "GEN.campo",
+          "numeros": [],
+          "dato": "",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": null,
+              "tagUblOriginal": null,
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "GEN-0100-1",
+                  "codigo": "0100",
+                  "tipo": "ERR",
+                  "condicion": "Problema con el servicio de recepción de comprobantes",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 3
+                  }
+                },
+                {
+                  "id": "GEN-0109-1",
+                  "codigo": "0109",
+                  "tipo": "ERR",
+                  "condicion": "Problema con la autenticación del servicio (usuario y contraseña con los que se invoca el servicio)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 4
+                  }
+                },
+                {
+                  "id": "GEN-0111-1",
+                  "codigo": "0111",
+                  "tipo": "ERR",
+                  "condicion": "El usuario que invoca el servicio no es emisor ni PSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes-asociados"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 5
+                  },
+                  "listadosOriginal": "Contribuyentes asociados a los emisores"
+                },
+                {
+                  "id": "GEN-0151-1",
+                  "codigo": "0151",
+                  "tipo": "ERR",
+                  "condicion": "El nombre del archivo enviado no tiene la estructura RRRRRRRRRRR-TT-SSSS-NNNNNNNN.zip o RRRRRRRRRRR-TT-SSSS-NNNNNNNN.ZIP\nDonde:\n- RRRRRRRRRR: Número de RUC\n- TT: Tipo de documento: 01, 03, 04, 07, 08, 20, 25, 28, 30, 34, 40, 42 y 56\n- SSSS: Serie:\nPara tipo de documento 01, 03, 07, 08, 30, 34 y 42:\nNumérico de 4 dígitos o alfanumérico que empieza con F y B\nPara tipo de documento 04:\nAlfanumérico que empieza con L\nPara tipo de documento 20:\nNumérico de 4 dígitos o alfanumérico que empieza con R\nPara tipo de documento 40:\nNumérico de 4 dígitos o alfanumérico que empieza con P\nPara tipo de documento 25:\nNumérico de 4 dígitos o alfanumérico que empieza con F\nPara tipo de documento 28:\nAlfanumérico de 4 dígitos\nPara tipo de documento 56:\nAlfanumérico que empieza con C\n- NNNNNNNN: Número correlativo del archivo. En el caso del tipo de documento '28' y '56' la longitud puede ser de hasta de 9 posiciones\nNota:\n* El campo 'Número de RUC' espera que el valor inicie con 1 o 2.",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 6
+                  }
+                },
+                {
+                  "id": "GEN-0151-2",
+                  "codigo": "0151",
+                  "tipo": "ERR",
+                  "condicion": "El nombre del archivo enviado no tiene la estructura RRRRRRRRRRR-TT-AAAAMMDD-NNNN.zip o RRRRRRRRRRR-TT-AAAAMMDD-NNNNN.ZIP\nDonde: RRRRRRRRRR: Número de RUC, TT: Tipo de archivo (RA, RC o RR), AAAAMMDD: Fecha, NNNNN: Número correlativo del archivo\nNota:\n* En el campo 'Número correlativo del archivo' espera un valor mínimo de 1 y máximo de 99999.\n* El campo 'Número de RUC' espera que el valor inicie con 1 o 2.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 7
+                  }
+                },
+                {
+                  "id": "GEN-0154-1",
+                  "codigo": "0154",
+                  "tipo": "ERR",
+                  "condicion": "El usuario que invoca el servicio es diferente al RUC del archivo (emisor) y no existe relación vigente entre el usuario que invoca el servicio y el RUC del archivo (relación PSE).\nLa relación PSE y emisor, se considera vigente hasta el 7mo día calendario del mes siguiente de la revocación de la autorización (es decir, la vigencia es hasta el 7mo dia calendario del mes siguiente a la fecha indicada en el campo fec_fin del listado)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes-asociados"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 8
+                  },
+                  "listadosOriginal": "Contribuyentes asociados a los emisores"
+                },
+                {
+                  "id": "GEN-0155-1",
+                  "codigo": "0155",
+                  "tipo": "ERR",
+                  "condicion": "El archivo ZIP esta vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 9
+                  }
+                },
+                {
+                  "id": "GEN-0156-1",
+                  "codigo": "0156",
+                  "tipo": "ERR",
+                  "condicion": "El archivo ZIP esta corrupto",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "GEN-0157-1",
+                  "codigo": "0157",
+                  "tipo": "ERR",
+                  "condicion": "El archivo ZIP no tiene archivos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "GEN-0158-1",
+                  "codigo": "0158",
+                  "tipo": "ERR",
+                  "condicion": "El archivo ZIP tiene más de un archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 12
+                  }
+                },
+                {
+                  "id": "GEN-0159-1",
+                  "codigo": "0159",
+                  "tipo": "ERR",
+                  "condicion": "El nombre del archivo XML no tiene la estructura RRRRRRRRRRR-01-SSSS-NNNNNNNN.xml o RRRRRRRRRRR-01-SSSS-NNNNNNNN.XML\n(Donde: RRRRRRRRRR: RUC, SSSS: Serie, NNNNNNNN: Número)\nPara tipo de documento 01, 03, 07, 08, 30, 34 y 42:\nNumérico de 4 dígitos o alfanumérico que empieza con F y B\nPara tipo de documento 04:\nAlfanumérico que empieza con L\nPara tipo de documento 20:\nNumérico de 4 dígitos o alfanumérico que empieza con R\nPara tipo de documento 40:\nNumérico de 4 dígitos o alfanumérico que empieza con P\nPara tipo de documento 25:\nNumérico de 4 dígitos o alfanumérico que empieza con F\nPara tipo de documento 28:\nAlfanumérico de 4 dígitos\nPara tipo de documento 56:\nAlfanumérico que empieza con C\n- NNNNNNNN: Número correlativo del archivo. En el caso del tipo de documento '28' o '56' la longitud puede ser de hasta de 9 posiciones.",
+                  "estado": "vigente",
+                  "resaltada": true,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 13
+                  }
+                },
+                {
+                  "id": "GEN-0160-1",
+                  "codigo": "0160",
+                  "tipo": "ERR",
+                  "condicion": "El archivo XML esta vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 14
+                  }
+                },
+                {
+                  "id": "GEN-0161-1",
+                  "codigo": "0161",
+                  "tipo": "ERR",
+                  "condicion": "El nombre del archivo XML no coincide con el nombre del archivo ZIP",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 15
+                  }
+                },
+                {
+                  "id": "GEN-0306-1",
+                  "codigo": "0306",
+                  "tipo": "ERR",
+                  "condicion": "No se puede leer (parsear) el archivo XML, incluye validación de XSD",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 16
+                  }
+                },
+                {
+                  "id": "GEN-2325-1",
+                  "codigo": "2325",
+                  "tipo": "ERR",
+                  "condicion": "ID del certificado del comprobante no corresponde con el ID del certificado del contribuyente o del PSE al que está afiliado el contribuyente.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "certificados-emisor"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 17
+                  },
+                  "listadosOriginal": "Certificados del emisor"
+                },
+                {
+                  "id": "GEN-2326-1",
+                  "codigo": "2326",
+                  "tipo": "ERR",
+                  "condicion": "El certificado del contribuyente (RUC que invoca el servicio) del listado tiene fecha de baja menor a la fecha de emisión del comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "certificados-emisor"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 18
+                  },
+                  "listadosOriginal": "Certificados del emisor"
+                },
+                {
+                  "id": "GEN-1078-1",
+                  "codigo": "1078",
+                  "tipo": "ERR",
+                  "condicion": "El emisor del comprobante envía desde SEE-Desde los sistemas del contribuyente y no se encuentra autorizado a utilizar este sistema de emisión\nNota: No aplica para SEE-OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 19
+                  }
+                },
+                {
+                  "id": "GEN-2335-1",
+                  "codigo": "2335",
+                  "tipo": "ERR",
+                  "condicion": "La firma no coincide con el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General ",
+                    "fila": 20
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

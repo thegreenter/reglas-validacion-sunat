@@ -1,0 +1,2640 @@
+{
+  "comprobante": "doae-atribucion",
+  "hoja": "DOAE-Atribución",
+  "secciones": [
+    {
+      "titulo": "Datos del Documento de Atribución Electrónico",
+      "campos": [
+        {
+          "id": "DOAE.version-del-ubl",
+          "numeros": [
+            1
+          ],
+          "dato": "Versión del UBL",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:UBLVersionID",
+              "tagUblOriginal": "/Invoice/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "\"2.1\"",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-2075-1",
+                  "codigo": "2075",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 4
+                  }
+                },
+                {
+                  "id": "DOAE-2074-1",
+                  "codigo": "2074",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '2.1'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.version-de-la-estructura-del-documento",
+          "numeros": [
+            2
+          ],
+          "dato": "Versión de la estructura del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:CustomizationID",
+              "tagUblOriginal": "/Invoice/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "\"2.0\"",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-2073-1",
+                  "codigo": "2073",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 6
+                  }
+                },
+                {
+                  "id": "DOAE-2072-1",
+                  "codigo": "2072",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '2.0'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 7
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:CustomizationID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4256-1",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 8
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.numeracion-conformada-por-serie-y-numero-correlativo",
+          "numeros": [
+            3
+          ],
+          "dato": "Numeración, conformada por serie y número correlativo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:ID",
+              "tagUblOriginal": "/Invoice/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-1035-1",
+                  "codigo": "1035",
+                  "tipo": "ERR",
+                  "condicion": "El número de serie del Tag UBL es diferente al número de serie del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 9
+                  }
+                },
+                {
+                  "id": "DOAE-1036-1",
+                  "codigo": "1036",
+                  "tipo": "ERR",
+                  "condicion": "El número de comprobante del Tag UBL es diferente al número de comprobante del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "DOAE-1001-1",
+                  "codigo": "1001",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL no tiene el formato:\n- [F][A-Z0-9]{3}-[0-9]{1,8}\n- [0-9]{4}-[0-9]{1,8}\nNota: No se admite el valor cero como número correlativo.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "DOAE-1033-1",
+                  "codigo": "1033",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie NO empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "otros-documentos-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 12
+                  },
+                  "listadosOriginal": "Otros documentos electrónicos"
+                },
+                {
+                  "id": "DOAE-1032-1",
+                  "codigo": "1032",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 2\n\nSi la serie NO empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 0 o 2",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "otros-documentos-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 13
+                  },
+                  "listadosOriginal": "Otros documentos electrónicos"
+                },
+                {
+                  "id": "DOAE-3207-1",
+                  "codigo": "3207",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-fisicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 14
+                  },
+                  "listadosOriginal": "Autorizaciones de comprobantes físicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.periodo-tributario-de-atribucion",
+          "numeros": [
+            4
+          ],
+          "dato": "Periodo Tributario de Atribución",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoicePeriod/cbc:DescriptionCode",
+              "tagUblOriginal": "/Invoice/cac:InvoicePeriod/cbc:DescriptionCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n6",
+                "tipo": "n",
+                "max": 6,
+                "min": 6
+              },
+              "formato": "AAAAMM",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-3545-1",
+                  "codigo": "3545",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 15
+                  }
+                },
+                {
+                  "id": "DOAE-3546-1",
+                  "codigo": "3546",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL no cumple con el formato AAAAMM",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 16
+                  }
+                },
+                {
+                  "id": "DOAE-3547-1",
+                  "codigo": "3547",
+                  "tipo": "ERR",
+                  "condicion": "El valor de MM (posiciones 5 y 6) del valor del Tag UBL no se encuentra en el rango 01<=MM<=12",
+                  "estado": "eliminada",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 17
+                  }
+                },
+                {
+                  "id": "DOAE-3548-1",
+                  "codigo": "3548",
+                  "tipo": "ERR",
+                  "condicion": "El valor de AAAA (posiciones 1 al 4) del valor del Tag UBL es mayor al año actual",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 18
+                  }
+                },
+                {
+                  "id": "DOAE-4445-1",
+                  "codigo": "4445",
+                  "tipo": "OBS",
+                  "condicion": "El mes MM y año AAAA no corresponde al mes y año de la 'Fecha de emisión'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 19
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.fecha-de-emision",
+          "numeros": [
+            5
+          ],
+          "dato": "Fecha de emisión",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:IssueDate",
+              "tagUblOriginal": "/Invoice/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-2108-1",
+                  "codigo": "2108",
+                  "tipo": "ERR",
+                  "condicion": "Si serie del documento no inicia con número:\nLa diferencia entre la fecha de recepción del XML y el valor del Tag UBL es mayor al plazo máximo vigente.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 20
+                  }
+                },
+                {
+                  "id": "DOAE-2329-1",
+                  "codigo": "2329",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor a dos días de la fecha de envío del comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 21
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.tipo-de-documento",
+          "numeros": [
+            7
+          ],
+          "dato": "Tipo de documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode",
+              "tagUblOriginal": "/Invoice/cbc:InvoiceTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "\"25\"",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-1004-1",
+                  "codigo": "1004",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 23
+                  }
+                },
+                {
+                  "id": "DOAE-1003-1",
+                  "codigo": "1003",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al tipo de documento del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "01"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 24
+                  },
+                  "listadosOriginal": "Catálogo\n(001)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode/@listAgencyName",
+              "tagUblOriginal": "@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4251-1",
+                  "codigo": "4251",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 25
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode/@listName",
+              "tagUblOriginal": "@listName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Tipo de Documento\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4252-1",
+                  "codigo": "4252",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Tipo de Documento'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 26
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode/@listURI",
+              "tagUblOriginal": "@listURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo01\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4253-1",
+                  "codigo": "4253",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo01'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 27
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.tipo-de-moneda-en-la-cual-se-emite-el-documento-de",
+          "numeros": [
+            8
+          ],
+          "dato": "Tipo de moneda en la cual se emite el documento de atribución",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:DocumentCurrencyCode",
+              "tagUblOriginal": "/Invoice/cbc:DocumentCurrencyCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-2070-1",
+                  "codigo": "2070",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 28
+                  }
+                },
+                {
+                  "id": "DOAE-3088-1",
+                  "codigo": "3088",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 29
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                },
+                {
+                  "id": "DOAE-2337-1",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "La moneda de los montos atribuidos y totales de comprobantes es diferente al valor del Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 30
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:DocumentCurrencyCode/@listID",
+              "tagUblOriginal": "@listID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"ISO 4217 Alpha\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4254-1",
+                  "codigo": "4254",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'ISO 4217 Alpha'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 31
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:DocumentCurrencyCode/@listName",
+              "tagUblOriginal": "@listName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Currency\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4252-2",
+                  "codigo": "4252",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Currency'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 32
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:DocumentCurrencyCode/@listAgencyName",
+              "tagUblOriginal": "@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"United Nations Economic Commission for Europe\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4251-2",
+                  "codigo": "4251",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'United Nations Economic Commission for Europe'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 33
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del Emisor",
+      "campos": [
+        {
+          "id": "DOAE.numero-de-ruc",
+          "numeros": [
+            10
+          ],
+          "dato": "Número de RUC",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID (Número de RUC)",
+              "descripcionTag": "Número de RUC",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an11",
+                "tipo": "an",
+                "max": 11,
+                "min": 11
+              },
+              "formato": "n11",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-3089-1",
+                  "codigo": "3089",
+                  "tipo": "ERR",
+                  "condicion": "Existe más de un Tag UBL cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 37
+                  }
+                },
+                {
+                  "id": "DOAE-1034-1",
+                  "codigo": "1034",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al RUC del nombre del XML",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 38
+                  }
+                },
+                {
+                  "id": "DOAE-2010-1",
+                  "codigo": "2010",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL tiene un ind_estado diferente '00' en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 39
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DOAE-2011-1",
+                  "codigo": "2011",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL tiene un ind_condicion igual a '12' en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 40
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID@schemeID (Tipo de documento de identidad)",
+              "descripcionTag": "Tipo de documento de identidad",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"6\"",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-1008-1",
+                  "codigo": "1008",
+                  "tipo": "ERR",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 41
+                  }
+                },
+                {
+                  "id": "DOAE-1007-1",
+                  "codigo": "1007",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '6'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 42
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Documento de Identidad\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4255-1",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Documento de Identidad'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 43
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4256-2",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 44
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeURI",
+              "tagUblOriginal": "@schemeURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo06\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4257-1",
+                  "codigo": "4257",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo06'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 45
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.nombre-comercial",
+          "numeros": [
+            11
+          ],
+          "dato": "Nombre comercial",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyName/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyName/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-4092-1",
+                  "codigo": "4092",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, el formato del Tag UBL es diferente a alfanumérico de 3 hasta 250 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 46
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.apellidos-y-nombres-denominacion-o-razon-social",
+          "numeros": [
+            12
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-1037-1",
+                  "codigo": "1037",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 47
+                  }
+                },
+                {
+                  "id": "DOAE-4338-1",
+                  "codigo": "4338",
+                  "tipo": "OBS",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 250 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 48
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.domicilio-fiscal",
+          "numeros": [
+            13
+          ],
+          "dato": "Domicilio fiscal",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:AddressLine/cbc:Line",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:AddressLine/cbc:Line (Dirección completa y detallada)",
+              "descripcionTag": "Dirección completa y detallada",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..200",
+                "tipo": "an",
+                "max": 200
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-4094-1",
+                  "codigo": "4094",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, El formato del Tag UBL es diferente a alfanumérico de 3 a 200 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 49
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CitySubdivisionName",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CitySubdivisionName (Urbanización)",
+              "descripcionTag": "Urbanización",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..25",
+                "tipo": "an",
+                "max": 25
+              },
+              "formato": null,
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4095-1",
+                  "codigo": "4095",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, el formato del Tag UBL es diferente a alfanumérico de 1 a 25 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 50
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CityName",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CityName (Provincia)",
+              "descripcionTag": "Provincia",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4096-1",
+                  "codigo": "4096",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag, el formato del Tag UBL es diferente a alfanumérico de 1 a 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 51
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:ID (Código de ubigeo)",
+              "descripcionTag": "Código de ubigeo",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an6",
+                "tipo": "an",
+                "max": 6,
+                "min": 6
+              },
+              "formato": "(Catálogo N.° 13)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-4093-1",
+                  "codigo": "4093",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "13"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 52
+                  },
+                  "listadosOriginal": "Catálogo\n(013)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:INEI\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4256-3",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:INEI'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 53
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Ubigeos\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4255-2",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Ubigeos'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 54
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CountrySubentity",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:CountrySubentity (Departamento)",
+              "descripcionTag": "Departamento",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4097-1",
+                  "codigo": "4097",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el Tag UBL, el formato del Tag UBL es diferente a alfanumérico de 1 a 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 55
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:District",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:District (Distrito)",
+              "descripcionTag": "Distrito",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4098-1",
+                  "codigo": "4098",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el Tag UBL, el formato del Tag UBL es diferente a alfanumérico de 1 a 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 56
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode (Código de país)",
+              "descripcionTag": "Código de país",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 04)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-4041-1",
+                  "codigo": "4041",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es diferente a PE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "04"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 57
+                  },
+                  "listadosOriginal": "Catálogo\n(004)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode/@listID",
+              "tagUblOriginal": "@listID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"ISO 3166-1\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4254-2",
+                  "codigo": "4254",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'ISO 3166-1'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 58
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode/@listAgencyName",
+              "tagUblOriginal": "@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "'\"United Nations Economic Commission for Europe\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4251-3",
+                  "codigo": "4251",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'United Nations Economic Commission for Europe'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 59
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cac:Country/cbc:IdentificationCode/@listName",
+              "tagUblOriginal": "@listName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Country\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4252-3",
+                  "codigo": "4252",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Country'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 60
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del Partícipe",
+      "campos": [
+        {
+          "id": "DOAE.tipo-y-numero-de-documento-del-particpe",
+          "numeros": [
+            14
+          ],
+          "dato": "Tipo y número de documento del partícpe",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID (Número de documento)",
+              "descripcionTag": "Número de documento",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-3090-1",
+                  "codigo": "3090",
+                  "tipo": "ERR",
+                  "condicion": "Existe más de un Tag UBL en el XML cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 62
+                  }
+                },
+                {
+                  "id": "DOAE-2014-1",
+                  "codigo": "2014",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 63
+                  }
+                },
+                {
+                  "id": "DOAE-2017-1",
+                  "codigo": "2017",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Tipo de documento del adquiriente o usuario' es '6', el formato del Tag UBL es diferente a numérico de 11 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 64
+                  }
+                },
+                {
+                  "id": "DOAE-1083-1",
+                  "codigo": "1083",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Tipo de documento del adquiriente o usuario' es '6', el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 65
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DOAE-4013-1",
+                  "codigo": "4013",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Tipo de documento del adquiriente o usuario' es '6', el valor del Tag UBL tiene un ind_estado diferente a 00 en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 66
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DOAE-4014-1",
+                  "codigo": "4014",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Tipo de documento del adquiriente o usuario' es '6', el valor del Tag UBL tiene un ind_condicion igual a '12' en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 67
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID@schemeID (Tipo de documento de identidad)",
+              "descripcionTag": "Tipo de documento de identidad",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 06)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-2015-1",
+                  "codigo": "2015",
+                  "tipo": "ERR",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 68
+                  }
+                },
+                {
+                  "id": "DOAE-2800-1",
+                  "codigo": "2800",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '6'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "06"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 69
+                  },
+                  "listadosOriginal": "Catálogo\n(006)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Documento de Identidad\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4255-3",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Documento de Identidad'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 70
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4256-4",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 71
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeURI",
+              "tagUblOriginal": "@schemeURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo06\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DOAE-4257-2",
+                  "codigo": "4257",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo06'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 72
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.apellidos-y-nombres-denominacion-o-razon-social-del",
+          "numeros": [
+            15
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social del partícipe",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DOAE-2021-1",
+                  "codigo": "2021",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 73
+                  }
+                },
+                {
+                  "id": "DOAE-2022-1",
+                  "codigo": "2022",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de 3 hasta 250 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 74
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del Contrato de Colaboración Empresarial",
+      "campos": [
+        {
+          "id": "DOAE.n-de-resolucion",
+          "numeros": [
+            16
+          ],
+          "dato": "N.° de Resolución",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:ContractDocumentReference/cbc:DocumentStatusCode",
+              "tagUblOriginal": "/Invoice/cac:ContractDocumentReference/cbc:DocumentStatusCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..21",
+                "tipo": "an",
+                "max": 21
+              },
+              "formato": "NNN-NNN-NNNNNNN/SUNAT",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-3550-1",
+                  "codigo": "3550",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 76
+                  }
+                },
+                {
+                  "id": "DOAE-4446-1",
+                  "codigo": "4446",
+                  "tipo": "OBS",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico hasta 21 caracteres (solo se permite letras mayúsculas, números, '-' y '/', no se permite ningún otro 'whitespace character': espacio, salto de línea, tab, fin de línea, etc. Tampoco se permite solo espacios en blanco o solamente ceros)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 77
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.n-de-contrato",
+          "numeros": [
+            17
+          ],
+          "dato": "N.° de Contrato",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:ContractDocumentReference/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:ContractDocumentReference/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-3551-1",
+                  "codigo": "3551",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 78
+                  }
+                },
+                {
+                  "id": "DOAE-4447-1",
+                  "codigo": "4447",
+                  "tipo": "OBS",
+                  "condicion": "Si el formato del Tag UBL es diferente a alfanumérico de 1 a 30 caractéres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 79
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.porcentaje-de-atribucion",
+          "numeros": [
+            18
+          ],
+          "dato": "Porcentaje de Atribución",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:ContractDocumentReference/cac:IssuerParty/cac:PartyLegalEntity/cac:ShareholderParty/cbc:PartecipationPercent",
+              "tagUblOriginal": "/Invoice/cac:ContractDocumentReference/cac:IssuerParty/cac:PartyLegalEntity/cac:ShareholderParty/cbc:PartecipationPercent",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..5",
+                "tipo": "an",
+                "max": 5
+              },
+              "formato": "n(2,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-3552-1",
+                  "codigo": "3552",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 80
+                  }
+                },
+                {
+                  "id": "DOAE-3553-1",
+                  "codigo": "3553",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de hasta 2 enteros y hasta 2 decimales",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 81
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Detalle de montos de Crédito Fiscal, Costos y Gastos por atribuir y atribuidos",
+      "campos": [
+        {
+          "id": "DOAE.numero-de-orden-del-item",
+          "numeros": [
+            19
+          ],
+          "dato": "Número de orden del Item",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "n1",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-2023-1",
+                  "codigo": "2023",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de numérico de 1 dígito; o, es igual cero.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 83
+                  }
+                },
+                {
+                  "id": "DOAE-2752-1",
+                  "codigo": "2752",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL no debe repetirse en el /Invoice",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 84
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.indicador-de-tipo-de-monto",
+          "numeros": [
+            20
+          ],
+          "dato": "Indicador de tipo de monto",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:SellersItemIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:SellersItemIdentification/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"1\" Valor de operaciones afectas IGV\n\"2\" Valor de operaciones no afectas IGV\n\"3\" IGV de operaciones afectas\n\"4\" Costos y Gastos no afectos IGV",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-3554-1",
+                  "codigo": "3554",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 85
+                  }
+                },
+                {
+                  "id": "DOAE-3555-1",
+                  "codigo": "3555",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de '1', '2', '3' y '4'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 86
+                  }
+                },
+                {
+                  "id": "DOAE-3556-1",
+                  "codigo": "3556",
+                  "tipo": "ERR",
+                  "condicion": "Si existe otra línea con el mismo valor del Tag UBL (existe otro cac:SellersItemIdentification/cbc.id con el mismo valor)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 87
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.descripcion-del-monto",
+          "numeros": [
+            21
+          ],
+          "dato": "Descripción del monto",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cbc:Description",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cbc:Description",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..200",
+                "tipo": "an",
+                "max": 200
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-4448-1",
+                  "codigo": "4448",
+                  "tipo": "OBS",
+                  "condicion": "Si el formato del Tag UBL es diferente a alfanumérico de 1 a 200 caractéres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 88
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.monto-por-atribuir",
+          "numeros": [
+            22
+          ],
+          "dato": "Monto por atribuir",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Price/cbc:PriceAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Price/cbc:PriceAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-3557-1",
+                  "codigo": "3557",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 89
+                  }
+                },
+                {
+                  "id": "DOAE-2067-1",
+                  "codigo": "2067",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 90
+                  }
+                },
+                {
+                  "id": "DOAE-3558-1",
+                  "codigo": "3558",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Indicador de tipo de monto' es '1' (Valor de Operaciones afectas IGV) , y campo 'IGV de operaciones afectas' no existe o es cero, el valor del Tag UBL es diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 91
+                  }
+                },
+                {
+                  "id": "DOAE-3559-1",
+                  "codigo": "3559",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Indicador de tipo de monto' es '3' (IGV de operaciones afectas), y campo 'Valor de operaciones afectas - IGV' no existe o es cero, el valor del Tag UBL es diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 92
+                  }
+                },
+                {
+                  "id": "DOAE-4449-1",
+                  "codigo": "4449",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Indicador de tipo de monto' es '3' (IGV de operaciones afectas), el valor del Tag UBL es diferente de cero y mayor que el campo 'Valor de operaciones afectas IGV' por 0.18, con una tolerancia de +1 (se permite que pueda ser mayor hasta por 1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 93
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Price/cbc:PriceAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-2337-2",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 94
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.monto-atribuido",
+          "numeros": [
+            23
+          ],
+          "dato": "Monto atribuido",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-2370-1",
+                  "codigo": "2370",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 95
+                  }
+                },
+                {
+                  "id": "DOAE-3560-1",
+                  "codigo": "3560",
+                  "tipo": "ERR",
+                  "condicion": "Si el campo 'Monto a atribuir' es igual a cero, el valor del Tag UBL es diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 96
+                  }
+                },
+                {
+                  "id": "DOAE-3561-1",
+                  "codigo": "3561",
+                  "tipo": "ERR",
+                  "condicion": "Si el campo 'Monto por atribuir' es mayor a cero, el valor del Tag UBL es diferente de 'Monto a atribuir' por 'Porcentaje de atribución' dividido entre 100, con una tolerancia de + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 97
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:LineExtensionAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-2337-3",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 98
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Resumen Importes Totales",
+      "campos": [
+        {
+          "id": "DOAE.total-montos-atribuidos",
+          "numeros": [
+            24
+          ],
+          "dato": "Total montos atribuidos",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount",
+              "tagUblOriginal": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-2043-1",
+                  "codigo": "2043",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 100
+                  }
+                },
+                {
+                  "id": "DOAE-3562-1",
+                  "codigo": "3562",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a la sumatoria de los 'Monto atribuidos' (cac:InvoiceLine/cbc:LineExtensionAmount) de los ítems, con una tolerancia + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 101
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-2337-4",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 102
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos adicionales de IGV sujeto a régimen de Recuperación Anticipada",
+      "campos": [
+        {
+          "id": "DOAE.igv-regimen-de-recuperacion-anticipada",
+          "numeros": [
+            25
+          ],
+          "dato": "IGV- Régimen de recuperación anticipada",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:TaxTotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-3563-1",
+                  "codigo": "3563",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 104
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cbc:TaxAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-2337-5",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 105
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DOAE.norma-del-regimen-de-recuperacion-anticipada",
+          "numeros": [
+            26
+          ],
+          "dato": "Norma del Régimen de recuperación anticipada",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AdditionalDocumentReference/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:AdditionalDocumentReference/cbc:ID (Número de documento)",
+              "descripcionTag": "Número de documento",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..50",
+                "tipo": "an",
+                "max": 50
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-3564-1",
+                  "codigo": "3564",
+                  "tipo": "ERR",
+                  "condicion": "Si no existe el Tag UBL o es vacío, y existe 'IGV- Régimen de recuperación anticipada' con monto mayor a cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 106
+                  }
+                },
+                {
+                  "id": "DOAE-4450-1",
+                  "codigo": "4450",
+                  "tipo": "OBS",
+                  "condicion": "Si el formato del Tag UBL es diferente a alfanumérico de hasta 50 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 107
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AdditionalDocumentReference/cbc:DocumentTypeCode",
+              "tagUblOriginal": "/Invoice/cac:AdditionalDocumentReference/cbc:DocumentTypeCode (Tipo de documento relacionado)",
+              "descripcionTag": "Tipo de documento relacionado",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "\"99\" Otros",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DOAE-4451-1",
+                  "codigo": "4451",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el \"Número de documento\", el valor del Tag UBL es diferente de '99'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DOAE-Atribución",
+                    "fila": 108
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

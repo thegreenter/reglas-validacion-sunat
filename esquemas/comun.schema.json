@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:comun",
+  "title": "Definiciones compartidas",
+  "$defs": {
+    "fecha": {
+      "description": "Fecha ISO 8601 (AAAA-MM-DD)",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "codigoRetorno": {
+      "description": "Codigo de la hoja CodigosRetorno: 4 digitos (0100-1999 excepcion, 2000-3999 error, 4000+ observacion)",
+      "type": "string",
+      "pattern": "^\\d{4}$"
+    },
+    "tipoRetorno": {
+      "description": "ERR = error (rechazo), OBS = observacion",
+      "enum": ["ERR", "OBS"]
+    },
+    "numeroCatalogo": {
+      "description": "Numero de catalogo del Anexo 8 ('01', '25', '25.1')",
+      "type": "string",
+      "pattern": "^\\d{2}(\\.\\d+)?$"
+    },
+    "codigoParametro": {
+      "type": "string",
+      "pattern": "^\\d{3}$"
+    },
+    "claveComprobante": {
+      "description": "Clave de comprobantes.json; las ultimas cuatro solo aparecen en textos libres (Control de Cambios)",
+      "enum": [
+        "general", "firma", "retencion", "percepcion", "comunicacion-baja", "resumen-diario",
+        "resumen-reversiones", "factura", "boleta", "nota-credito", "nota-debito", "liquidacion-compra",
+        "dae-adquirente", "dae-operador", "dae-seae", "doae-atribucion", "cdr-ose-resumen", "cdr-ose-comprobante",
+        "guia-remision", "servicios-publicos", "catalogos", "varios"
+      ]
+    },
+    "claveListado": {
+      "description": "Clave de listados.json (bases de datos de SUNAT)",
+      "enum": [
+        "contribuyentes", "padrones", "contribuyentes-asociados", "certificados-emisor",
+        "comprobantes-electronicos", "autorizaciones-fisicos", "autorizaciones-contingencia",
+        "parametros", "establecimientos-anexos", "padrones-con-vigencia", "otros-documentos-electronicos"
+      ]
+    },
+    "origen": {
+      "description": "Ubicacion en el Excel. Sirve para auditar; NO es un identificador (cambia entre versiones)",
+      "type": "object",
+      "properties": {
+        "hoja": { "type": "string" },
+        "fila": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["hoja", "fila"],
+      "additionalProperties": false
+    },
+    "textoONulo": { "type": ["string", "null"] }
+  }
+}

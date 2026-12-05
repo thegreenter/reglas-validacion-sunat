@@ -1,0 +1,34 @@
+{
+  "numero": "58",
+  "nombre": "Código de tipo de medidor (recibo de luz)",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 801
+  },
+  "entradas": [
+    {
+      "codigo": "1",
+      "descripcion": "Trifásico",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2",
+      "descripcion": "Monofásico",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

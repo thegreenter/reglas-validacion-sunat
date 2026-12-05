@@ -1,0 +1,1523 @@
+{
+  "numero": "04",
+  "nombre": "Código de país",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "externa",
+    "referencias": [
+      "ISO 3166-1",
+      "http://www.chemie.fu-berlin.de/diverse/doc/ISO_3166.html"
+    ],
+    "datos": {
+      "origen": "SFS",
+      "archivo": "fuente/externos/cat_04.xml",
+      "duplicadosOmitidos": 0
+    }
+  },
+  "entradas": [
+    {
+      "codigo": "AD",
+      "descripcion": "Andorra",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AE",
+      "descripcion": "United Arab Emirates (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AF",
+      "descripcion": "Afghanistan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AG",
+      "descripcion": "Antigua and Barbuda",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AI",
+      "descripcion": "Anguilla",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AL",
+      "descripcion": "Albania",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AM",
+      "descripcion": "Armenia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AO",
+      "descripcion": "Angola",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AQ",
+      "descripcion": "Antarctica",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AR",
+      "descripcion": "Argentina",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AS",
+      "descripcion": "American Samoa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AT",
+      "descripcion": "Austria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AU",
+      "descripcion": "Australia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AW",
+      "descripcion": "Aruba",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AX",
+      "descripcion": "Åland Islands",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AZ",
+      "descripcion": "Azerbaijan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BA",
+      "descripcion": "Bosnia and Herzegovina",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BB",
+      "descripcion": "Barbados",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BD",
+      "descripcion": "Bangladesh",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BE",
+      "descripcion": "Belgium",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BF",
+      "descripcion": "Burkina Faso",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BG",
+      "descripcion": "Bulgaria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BH",
+      "descripcion": "Bahrain",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BI",
+      "descripcion": "Burundi",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BJ",
+      "descripcion": "Benin",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BL",
+      "descripcion": "Saint Barthélemy",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BM",
+      "descripcion": "Bermuda",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BN",
+      "descripcion": "Brunei Darussalam",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BO",
+      "descripcion": "Bolivia (Plurinational State of)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BQ",
+      "descripcion": "Bonaire, Sint Eustatius and Saba",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BR",
+      "descripcion": "Brazil",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BS",
+      "descripcion": "Bahamas (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BT",
+      "descripcion": "Bhutan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BV",
+      "descripcion": "Bouvet Island",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BW",
+      "descripcion": "Botswana",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BY",
+      "descripcion": "Belarus",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BZ",
+      "descripcion": "Belize",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CA",
+      "descripcion": "Canada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CC",
+      "descripcion": "Cocos (Keeling) Islands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CD",
+      "descripcion": "Congo (the Democratic Republic of the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CF",
+      "descripcion": "Central African Republic (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CG",
+      "descripcion": "Congo (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CH",
+      "descripcion": "Switzerland",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CI",
+      "descripcion": "Côte d'Ivoire",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CK",
+      "descripcion": "Cook Islands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CL",
+      "descripcion": "Chile",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CM",
+      "descripcion": "Cameroon",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CN",
+      "descripcion": "China",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CO",
+      "descripcion": "Colombia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CR",
+      "descripcion": "Costa Rica",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CU",
+      "descripcion": "Cuba",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CV",
+      "descripcion": "Cabo Verde",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CW",
+      "descripcion": "Curaçao",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CX",
+      "descripcion": "Christmas Island",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CY",
+      "descripcion": "Cyprus",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CZ",
+      "descripcion": "Czechia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DE",
+      "descripcion": "Germany",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DJ",
+      "descripcion": "Djibouti",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DK",
+      "descripcion": "Denmark",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DM",
+      "descripcion": "Dominica",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DO",
+      "descripcion": "Dominican Republic (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DZ",
+      "descripcion": "Algeria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EC",
+      "descripcion": "Ecuador",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EE",
+      "descripcion": "Estonia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EG",
+      "descripcion": "Egypt",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EH",
+      "descripcion": "Western Sahara*",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ER",
+      "descripcion": "Eritrea",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ES",
+      "descripcion": "Spain",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ET",
+      "descripcion": "Ethiopia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FI",
+      "descripcion": "Finland",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FJ",
+      "descripcion": "Fiji",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FK",
+      "descripcion": "Falkland Islands (the) [Malvinas]",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FM",
+      "descripcion": "Micronesia (Federated States of)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FO",
+      "descripcion": "Faroe Islands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FR",
+      "descripcion": "France",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GA",
+      "descripcion": "Gabon",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GB",
+      "descripcion": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GD",
+      "descripcion": "Grenada",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GE",
+      "descripcion": "Georgia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GF",
+      "descripcion": "French Guiana",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GG",
+      "descripcion": "Guernsey",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GH",
+      "descripcion": "Ghana",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GI",
+      "descripcion": "Gibraltar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GL",
+      "descripcion": "Greenland",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GM",
+      "descripcion": "Gambia (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GN",
+      "descripcion": "Guinea",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GP",
+      "descripcion": "Guadeloupe",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GQ",
+      "descripcion": "Equatorial Guinea",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GR",
+      "descripcion": "Greece",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GS",
+      "descripcion": "South Georgia and the South Sandwich Islands",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GT",
+      "descripcion": "Guatemala",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GU",
+      "descripcion": "Guam",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GW",
+      "descripcion": "Guinea-Bissau",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GY",
+      "descripcion": "Guyana",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HK",
+      "descripcion": "Hong Kong",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HM",
+      "descripcion": "Heard Island and McDonald Islands",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HN",
+      "descripcion": "Honduras",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HR",
+      "descripcion": "Croatia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HT",
+      "descripcion": "Haiti",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HU",
+      "descripcion": "Hungary",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ID",
+      "descripcion": "Indonesia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IE",
+      "descripcion": "Ireland",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IL",
+      "descripcion": "Israel",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IM",
+      "descripcion": "Isle of Man",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IN",
+      "descripcion": "India",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IO",
+      "descripcion": "British Indian Ocean Territory (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IQ",
+      "descripcion": "Iraq",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IR",
+      "descripcion": "Iran (Islamic Republic of)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IS",
+      "descripcion": "Iceland",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IT",
+      "descripcion": "Italy",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JE",
+      "descripcion": "Jersey",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JM",
+      "descripcion": "Jamaica",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JO",
+      "descripcion": "Jordan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JP",
+      "descripcion": "Japan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KE",
+      "descripcion": "Kenya",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KG",
+      "descripcion": "Kyrgyzstan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KH",
+      "descripcion": "Cambodia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KI",
+      "descripcion": "Kiribati",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KM",
+      "descripcion": "Comoros (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KN",
+      "descripcion": "Saint Kitts and Nevis",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KP",
+      "descripcion": "Korea (the Democratic People's Republic of)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KR",
+      "descripcion": "Korea (the Republic of)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KW",
+      "descripcion": "Kuwait",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KY",
+      "descripcion": "Cayman Islands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KZ",
+      "descripcion": "Kazakhstan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LA",
+      "descripcion": "Lao People's Democratic Republic (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LB",
+      "descripcion": "Lebanon",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LC",
+      "descripcion": "Saint Lucia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LI",
+      "descripcion": "Liechtenstein",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LK",
+      "descripcion": "Sri Lanka",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LR",
+      "descripcion": "Liberia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LS",
+      "descripcion": "Lesotho",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LT",
+      "descripcion": "Lithuania",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LU",
+      "descripcion": "Luxembourg",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LV",
+      "descripcion": "Latvia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LY",
+      "descripcion": "Libya",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MA",
+      "descripcion": "Morocco",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MC",
+      "descripcion": "Monaco",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MD",
+      "descripcion": "Moldova (the Republic of)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ME",
+      "descripcion": "Montenegro",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MF",
+      "descripcion": "Saint Martin (French part)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MG",
+      "descripcion": "Madagascar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MH",
+      "descripcion": "Marshall Islands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MK",
+      "descripcion": "Macedonia (the former Yugoslav Republic of)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ML",
+      "descripcion": "Mali",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MM",
+      "descripcion": "Myanmar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MN",
+      "descripcion": "Mongolia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MO",
+      "descripcion": "Macao",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MP",
+      "descripcion": "Northern Mariana Islands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MQ",
+      "descripcion": "Martinique",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MR",
+      "descripcion": "Mauritania",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MS",
+      "descripcion": "Montserrat",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MT",
+      "descripcion": "Malta",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MU",
+      "descripcion": "Mauritius",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MV",
+      "descripcion": "Maldives",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MW",
+      "descripcion": "Malawi",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MX",
+      "descripcion": "Mexico",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MY",
+      "descripcion": "Malaysia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MZ",
+      "descripcion": "Mozambique",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NA",
+      "descripcion": "Namibia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NC",
+      "descripcion": "New Caledonia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NE",
+      "descripcion": "Niger (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NF",
+      "descripcion": "Norfolk Island",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NG",
+      "descripcion": "Nigeria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NI",
+      "descripcion": "Nicaragua",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NL",
+      "descripcion": "Netherlands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NO",
+      "descripcion": "Norway",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NP",
+      "descripcion": "Nepal",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NR",
+      "descripcion": "Nauru",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NU",
+      "descripcion": "Niue",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NZ",
+      "descripcion": "New Zealand",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "OM",
+      "descripcion": "Oman",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PA",
+      "descripcion": "Panama",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PE",
+      "descripcion": "Peru",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PF",
+      "descripcion": "French Polynesia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PG",
+      "descripcion": "Papua New Guinea",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PH",
+      "descripcion": "Philippines (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PK",
+      "descripcion": "Pakistan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PL",
+      "descripcion": "Poland",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PM",
+      "descripcion": "Saint Pierre and Miquelon",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PN",
+      "descripcion": "Pitcairn",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PR",
+      "descripcion": "Puerto Rico",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PS",
+      "descripcion": "Palestine, State of",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PT",
+      "descripcion": "Portugal",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PW",
+      "descripcion": "Palau",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PY",
+      "descripcion": "Paraguay",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "QA",
+      "descripcion": "Qatar",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RE",
+      "descripcion": "Réunion",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RO",
+      "descripcion": "Romania",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RS",
+      "descripcion": "Serbia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RU",
+      "descripcion": "Russian Federation (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RW",
+      "descripcion": "Rwanda",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SA",
+      "descripcion": "Saudi Arabia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SB",
+      "descripcion": "Solomon Islands",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SC",
+      "descripcion": "Seychelles",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SD",
+      "descripcion": "Sudan (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SE",
+      "descripcion": "Sweden",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SG",
+      "descripcion": "Singapore",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SH",
+      "descripcion": "Saint Helena, Ascension and Tristan da Cunha",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SI",
+      "descripcion": "Slovenia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SJ",
+      "descripcion": "Svalbard and Jan Mayen",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SK",
+      "descripcion": "Slovakia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SL",
+      "descripcion": "Sierra Leone",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SM",
+      "descripcion": "San Marino",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SN",
+      "descripcion": "Senegal",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SO",
+      "descripcion": "Somalia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SR",
+      "descripcion": "Suriname",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SS",
+      "descripcion": "South Sudan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ST",
+      "descripcion": "Sao Tome and Principe",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SV",
+      "descripcion": "El Salvador",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SX",
+      "descripcion": "Sint Maarten (Dutch part)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SY",
+      "descripcion": "Syrian Arab Republic",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SZ",
+      "descripcion": "Swaziland",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TC",
+      "descripcion": "Turks and Caicos Islands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TD",
+      "descripcion": "Chad",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TF",
+      "descripcion": "French Southern Territories (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TG",
+      "descripcion": "Togo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TH",
+      "descripcion": "Thailand",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TJ",
+      "descripcion": "Tajikistan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TK",
+      "descripcion": "Tokelau",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TL",
+      "descripcion": "Timor-Leste",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TM",
+      "descripcion": "Turkmenistan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TN",
+      "descripcion": "Tunisia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TO",
+      "descripcion": "Tonga",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TR",
+      "descripcion": "Turkey",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TT",
+      "descripcion": "Trinidad and Tobago",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TV",
+      "descripcion": "Tuvalu",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TW",
+      "descripcion": "Taiwan (Province of China)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TZ",
+      "descripcion": "Tanzania, United Republic of",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UA",
+      "descripcion": "Ukraine",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UG",
+      "descripcion": "Uganda",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UM",
+      "descripcion": "United States Minor Outlying Islands (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "US",
+      "descripcion": "United States of America (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UY",
+      "descripcion": "Uruguay",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UZ",
+      "descripcion": "Uzbekistan",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VA",
+      "descripcion": "Holy See (the)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VC",
+      "descripcion": "Saint Vincent and the Grenadines",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VE",
+      "descripcion": "Venezuela (Bolivarian Republic of)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VG",
+      "descripcion": "Virgin Islands (British)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VI",
+      "descripcion": "Virgin Islands (U.S.)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VN",
+      "descripcion": "Viet Nam",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VU",
+      "descripcion": "Vanuatu",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "WF",
+      "descripcion": "Wallis and Futuna",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "WS",
+      "descripcion": "Samoa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YE",
+      "descripcion": "Yemen",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YT",
+      "descripcion": "Mayotte",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ZA",
+      "descripcion": "South Africa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ZM",
+      "descripcion": "Zambia",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ZW",
+      "descripcion": "Zimbabwe",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

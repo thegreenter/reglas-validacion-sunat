@@ -1,0 +1,1728 @@
+{
+  "comprobante": "cdr-ose-resumen",
+  "hoja": "CDR-OSE-Resumen",
+  "secciones": [
+    {
+      "titulo": "",
+      "campos": [
+        {
+          "id": "CDRRES.numero-de-version-de-ubl",
+          "numeros": [
+            1
+          ],
+          "dato": "Número de versión de UBL",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:UBLVersionID",
+              "tagUblOriginal": "/ApplicationResponse/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "2.1",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2111-1",
+                  "codigo": "2111",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 3
+                  }
+                },
+                {
+                  "id": "CDRRES-2110-1",
+                  "codigo": "2110",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente de \"2.1\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 4
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.numero-de-version-del-cdr-ose",
+          "numeros": [
+            2
+          ],
+          "dato": "Número de versión del CDR OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:CustomizationID",
+              "tagUblOriginal": "/ApplicationResponse/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "1.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2113-1",
+                  "codigo": "2113",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 5
+                  }
+                },
+                {
+                  "id": "CDRRES-2112-1",
+                  "codigo": "2112",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente de \"1.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.numero-de-autorizacion-del-comprobante-uuid",
+          "numeros": [
+            3
+          ],
+          "dato": "Número de autorización del comprobante (UUID)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:ID",
+              "tagUblOriginal": "/ApplicationResponse/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..36",
+                "tipo": "an",
+                "max": 36
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-1002-1",
+                  "codigo": "1002",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 7
+                  }
+                },
+                {
+                  "id": "CDRRES-2803-1",
+                  "codigo": "2803",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con:\nEstructura: 8-4-4-4-12 (hexadecimal)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 8
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.fecha-de-recepcion-del-comprobante-por-ose",
+          "numeros": [
+            4
+          ],
+          "dato": "Fecha de recepción del comprobante por OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:IssueDate",
+              "tagUblOriginal": "/ApplicationResponse/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-1009-1",
+                  "codigo": "1009",
+                  "tipo": "OBS",
+                  "condicion": "El formato del tag es diferente de YYYY-MM-DD",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 9
+                  }
+                },
+                {
+                  "id": "CDRRES-2804-1",
+                  "codigo": "2804",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es mayor a la fecha de recepción en SUNAT",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 10
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.hora-de-recepcion-del-comprobante-por-ose",
+          "numeros": [
+            5
+          ],
+          "dato": "Hora de recepción del comprobante por OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:IssueTime",
+              "tagUblOriginal": "/ApplicationResponse/cbc:IssueTime",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..12",
+                "tipo": "an",
+                "max": 12
+              },
+              "formato": "hh:mm:ss.sssss",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2805-1",
+                  "codigo": "2805",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "CDRRES-2806-1",
+                  "codigo": "2806",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 12
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.fecha-de-comprobacion-del-comprobante-ose",
+          "numeros": [
+            6
+          ],
+          "dato": "Fecha de comprobación del comprobante (OSE)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:ResponseDate",
+              "tagUblOriginal": "/ApplicationResponse/cbc:ResponseDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2807-1",
+                  "codigo": "2807",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 13
+                  }
+                },
+                {
+                  "id": "CDRRES-2808-1",
+                  "codigo": "2808",
+                  "tipo": "ERR",
+                  "condicion": "El valor del tag no cumple con el formato",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 14
+                  }
+                },
+                {
+                  "id": "CDRRES-2809-1",
+                  "codigo": "2809",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es menor a la 'Fecha de recepción del comprobante por OSE'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 15
+                  }
+                },
+                {
+                  "id": "CDRRES-2810-1",
+                  "codigo": "2810",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es mayor a la fecha de recepción en SUNAT (TODAY)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 16
+                  }
+                },
+                {
+                  "id": "CDRRES-4196-1",
+                  "codigo": "4196",
+                  "tipo": "OBS",
+                  "condicion": "La fecha de recepción en SUNAT es mayor a 1 hora respecto a la fecha de comprobación por OSE\n(se compara la fecha y hora de comprobación OSE contra la fecha y hora de procesamiento )",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 17
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.hora-de-comprobacion-del-comprobante-ose",
+          "numeros": [
+            7
+          ],
+          "dato": "Hora de comprobación del comprobante (OSE)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cbc:ResponseTime",
+              "tagUblOriginal": "/ApplicationResponse/cbc:ResponseTime",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..12",
+                "tipo": "an",
+                "max": 12
+              },
+              "formato": "hh:mm:ss.sssss",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2811-1",
+                  "codigo": "2811",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 18
+                  }
+                },
+                {
+                  "id": "CDRRES-2812-1",
+                  "codigo": "2812",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 19
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.numero-de-documento-de-identificacion-del-que-envia-el-cpe",
+          "numeros": [
+            8
+          ],
+          "dato": "Número de documento de identificación del que envía el CPE (emisor o PSE)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "tagUblOriginal": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2813-1",
+                  "codigo": "2813",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 20
+                  }
+                },
+                {
+                  "id": "CDRRES-2814-1",
+                  "codigo": "2814",
+                  "tipo": "OBS",
+                  "condicion": "El formato del tag es diferente de alfanumérico de hasta 15 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 21
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.tipo-de-documento-de-identidad-del-que-envia-el-cpe-emisor-o",
+          "numeros": [
+            9
+          ],
+          "dato": "Tipo de documento de identidad del que envía el CPE (emisor o PSE)",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "tagUblOriginal": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2816-1",
+                  "codigo": "2816",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo schemeID",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 22
+                  }
+                },
+                {
+                  "id": "CDRRES-2817-1",
+                  "codigo": "2817",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de '6'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 23
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeAgencyName",
+              "tagUblOriginal": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2818-1",
+                  "codigo": "2818",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 24
+                  }
+                },
+                {
+                  "id": "CDRRES-2819-1",
+                  "codigo": "2819",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"PE:SUNAT\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 25
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeURI",
+              "tagUblOriginal": "/ApplicationResponse/cac:SenderParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeURI",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2820-1",
+                  "codigo": "2820",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 26
+                  }
+                },
+                {
+                  "id": "CDRRES-2821-1",
+                  "codigo": "2821",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo6\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 27
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.numero-de-documento-de-identificacion-del-ose",
+          "numeros": [
+            10
+          ],
+          "dato": "Número de documento de identificación del OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "tagUblOriginal": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..11",
+                "tipo": "an",
+                "max": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2822-1",
+                  "codigo": "2822",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 28
+                  }
+                },
+                {
+                  "id": "CDRRES-2823-1",
+                  "codigo": "2823",
+                  "tipo": "ERR",
+                  "condicion": "El formato del tag es diferente de numérico de 11 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 29
+                  }
+                },
+                {
+                  "id": "CDRRES-2824-1",
+                  "codigo": "2824",
+                  "tipo": "OBS",
+                  "condicion": "El certificado digital con el que se firma el CDR OSE no corresponde al RUC del OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 30
+                  }
+                },
+                {
+                  "id": "CDRRES-2825-1",
+                  "codigo": "2825",
+                  "tipo": "ERR",
+                  "condicion": "El número de RUC no corresponde a un OSE registrado en el padrón",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 31
+                  }
+                },
+                {
+                  "id": "CDRRES-2874-1",
+                  "codigo": "2874",
+                  "tipo": "OBS",
+                  "condicion": "El OSE no se encuentra vinculado al Emisor del comprobante, a la fecha de recepción en SUNAT.\nLa relación OSE y emisor, se considera vigente hasta el 7mo día calendario del mes siguiente de solicitado la baja.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 32
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.tipo-de-documento-de-identidad-del-ose",
+          "numeros": [
+            11
+          ],
+          "dato": "Tipo de documento de identidad del OSE",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "tagUblOriginal": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "Catálogo 06",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2826-1",
+                  "codigo": "2826",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo schemeID o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 33
+                  }
+                },
+                {
+                  "id": "CDRRES-2827-1",
+                  "codigo": "2827",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de '6'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 34
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeAgencyName",
+              "tagUblOriginal": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2828-1",
+                  "codigo": "2828",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 35
+                  }
+                },
+                {
+                  "id": "CDRRES-2829-1",
+                  "codigo": "2829",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"PE:SUNAT\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 36
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeURI",
+              "tagUblOriginal": "/ApplicationResponse/cac:ReceiverParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeURI",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2830-1",
+                  "codigo": "2830",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 37
+                  }
+                },
+                {
+                  "id": "CDRRES-2831-1",
+                  "codigo": "2831",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo6\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 38
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.codigo-de-respuesta",
+          "numeros": [
+            12
+          ],
+          "dato": "Código de Respuesta",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:ResponseCode",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:ResponseCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2832-1",
+                  "codigo": "2832",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 39
+                  }
+                },
+                {
+                  "id": "CDRRES-2833-1",
+                  "codigo": "2833",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag es diferente de '0' (Valor fijo: '0', indica que el documento electrónico fue aceptado)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 40
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:ResponseCode/@listAgencyName",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:ResponseCode/@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2834-1",
+                  "codigo": "2834",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 41
+                  }
+                },
+                {
+                  "id": "CDRRES-2835-1",
+                  "codigo": "2835",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"PE:SUNAT\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 42
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.descripcion-de-la-respuesta",
+          "numeros": [
+            13
+          ],
+          "dato": "Descripción de la Respuesta",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:Description",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cbc:Description",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2836-1",
+                  "codigo": "2836",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 43
+                  }
+                },
+                {
+                  "id": "CDRRES-2837-1",
+                  "codigo": "2837",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag tiene más de 250 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 44
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.codigo-de-observacion",
+          "numeros": [
+            14
+          ],
+          "dato": "Código de observación",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReasonCode",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReasonCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "n4",
+                "tipo": "n",
+                "max": 4,
+                "min": 4
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2838-1",
+                  "codigo": "2838",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato de numérico de 4 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 45
+                  }
+                },
+                {
+                  "id": "CDRRES-2844-1",
+                  "codigo": "2844",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 46
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReasonCode/@listURI",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReasonCode/@listURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "n4",
+                "tipo": "n",
+                "max": 4,
+                "min": 4
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2839-1",
+                  "codigo": "2839",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el 'Código de observación' (cbc:Status ReasonCode) y no existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 47
+                  }
+                },
+                {
+                  "id": "CDRRES-2840-1",
+                  "codigo": "2840",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente de \"urn:pe:gob:sunat:cpe:see:gem:codigos:codigoretorno\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 48
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.descripcion-de-la-observacion",
+          "numeros": [
+            15
+          ],
+          "dato": "Descripción de la observación",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReason",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:Response/cac:Status/cbc:StatusReason",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..1000",
+                "tipo": "an",
+                "max": 1000
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2841-1",
+                  "codigo": "2841",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el 'Código de observación' (cbc:Status ReasonCode) y no existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 49
+                  }
+                },
+                {
+                  "id": "CDRRES-2842-1",
+                  "codigo": "2842",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el 'Código de observación' (cbc:Status ReasonCode) y el valor del tag contiene más de 1000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 50
+                  }
+                },
+                {
+                  "id": "CDRRES-2843-1",
+                  "codigo": "2843",
+                  "tipo": "OBS",
+                  "condicion": "Si existe más de un tag",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 51
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.identificador-del-resumen",
+          "numeros": [
+            16
+          ],
+          "dato": "Identificador del resumen",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:ID",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": "R#-########-#####",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2845-1",
+                  "codigo": "2845",
+                  "tipo": "ERR",
+                  "condicion": "Existe más de un tag cac:DocumentReference",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 52
+                  }
+                },
+                {
+                  "id": "CDRRES-2846-1",
+                  "codigo": "2846",
+                  "tipo": "ERR",
+                  "condicion": "El tag es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 53
+                  }
+                },
+                {
+                  "id": "CDRRES-2875-1",
+                  "codigo": "2875",
+                  "tipo": "ERR",
+                  "condicion": "El valor del tag no cumple con el formato establecido",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 54
+                  }
+                },
+                {
+                  "id": "CDRRES-2848-1",
+                  "codigo": "2848",
+                  "tipo": "ERR",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 55
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.fecha-de-emision-del-resumen",
+          "numeros": [
+            17
+          ],
+          "dato": "Fecha de emisión del resumen",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:IssueDate",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2849-1",
+                  "codigo": "2849",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 56
+                  }
+                },
+                {
+                  "id": "CDRRES-1009-2",
+                  "codigo": "1009",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato YYYY-MM-DD",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 57
+                  }
+                },
+                {
+                  "id": "CDRRES-2851-1",
+                  "codigo": "2851",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el resumen",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 58
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.tipo-de-resumen",
+          "numeros": [
+            18
+          ],
+          "dato": "Tipo de resumen",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:DocumentTypeCode",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cbc:DocumentTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n2",
+                "tipo": "n",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "Catálogo 01",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2855-1",
+                  "codigo": "2855",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 59
+                  }
+                },
+                {
+                  "id": "CDRRES-2856-1",
+                  "codigo": "2856",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 60
+                  }
+                },
+                {
+                  "id": "CDRRES-2857-1",
+                  "codigo": "2857",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el resumen",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 61
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.hash-del-resumen",
+          "numeros": [
+            19
+          ],
+          "dato": "Hash del resumen",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cac:Attachment/cac:ExternalReference/cbc:DocumentHash",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:DocumentReference/cac:Attachment/cac:ExternalReference/cbc:DocumentHash",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2858-1",
+                  "codigo": "2858",
+                  "tipo": "OBS",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 62
+                  }
+                },
+                {
+                  "id": "CDRRES-2859-1",
+                  "codigo": "2859",
+                  "tipo": "OBS",
+                  "condicion": "El valor del tag no cumple con el formato de mínimo 3 caracteres y hasta una longitud máxima de 250 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 63
+                  }
+                },
+                {
+                  "id": "CDRRES-2860-1",
+                  "codigo": "2860",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el resumen",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 64
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.numero-de-documento-de-identificacion-del-emisor",
+          "numeros": [
+            20
+          ],
+          "dato": "Número de documento de identificación del emisor",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:IssuerParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:IssuerParty/cac:PartyLegalEntity/cbc:CompanyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2861-1",
+                  "codigo": "2861",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 65
+                  }
+                },
+                {
+                  "id": "CDRRES-2862-1",
+                  "codigo": "2862",
+                  "tipo": "ERR",
+                  "condicion": "El formato del tag es diferente de alfanumérico de hasta 15 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 66
+                  }
+                },
+                {
+                  "id": "CDRRES-2863-1",
+                  "codigo": "2863",
+                  "tipo": "ERR",
+                  "condicion": "Valor no corresponde con el consignado en el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 67
+                  }
+                },
+                {
+                  "id": "CDRRES-2873-1",
+                  "codigo": "2873",
+                  "tipo": "OBS",
+                  "condicion": "Validar solo si el envío es realizado por un PSE:\nEl PSE no se encuentra vinculado al Emisor del comprobante, a la fecha de comprobación",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 68
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CDRRES.tipo-de-documento-de-identidad-del-emisor",
+          "numeros": [
+            21
+          ],
+          "dato": "Tipo de documento de identidad del emisor",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": "/ApplicationResponse/cac:DocumentResponse/cac:IssuerParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "tagUblOriginal": "/ApplicationResponse/cac:DocumentResponse/cac:IssuerParty/cac:PartyLegalEntity/cbc:CompanyID/@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "Catálogo 06",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "CDRRES-2864-1",
+                  "codigo": "2864",
+                  "tipo": "OBS",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 69
+                  }
+                },
+                {
+                  "id": "CDRRES-2865-1",
+                  "codigo": "2865",
+                  "tipo": "OBS",
+                  "condicion": "El valor del atributo es diferente al catálogo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 70
+                  }
+                },
+                {
+                  "id": "CDRRES-2866-1",
+                  "codigo": "2866",
+                  "tipo": "OBS",
+                  "condicion": "Valor no corresponde con el consignado en el resumen",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "CDR-OSE-Resumen",
+                    "fila": 71
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

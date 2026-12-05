@@ -1,0 +1,562 @@
+{
+  "comprobante": "firma",
+  "hoja": "Firma",
+  "secciones": [
+    {
+      "titulo": "",
+      "campos": [
+        {
+          "id": "FIRMA.firma-digital",
+          "numeros": [],
+          "dato": "Firma Digital",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/ds:Signature/@Id",
+              "tagUblOriginal": "ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/ds:Signature/@Id",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2085-1",
+                  "codigo": "2085",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 3
+                  }
+                },
+                {
+                  "id": "FIRMA-2084-1",
+                  "codigo": "2084",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 3000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 4
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/ds:Signature/ds:SignedInfo/ds:CanonicalizationMethod/@Algorithm",
+              "tagUblOriginal": "ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/ds:Signature/ds:SignedInfo/ds:CanonicalizationMethod/@Algorithm",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2087-1",
+                  "codigo": "2087",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 5
+                  }
+                },
+                {
+                  "id": "FIRMA-2086-1",
+                  "codigo": "2086",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 3000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 6
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/ds:Signature/ds:SignedInfo/ds:SignatureMethod/@Algorithm",
+              "tagUblOriginal": "ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/ds:Signature/ds:SignedInfo/ds:SignatureMethod/@Algorithm",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2089-1",
+                  "codigo": "2089",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 7
+                  }
+                },
+                {
+                  "id": "FIRMA-2088-1",
+                  "codigo": "2088",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 3000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 8
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "ext:UBLExtensions/.../ds:Signature/ds:SignedInfo/ds:Reference/@URI",
+              "tagUblOriginal": "ext:UBLExtensions/.../ds:Signature/ds:SignedInfo/ds:Reference/@URI",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2091-1",
+                  "codigo": "2091",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 9
+                  }
+                },
+                {
+                  "id": "FIRMA-2090-1",
+                  "codigo": "2090",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL se encuentra vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 10
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "ext:UBLExtensions/.../ds:Signature/ds:SignedInfo/ds:Reference/ds:Transform/@Algorithm",
+              "tagUblOriginal": "ext:UBLExtensions/.../ds:Signature/ds:SignedInfo/ds:Reference/ds:Transform@Algorithm",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2093-1",
+                  "codigo": "2093",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "FIRMA-2092-1",
+                  "codigo": "2092",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 3000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 12
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "ext:UBLExtensions/.../ds:Signature/ds:SignedInfo/ds:Reference/ds:DigestMethod/@Algorithm",
+              "tagUblOriginal": "ext:UBLExtensions/.../ds:Signature/ds:SignedInfo/ds:Reference/ds:DigestMethod/@Algorithm",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2095-1",
+                  "codigo": "2095",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 13
+                  }
+                },
+                {
+                  "id": "FIRMA-2094-1",
+                  "codigo": "2094",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 3000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 14
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "ext:UBLExtensions/.../ds:Signature/ds:SignedInfo/ds:Reference/ds:DigestValue",
+              "tagUblOriginal": "ext:UBLExtensions/.../ds:Signature/ds:SignedInfo/ds:Reference/ds:DigestValue",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2097-1",
+                  "codigo": "2097",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 15
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "ext:UBLExtensions/.../ds:Signature/ds:SignatureValue",
+              "tagUblOriginal": "ext:UBLExtensions/.../ds:Signature/ds:SignatureValue",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2099-1",
+                  "codigo": "2099",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 16
+                  }
+                },
+                {
+                  "id": "FIRMA-2098-1",
+                  "codigo": "2098",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL no cumple con el formato de letras de A a Z, (mayúsculas o minúsculas), números, \"+\", \"=\", como mínimo 2 caracteres.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 17
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "ext:UBLExtensions/.../ds:Signature/ds:KeyInfo/ds:X509Data/ds:X509Certificate",
+              "tagUblOriginal": "ext:UBLExtensions/.../ds:Signature/ds:KeyInfo/ds:X509Data/ds:X509Certificate",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2101-1",
+                  "codigo": "2101",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 18
+                  }
+                },
+                {
+                  "id": "FIRMA-2100-1",
+                  "codigo": "2100",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL no cumple con el formato de letras de A a Z, (mayúsculas o minúsculas), números, \"+\", \"=\", como mínimo 2 caracteres.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 19
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:Signature/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:Signature/cbc:ID",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2076-1",
+                  "codigo": "2076",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 21
+                  }
+                },
+                {
+                  "id": "FIRMA-2077-1",
+                  "codigo": "2077",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 3000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 22
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:Signature/cac:SignatoryParty/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:Signature/cac:SignatoryParty/cac:PartyIdentification/cbc:ID",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2079-1",
+                  "codigo": "2079",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 23
+                  }
+                },
+                {
+                  "id": "FIRMA-2078-1",
+                  "codigo": "2078",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL debe ser igual al RUC del emisor o al RUC que se envía el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 24
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:Signature/cac:SignatoryParty/cac:PartyName/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:Signature/cac:SignatoryParty/cac:PartyName/cbc:Name",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2081-1",
+                  "codigo": "2081",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 25
+                  }
+                },
+                {
+                  "id": "FIRMA-2080-1",
+                  "codigo": "2080",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 3000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 26
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:Signature/cac:DigitalSignatureAttachment/cac:ExternalReference/cbc:URI",
+              "tagUblOriginal": "/Invoice/cac:Signature/cac:DigitalSignatureAttachment/cac:ExternalReference/cbc:URI",
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "FIRMA-2083-1",
+                  "codigo": "2083",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 27
+                  }
+                },
+                {
+                  "id": "FIRMA-2082-1",
+                  "codigo": "2082",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 3000 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Firma",
+                    "fila": 28
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

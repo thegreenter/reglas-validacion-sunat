@@ -1,0 +1,580 @@
+{
+  "numero": "65",
+  "nombre": "Código de unidades de medida (para uso solo para la GRE en DAM o DS)",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 995
+  },
+  "entradas": [
+    {
+      "codigo": "126",
+      "descripcion": "DOCENA POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12U",
+      "descripcion": "DOCENA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2U",
+      "descripcion": "PAR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2U6",
+      "descripcion": "PAR POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AM",
+      "descripcion": "AMPOLLA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BAL",
+      "descripcion": "BALDE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BID",
+      "descripcion": "BIDONES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BLS",
+      "descripcion": "BOLSA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BOB",
+      "descripcion": "BOBINAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BOT",
+      "descripcion": "BOTELLAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BRR",
+      "descripcion": "BARRILES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CAJ",
+      "descripcion": "CAJA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CIL",
+      "descripcion": "CILINDRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CM",
+      "descripcion": "CENTIMETRO LINEAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CM2",
+      "descripcion": "CENTIMETRO CUADRADO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CM3",
+      "descripcion": "CENTIMETRO CUBICO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CON",
+      "descripcion": "CONOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CRT",
+      "descripcion": "CARTONES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FDO",
+      "descripcion": "FARDO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FRC",
+      "descripcion": "FRASCOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GAL",
+      "descripcion": "US GALON (3,7843 L)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GLE",
+      "descripcion": "GALON INGLES (4,545956L)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GR",
+      "descripcion": "GRAMO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GRU",
+      "descripcion": "GRUESA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HL",
+      "descripcion": "HECTOLITRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HOJ",
+      "descripcion": "HOJA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JGS",
+      "descripcion": "JUEGO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KG",
+      "descripcion": "KILOGRAMO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KG3",
+      "descripcion": "KILOGRAMO POR 10**3 (TM)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KG6",
+      "descripcion": "KILOGRAMO POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KGA",
+      "descripcion": "KILOGRAMO INGREDIENTE ACTIVO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KI",
+      "descripcion": "QUILATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KI6",
+      "descripcion": "QUILATE 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KIT",
+      "descripcion": "KIT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KL6",
+      "descripcion": "KILOS X 10 EXP - 6 (MG)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KL9",
+      "descripcion": "KILOS X 10 EXP -9",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KM",
+      "descripcion": "KILOMETRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KW3",
+      "descripcion": "KILOVATIO HORA POR 10**3 (1000KWH)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KW6",
+      "descripcion": "KILOVATIO HORA POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KWH",
+      "descripcion": "KILOVATIO HORA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L",
+      "descripcion": "LITRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LAT",
+      "descripcion": "LATAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LB",
+      "descripcion": "LIBRAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M",
+      "descripcion": "METRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M2",
+      "descripcion": "METRO CUADRADO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M26",
+      "descripcion": "METRO CUADRADO POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M3",
+      "descripcion": "METRO CUBICO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M36",
+      "descripcion": "METRO CUBICO POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MGA",
+      "descripcion": "MILIGRAMO ACTIVO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MGR",
+      "descripcion": "MILIGRAMOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ML",
+      "descripcion": "MILILITRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MLL",
+      "descripcion": "MILLARES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MM",
+      "descripcion": "MILIMETRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MM2",
+      "descripcion": "MILIMETRO CUADRADO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MM3",
+      "descripcion": "MILIMETRO CUBICO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MU",
+      "descripcion": "MUESTRAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MWH",
+      "descripcion": "MEGAWATT HORA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "OZ",
+      "descripcion": "ONZAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAI",
+      "descripcion": "PAILAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAL",
+      "descripcion": "PALETAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAQ",
+      "descripcion": "PAQUETE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PL",
+      "descripcion": "PLACAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PLC",
+      "descripcion": "PLANCHAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PLG",
+      "descripcion": "PLIEGO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PS",
+      "descripcion": "PIES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PS2",
+      "descripcion": "PIES CUADRADOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PS3",
+      "descripcion": "PIES CUBICOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PST",
+      "descripcion": "PIES TABLARES(MADERA)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PUL",
+      "descripcion": "PULGADAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PZA",
+      "descripcion": "PIEZAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "QQ",
+      "descripcion": "QUINTAL METRICO (100 KG)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "QUT",
+      "descripcion": "QUINTAL USA (100 LB)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RAM",
+      "descripcion": "RAMOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RES",
+      "descripcion": "RESMA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ROL",
+      "descripcion": "ROLLOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SAC",
+      "descripcion": "SACO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SET",
+      "descripcion": "SET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TAM",
+      "descripcion": "TAMBOR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TC",
+      "descripcion": "TONELADA CORTA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TCS",
+      "descripcion": "TONELADA CORTA SECA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TIR",
+      "descripcion": "TIRAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TL",
+      "descripcion": "TONELADA LARGA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TLS",
+      "descripcion": "TONELADA LARGA SECA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TM",
+      "descripcion": "TONELADAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TM3",
+      "descripcion": "TONELADA CUBICA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TMS",
+      "descripcion": "TONELADA METRICA SECA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TUB",
+      "descripcion": "TUBOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "U",
+      "descripcion": "UNIDAD",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "U2",
+      "descripcion": "CIENTO DE UNIDADES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "U3",
+      "descripcion": "MILES DE UNIDADES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "U6",
+      "descripcion": "MILLON DE UNIDADES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YD",
+      "descripcion": "YARDA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YD2",
+      "descripcion": "YARDA CUADRADA",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

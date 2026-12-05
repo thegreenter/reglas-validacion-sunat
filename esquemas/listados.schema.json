@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:listados",
+  "title": "Estructura de los listados de SUNAT (hoja Listados)",
+  "description": "Solo la estructura: los datos son internos de SUNAT. Las reglas los referencian por 'clave'.",
+  "type": "object",
+  "properties": {
+    "listados": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "clave": { "$ref": "urn:reglas-sunat:comun#/$defs/claveListado" },
+          "nombre": { "type": "string" },
+          "alcance": { "type": ["string", "null"] },
+          "campos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "nombre": { "type": "string" },
+                "descripcion": { "type": "string" },
+                "pk": { "type": "boolean" },
+                "tipo": { "type": "string" },
+                "formato": { "type": "string" },
+                "observaciones": { "type": "string" }
+              },
+              "required": ["nombre"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["clave", "nombre", "alcance", "campos"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["listados"],
+  "additionalProperties": false
+}

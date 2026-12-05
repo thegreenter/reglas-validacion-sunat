@@ -1,0 +1,3006 @@
+{
+  "comprobante": "percepcion",
+  "hoja": "Percepciones1_0",
+  "secciones": [
+    {
+      "titulo": "Datos de la percepción",
+      "campos": [
+        {
+          "id": "PER.version-del-ubl",
+          "numeros": [
+            1
+          ],
+          "dato": "Versión del UBL",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cbc:UBLVersionID",
+              "tagUblOriginal": "/Perception/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "2.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2111-1",
+                  "codigo": "2111",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL está vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 5
+                  }
+                },
+                {
+                  "id": "PER-2110-1",
+                  "codigo": "2110",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"2.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.version-de-la-estructura-del-documento",
+          "numeros": [
+            2
+          ],
+          "dato": "Versión de la estructura del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cbc:CustomizationID",
+              "tagUblOriginal": "/Perception/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "1.0",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2113-1",
+                  "codigo": "2113",
+                  "tipo": "ERR",
+                  "condicion": "El Tag UBL está vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 7
+                  }
+                },
+                {
+                  "id": "PER-2112-1",
+                  "codigo": "2112",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"1.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 8
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.numeracion-conformada-por-serie-y-numero-correlativo",
+          "numeros": [
+            4
+          ],
+          "dato": "Numeración, conformada por serie y número correlativo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cbc:ID",
+              "tagUblOriginal": "/Perception/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-1049-1",
+                  "codigo": "1049",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al nombre del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "PER-1001-1",
+                  "codigo": "1001",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL no tiene el formato:\n- [P][A-Z0-9]{3}-[0-9]{1,8}\n- [0-9]{1,4}-[0-9]{1,8}",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "PER-1033-1",
+                  "codigo": "1033",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 2\n\nSi la serie NO empieza con número, y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 1 o 2",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 12
+                  },
+                  "listadosOriginal": "Listado de comprobantes de pago electrónicos"
+                },
+                {
+                  "id": "PER-3207-1",
+                  "codigo": "3207",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-contingencia"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 13
+                  },
+                  "listadosOriginal": "Autorizaciones de comprobantes contingencia"
+                },
+                {
+                  "id": "PER-3207-2",
+                  "codigo": "3207",
+                  "tipo": "ERR",
+                  "condicion": "Si la serie empieza con número, el Tag UBL no se encuentra en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-fisicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 14
+                  },
+                  "listadosOriginal": "Autorizaciones de comprobantes físicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.fecha-de-emision",
+          "numeros": [
+            5
+          ],
+          "dato": "Fecha de emisión",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cbc:IssueDate",
+              "tagUblOriginal": "/Perception/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2600-1",
+                  "codigo": "2600",
+                  "tipo": "ERR",
+                  "condicion": "Si serie del documento no inicia con número:\nLa diferencia entre la fecha de recepción del XML y el valor del Tag UBL es mayor al plazo máximo vigente.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 15
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.indicador-de-emision-excepcional",
+          "numeros": [
+            7
+          ],
+          "dato": "Indicador de emisión excepcional",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:ExceptionalIndicator",
+              "tagUblOriginal": "/Perception/sac:ExceptionalIndicator",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "n2",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-3322-1",
+                  "codigo": "3322",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el TAG, el valor es diferente de '01'.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 17
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del emisor electrónico",
+      "campos": [
+        {
+          "id": "PER.numero-de-documento-de-identidad-del-emisor",
+          "numeros": [
+            8
+          ],
+          "dato": "Número de documento de identidad del emisor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PartyIdentification/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-1034-1",
+                  "codigo": "1034",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al RUC del nombre del XML",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 19
+                  }
+                },
+                {
+                  "id": "PER-4285-1",
+                  "codigo": "4285",
+                  "tipo": "OBS",
+                  "condicion": "No existe ind_padrón igual a \"01\" o “02” en el listado para el valor del Tag UBL.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "padrones"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 20
+                  },
+                  "listadosOriginal": "Padrones de contribuyentes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.tipo-de-documento-de-identidad-del-emisor",
+          "numeros": [
+            9
+          ],
+          "dato": "Tipo de documento de Identidad del emisor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PartyIdentification/cbc:ID@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 06)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2678-1",
+                  "codigo": "2678",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 21
+                  }
+                },
+                {
+                  "id": "PER-2511-1",
+                  "codigo": "2511",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a 6",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 22
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.nombre-comercial-del-emisor",
+          "numeros": [
+            10
+          ],
+          "dato": "Nombre comercial del emisor",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PartyName/cbc:Name",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PartyName/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2901-1",
+                  "codigo": "2901",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 23
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.apellidos-y-nombres-denominacion-o-razon-social",
+          "numeros": [
+            11
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-1037-1",
+                  "codigo": "1037",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 24
+                  }
+                },
+                {
+                  "id": "PER-1038-1",
+                  "codigo": "1038",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 25
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Domicilio fiscal del emisor electrónico",
+      "campos": [
+        {
+          "id": "PER.ubigeo",
+          "numeros": [
+            12
+          ],
+          "dato": "Ubigeo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:ID",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an6",
+                "tipo": "an",
+                "max": 6,
+                "min": 6
+              },
+              "formato": "(Catálogo N.° 13)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2917-1",
+                  "codigo": "2917",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "016"
+                  ],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 27
+                  },
+                  "listadosOriginal": "Parámetros (016)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.direccion-completa-y-detallada",
+          "numeros": [
+            13
+          ],
+          "dato": "Dirección completa y detallada",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:StreetName",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:StreetName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2916-1",
+                  "codigo": "2916",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 100 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 28
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.urbanizacion",
+          "numeros": [
+            14
+          ],
+          "dato": "Urbanización",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:CitySubdivisionName",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:CitySubdivisionName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2902-1",
+                  "codigo": "2902",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 29
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.provincia",
+          "numeros": [
+            15
+          ],
+          "dato": "Provincia",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:CityName",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:CityName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2903-1",
+                  "codigo": "2903",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 30
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.departamento",
+          "numeros": [
+            16
+          ],
+          "dato": "Departamento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:CountrySubentity",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:CountrySubentity",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2904-1",
+                  "codigo": "2904",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 31
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.distrito",
+          "numeros": [
+            17
+          ],
+          "dato": "Distrito",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:District",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PostalAddress/cbc:District",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2905-1",
+                  "codigo": "2905",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 32
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.codigo-del-pais-de-la-direccion",
+          "numeros": [
+            18
+          ],
+          "dato": "Código del país de la dirección",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:AgentParty/cac:PostalAddress/cac:Country/cbc:IdentificationCode",
+              "tagUblOriginal": "/Perception/cac:AgentParty/cac:PostalAddress/cac:Country/cbc:IdentificationCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "a2",
+                "tipo": "a",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 04)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2548-1",
+                  "codigo": "2548",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor es diferente a \"PE\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 33
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Información del cliente",
+      "campos": [
+        {
+          "id": "PER.numero-de-documento-de-identidad-del-cliente",
+          "numeros": [
+            19
+          ],
+          "dato": "Número de documento de identidad del cliente",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PartyIdentification/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n11",
+                "tipo": "n",
+                "max": 11,
+                "min": 11
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2679-1",
+                  "codigo": "2679",
+                  "tipo": "ERR",
+                  "condicion": "El tag UBL esta vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 35
+                  }
+                },
+                {
+                  "id": "PER-2680-1",
+                  "codigo": "2680",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a alfanumérico de hasta 15 caracteres",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 36
+                  }
+                },
+                {
+                  "id": "PER-2604-1",
+                  "codigo": "2604",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es igual al \"Número de documento de identidad del emisor\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 37
+                  }
+                },
+                {
+                  "id": "PER-2605-1",
+                  "codigo": "2605",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento de identidad del cliente\" es 6, el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 38
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "PER-4089-1",
+                  "codigo": "4089",
+                  "tipo": "OBS",
+                  "condicion": "Si ind_padron = \"03\" para el valor del Tag UBL en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "padrones"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 39
+                  },
+                  "listadosOriginal": "Padrones de contribuyentes"
+                },
+                {
+                  "id": "PER-4090-1",
+                  "codigo": "4090",
+                  "tipo": "OBS",
+                  "condicion": "Si ind_padron = \"04\" para el valor del Tag UBL en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "padrones"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 40
+                  },
+                  "listadosOriginal": "Padrones de contribuyentes"
+                },
+                {
+                  "id": "PER-4086-1",
+                  "codigo": "4086",
+                  "tipo": "OBS",
+                  "condicion": "Si ind_padron = \"02\" para el \"Número de documento de identidad del emisor\" en el listado y ind_padron = \"02\" para el valor del Tag UBL en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "padrones"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 41
+                  },
+                  "listadosOriginal": "Padrones de contribuyentes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.tipo-de-documento-de-identidad-del-cliente",
+          "numeros": [
+            20
+          ],
+          "dato": "Tipo de documento de identidad del cliente",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PartyIdentification/cbc:ID@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "(Catálogo N.° 06)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2516-1",
+                  "codigo": "2516",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 42
+                  }
+                },
+                {
+                  "id": "PER-2511-2",
+                  "codigo": "2511",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "006"
+                  ],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 43
+                  },
+                  "listadosOriginal": "Parámetros (006)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.nombre-comercial-del-cliente",
+          "numeros": [
+            21
+          ],
+          "dato": "Nombre comercial del cliente",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PartyName/cbc:Name",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PartyName/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2911-1",
+                  "codigo": "2911",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 44
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.apellidos-y-nombres-denominacion-o-razon-social-2",
+          "numeros": [
+            22
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..1500",
+                "tipo": "an",
+                "max": 1500
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2134-1",
+                  "codigo": "2134",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 45
+                  }
+                },
+                {
+                  "id": "PER-2133-1",
+                  "codigo": "2133",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 1500 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 46
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Domicilio fiscal del cliente",
+      "campos": [
+        {
+          "id": "PER.ubigeo-2",
+          "numeros": [
+            23
+          ],
+          "dato": "Ubigeo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:ID",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an6",
+                "tipo": "an",
+                "max": 6,
+                "min": 6
+              },
+              "formato": "(Catálogo N.° 13)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2917-2",
+                  "codigo": "2917",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [
+                    "016"
+                  ],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 48
+                  },
+                  "listadosOriginal": "Parámetros (016)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.direccion-completa-y-detallada-2",
+          "numeros": [
+            24
+          ],
+          "dato": "Dirección completa y detallada",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:StreetName",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:StreetName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2919-1",
+                  "codigo": "2919",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 100 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 49
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.urbanizacion-2",
+          "numeros": [
+            25
+          ],
+          "dato": "Urbanización",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:CitySubdivisionName",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:CitySubdivisionName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2912-1",
+                  "codigo": "2912",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 50
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.provincia-2",
+          "numeros": [
+            26
+          ],
+          "dato": "Provincia",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:CityName",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:CityName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2913-1",
+                  "codigo": "2913",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 51
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.departamento-2",
+          "numeros": [
+            27
+          ],
+          "dato": "Departamento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:CountrySubentity",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:CountrySubentity",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2914-1",
+                  "codigo": "2914",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 52
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.distrito-2",
+          "numeros": [
+            28
+          ],
+          "dato": "Distrito",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:District",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PostalAddress/cbc:District",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..30",
+                "tipo": "an",
+                "max": 30
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2915-1",
+                  "codigo": "2915",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de hasta 30 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 53
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.codigo-del-pais-de-la-direccion-2",
+          "numeros": [
+            29
+          ],
+          "dato": "Código del país de la dirección",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cac:ReceiverParty/cac:PostalAddress/cac:Country/cbc:IdentificationCode",
+              "tagUblOriginal": "/Perception/cac:ReceiverParty/cac:PostalAddress/cac:Country/cbc:IdentificationCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "a2",
+                "tipo": "a",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 04)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2548-2",
+                  "codigo": "2548",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor es diferente a \"PE\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 54
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos de la percepción del CPE",
+      "campos": [
+        {
+          "id": "PER.codigo-del-regimen-de-percepcion",
+          "numeros": [
+            30
+          ],
+          "dato": "Código del régimen de percepción",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionSystemCode",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionSystemCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n2",
+                "tipo": "n",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 22)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2602-1",
+                  "codigo": "2602",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "22"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 56
+                  },
+                  "listadosOriginal": "Catálogo\n(022)"
+                },
+                {
+                  "id": "PER-3327-1",
+                  "codigo": "3327",
+                  "tipo": "ERR",
+                  "condicion": "Si el valor del \"Indicador de emisión excepcional\" es \"01\" y el valor del tag es \"01\" (Percepción Venta Interna) y el regimen del documento relacionado es \"02\" (Percepción a la adquisición de combustible).\n\nValidación no aplica para OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": false,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 57
+                  }
+                },
+                {
+                  "id": "PER-3327-2",
+                  "codigo": "3327",
+                  "tipo": "ERR",
+                  "condicion": "Si el valor del \"Indicador de emisión excepcional\" es \"01\" y el valor del tag es \"02\" (Percepción a la adquisión de combustible) y el regimen del documento relacionado es \"01\" (Percepción Venta Interna).\n\nValidación no aplica para OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": false,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 58
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.porcentaje-de-percepcion",
+          "numeros": [
+            31
+          ],
+          "dato": "Porcentaje de percepción",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionPercent",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionPercent",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..4",
+                "tipo": "an",
+                "max": 4
+              },
+              "formato": "n(1,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2603-1",
+                  "codigo": "2603",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al Porcentaje de percepción del listado para el \"Código del régimen de percepción\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "22"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 59
+                  },
+                  "listadosOriginal": "Catálogo\n(022)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.importe-total-percibido",
+          "numeros": [
+            33
+          ],
+          "dato": "Importe total percibido",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cbc:TotalInvoiceAmount",
+              "tagUblOriginal": "/Perception/cbc:TotalInvoiceAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2669-1",
+                  "codigo": "2669",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 61
+                  }
+                },
+                {
+                  "id": "PER-2667-1",
+                  "codigo": "2667",
+                  "tipo": "ERR",
+                  "condicion": "El valor de Tag UBL es diferente a la suma de \"Importe Percibido\", sin considerar los tipos de documentos “07” y “40”",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 62
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.moneda-del-importe-total-percibido",
+          "numeros": [
+            34
+          ],
+          "dato": "Moneda del importe total percibido",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cbc:TotalInvoiceAmount/@currencyID",
+              "tagUblOriginal": "/Perception/cbc:TotalInvoiceAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2685-1",
+                  "codigo": "2685",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 63
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.importe-total-cobrado",
+          "numeros": [
+            35
+          ],
+          "dato": "Importe total cobrado",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATTotalCashed",
+              "tagUblOriginal": "/Perception/sac:SUNATTotalCashed",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2687-1",
+                  "codigo": "2687",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 64
+                  }
+                },
+                {
+                  "id": "PER-2668-1",
+                  "codigo": "2668",
+                  "tipo": "ERR",
+                  "condicion": "El valor de Tag UBL es diferente a la suma de \"Importe total a cobrar (neto)\" más el \"Monto de redondeo del importe total cobrado\", sin considerar los tipos de documentos “07” y “40”",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 65
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.moneda-del-importe-total-cobrado",
+          "numeros": [
+            36
+          ],
+          "dato": "Moneda del importe total cobrado",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATTotalCashed/@currencyID",
+              "tagUblOriginal": "/Perception/sac:SUNATTotalCashed@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2690-1",
+                  "codigo": "2690",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 66
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.monto-de-redondeo-del-importe-total-cobrado",
+          "numeros": [
+            37
+          ],
+          "dato": "Monto de redondeo del importe total cobrado",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/cbc:PayableRoundingAmount",
+              "tagUblOriginal": "/Perception/cbc:PayableRoundingAmount",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-3303-1",
+                  "codigo": "3303",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el tag UBL, el valor absoluto es mayor a 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 67
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Perception/cbc:PayableRoundingAmount/@currencyID",
+              "tagUblOriginal": "/Perception/cbc:PayableRoundingAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-3304-1",
+                  "codigo": "3304",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es diferente a \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 68
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Dato del comprobante relacionado",
+      "campos": [
+        {
+          "id": "PER.tipo-de-documento-relacionado",
+          "numeros": [
+            38
+          ],
+          "dato": "Tipo de documento relacionado",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-3323-1",
+                  "codigo": "3323",
+                  "tipo": "ERR",
+                  "condicion": "Si el valor del \"Indicador de emisión excepcional\" es \"01\" y existe más de un (01) documento relacionado.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 70
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/cbc:ID@schemeID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "(Catálogo N.° 01)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2691-1",
+                  "codigo": "2691",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacio",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 71
+                  }
+                },
+                {
+                  "id": "PER-2692-1",
+                  "codigo": "2692",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"01\", \"03\", \"12\", \"07\", \"08\", \"40\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 72
+                  }
+                },
+                {
+                  "id": "PER-3324-1",
+                  "codigo": "3324",
+                  "tipo": "ERR",
+                  "condicion": "Si el valor del \"Indicador de emisión excepcional\" es \"01\", el valor del \"Tipo de documento relacionado\" es diferente de '01'.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 73
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.serie-y-numero-correlativo-del-documento-relacionado",
+          "numeros": [
+            39
+          ],
+          "dato": "Serie y número correlativo del documento relacionado",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/cbc:ID",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2693-1",
+                  "codigo": "2693",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL esta vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 74
+                  }
+                },
+                {
+                  "id": "PER-2694-1",
+                  "codigo": "2694",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es \"12\", el formato del Tag UBL es diferente a:\n- [a-zA-Z0-9-]{1,20}(-[0-9]{1,20})",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 75
+                  }
+                },
+                {
+                  "id": "PER-2694-2",
+                  "codigo": "2694",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"12\", el formato del Tag UBL es diferente a:\n(E001|EB01|((F|P|B)[A-Z0-9]{3})|([0-9]{4}))-(?!0+$)([0-9]{1,8})",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 76
+                  }
+                },
+                {
+                  "id": "PER-2609-1",
+                  "codigo": "2609",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento relacionado\" es \"01\", \"03\", \"07\" o \"08\" y el Tag UBL empieza con \"E001\" o \"EB01\", el valor del Tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 77
+                  },
+                  "listadosOriginal": "Listado de comprobantes de pago electrónicos"
+                },
+                {
+                  "id": "PER-2609-2",
+                  "codigo": "2609",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento relacionado\" es \"01\", \"07\" o \"08\" y el Tag UBL empieza con \"F\", el valor del Tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 78
+                  },
+                  "listadosOriginal": "Listado de comprobantes de pago electrónicos"
+                },
+                {
+                  "id": "PER-3228-1",
+                  "codigo": "3228",
+                  "tipo": "OBS",
+                  "condicion": "Si el \"Tipo de documento relacionado\" es \"01\", \"03\", \"07\" o \"08\" y el Tag UBL empieza con un número, el valor del Tag UBL no existe en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-fisicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 79
+                  },
+                  "listadosOriginal": "Listado de autorizaciones de comprobantes de pago físicos"
+                },
+                {
+                  "id": "PER-3312-1",
+                  "codigo": "3312",
+                  "tipo": "ERR",
+                  "condicion": "Si no existe el \"Indicador de emisión excepcional\", el \"Tipo de documento relacionado\" es '01' y el valor del tag no empieza con número, el documento relacionado tiene 'Indicador de percepción' igual a \"1\" en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 80
+                  },
+                  "listadosOriginal": "Listado de comprobantes de pago electrónicos"
+                },
+                {
+                  "id": "PER-3328-1",
+                  "codigo": "3328",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento relacionado\" es '03' y el valor del tag no empieza con número, el 'Tipo de operación' del documento relacionado es igual a '2001-Operación sujeta a Percepción' o contiene \"Monto de la percepción\" mayor a '0' (tiene 'Indicador de percepción' igual a \"1\" en el listado)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 81
+                  },
+                  "listadosOriginal": "Listado de comprobantes de pago electrónicos"
+                },
+                {
+                  "id": "PER-3325-1",
+                  "codigo": "3325",
+                  "tipo": "ERR",
+                  "condicion": "Si el valor del \"Indicador de emisión excepcional\" es \"01\", el Tipo de documento relacionado es \"01\" y el valor del tag no empieza con número, el documento relacionado tiene \"Forma de pago\" igual a \"Crédito\" (tiene 'Indicador de forma de pago' igual a \"1\" en el listado)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "autorizaciones-fisicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 82
+                  },
+                  "listadosOriginal": "Listado de autorizaciones de comprobantes de pago físicos"
+                },
+                {
+                  "id": "PER-3329-1",
+                  "codigo": "3329",
+                  "tipo": "ERR",
+                  "condicion": "Si no existe el \"Indicador de emisión excepcional\", y el \"Tipo de documento relacionado\" es '01' y el valor del tag no empieza con número, el documento relacionado tiene \"Forma de pago\" igual a \"Contado\" (tiene 'Indicador de forma de pago' igual a \"0\" en el listado)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 83
+                  },
+                  "listadosOriginal": "Listado de comprobantes de pago electrónicos"
+                },
+                {
+                  "id": "PER-3326-1",
+                  "codigo": "3326",
+                  "tipo": "ERR",
+                  "condicion": "Si el valor del \"Indicador de emisión excepcional\" es \"01\", el Tipo de documento relacionado es \"01\" y la \"Serie y número correlativo del documento relacionado\" se encuentra referenciado en otro comprobante de percepción excepcional con estado activo.\n\nValidación no aplica para OSE",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": false,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 84
+                  },
+                  "listadosOriginal": "Listado de comprobantes de pago electrónicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.fecha-de-emision-del-documento-relacionado",
+          "numeros": [
+            40
+          ],
+          "dato": "Fecha de emisión del documento relacionado",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/cbc:IssueDate",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2610-1",
+                  "codigo": "2610",
+                  "tipo": "ERR",
+                  "condicion": "Si el \"Tipo de documento relacionado\" es \"01\", \"03\", \"07\" o \"08\" y la \"Serie del documento relacionado\" empieza con \"E001\" o \"F\" o \"B\", el valor del Tag UBL es diferente a la fecha de emisión del comprobante del listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "comprobantes-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 85
+                  },
+                  "listadosOriginal": "Listado de comprobantes de pago electrónicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.importe-total-del-documento-relacionado",
+          "numeros": [
+            41
+          ],
+          "dato": "Importe total del documento relacionado",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/cbc:TotalInvoiceAmount",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/cbc:TotalInvoiceAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2696-1",
+                  "codigo": "2696",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 86
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del pago (3)",
+      "campos": [
+        {
+          "id": "PER.fecha-de-cobro",
+          "numeros": [
+            43
+          ],
+          "dato": "Fecha de cobro",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/cac:Payment/cbc:PaidDate",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/cac:Payment/cbc:PaidDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2702-1",
+                  "codigo": "2702",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 89
+                  }
+                },
+                {
+                  "id": "PER-2659-1",
+                  "codigo": "2659",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es de mes/año (periodo) diferente a otra \"Fecha de cobro\" en /Perception",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 90
+                  }
+                },
+                {
+                  "id": "PER-2612-1",
+                  "codigo": "2612",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, y la \"fecha de emision documento relacionado\" es del mismo mes/año (periodo) de la \"fecha de emision\", el valor del Tag UBL es menor a \"Fecha de emisión documento relacionado\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 91
+                  }
+                },
+                {
+                  "id": "PER-2612-2",
+                  "codigo": "2612",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, y la \"fecha de emision documento relacionado\" es del mismo mes/año (periodo) de la \"fecha de emision\", el valor del Tag UBL es mayor a \"Fecha de emisión\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 92
+                  }
+                },
+                {
+                  "id": "PER-2612-3",
+                  "codigo": "2612",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, y la \"fecha de emision documento relacionado\" es de diferente mes/año (periodo) de la \"fecha de emision\", el valor del Tag UBL es menor al primer día del mes de \"fecha de emision\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 93
+                  }
+                },
+                {
+                  "id": "PER-2612-4",
+                  "codigo": "2612",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, y la \"fecha de emision documento relacionado\" es de diferente mes/año (periodo) de la \"fecha de emision\", el valor del Tag UBL es mayor a \"Fecha de emisión\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 94
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.numero-de-cobro",
+          "numeros": [
+            44
+          ],
+          "dato": "Número de cobro",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/cac:Payment/cbc:ID",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/cac:Payment/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n..9",
+                "tipo": "n",
+                "max": 9
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2697-1",
+                  "codigo": "2697",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", no existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 95
+                  }
+                },
+                {
+                  "id": "PER-2698-1",
+                  "codigo": "2698",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el formato del Tag UBL es diferente a numérico de hasta 9 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 96
+                  }
+                },
+                {
+                  "id": "PER-2626-1",
+                  "codigo": "2626",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", la \"Serie y número correlativo del documento relacionado\" concatenado con el valor del Tag se repite en /Perception",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 97
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.importe-de-cobro-sin-percepcion",
+          "numeros": [
+            45
+          ],
+          "dato": "Importe de cobro sin percepción",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/cac:Payment/cbc:PaidAmount",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/cac:Payment/cbc:PaidAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2699-1",
+                  "codigo": "2699",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 98
+                  }
+                },
+                {
+                  "id": "PER-2700-1",
+                  "codigo": "2700",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 99
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.moneda-del-importe-de-cobro-sin-percepcion",
+          "numeros": [
+            46
+          ],
+          "dato": "Moneda del importe de cobro sin percepción",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/cac:Payment/cbc:PaidAmount/@currencyID",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/cac:Payment/cbc:PaidAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2607-1",
+                  "codigo": "2607",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el valor del Tag UBL es diferente al \"Tipo de moneda del documento relacionado\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 100
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos de la percepción (4)",
+      "campos": [
+        {
+          "id": "PER.importe-percibido",
+          "numeros": [
+            47
+          ],
+          "dato": "Importe percibido",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/sac:SUNATPerceptionAmount",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/sac:SUNATPerceptionAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2705-1",
+                  "codigo": "2705",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 102
+                  }
+                },
+                {
+                  "id": "PER-2608-1",
+                  "codigo": "2608",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del documento relacionado\" es \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"Importe de cobro sin percepción\" multiplicado por \"Porcentaje de percepción\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 103
+                  }
+                },
+                {
+                  "id": "PER-2608-2",
+                  "codigo": "2608",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del documento relacionado\" es diferente \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"Importe de cobro sin percepción\" multiplicado por \"Porcentaje de percepción\" multiplicado por \"Tipo de cambio\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 104
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.moneda-de-importe-percibido",
+          "numeros": [
+            48
+          ],
+          "dato": "Moneda de importe percibido",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/sac:SUNATPerceptionAmount/@currencyID",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/sac:SUNATPerceptionAmount@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2707-1",
+                  "codigo": "2707",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es diferente a \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 105
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.importe-total-a-cobrar-neto",
+          "numeros": [
+            50
+          ],
+          "dato": "Importe total a cobrar (neto)",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/sac:SUNATNetTotalCashed",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/sac:SUNATNetTotalCashed",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2711-1",
+                  "codigo": "2711",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a decimal positivo de 12 enteros y 2 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 107
+                  }
+                },
+                {
+                  "id": "PER-2608-3",
+                  "codigo": "2608",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del documento relacionado\" es \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"Importe de cobro sin percepción\" más \"Importe Percibido\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 108
+                  }
+                },
+                {
+                  "id": "PER-2608-4",
+                  "codigo": "2608",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de moneda del documento relacionado\" es diferente \"PEN\" y el Tag UBL existe, el valor del Tag UBL es diferente a \"Importe de cobro sin percepción\" multiplicado por \"Tipo de cambio\" más \"Importe Percibido\" con una tolerancia de más/menos uno (1)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 109
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.moneda-del-importe-total-a-cobrar-neto",
+          "numeros": [
+            51
+          ],
+          "dato": "Moneda del importe total a cobrar (neto)",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/sac:SUNATNetTotalCashed/@currencyID",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/sac:SUNATNetTotalCashed@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2713-1",
+                  "codigo": "2713",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es diferente a \"PEN\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 110
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del tipo de cambio (5)",
+      "campos": [
+        {
+          "id": "PER.moneda-de-origen-para-el-tipo-de-cambio",
+          "numeros": [
+            52
+          ],
+          "dato": "Moneda de origen para el tipo de cambio",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/cac:ExchangeRate/cbc:SourceCurrencyCode",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/cac:ExchangeRate/cbc:SourceCurrencyCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2719-1",
+                  "codigo": "2719",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\" y \"Tipo de moneda del documento relacionado\" es diferente \"PEN\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 112
+                  }
+                },
+                {
+                  "id": "PER-2749-1",
+                  "codigo": "2749",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\", el valor del Tag UBL es diferente \"Tipo de moneda del documento relacionado\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 113
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.moneda-de-destino-para-el-tipo-de-cambio",
+          "numeros": [
+            53
+          ],
+          "dato": "Moneda de destino para el tipo de cambio",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/cac:ExchangeRate/cbc:TargetCurrencyCode",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/cac:ExchangeRate/cbc:TargetCurrencyCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2715-1",
+                  "codigo": "2715",
+                  "tipo": "ERR",
+                  "condicion": "Si el tag existe y es diferente de PEN",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 114
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.factor-aplicado-a-la-moneda-de-origen-para-calcular-la",
+          "numeros": [
+            54
+          ],
+          "dato": "Factor aplicado a la moneda de origen para calcular la moneda de destino (Tipo de cambio)",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/cac:ExchangeRate/cbc:CalculationRate",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/cac:ExchangeRate/cbc:CalculationRate",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..11",
+                "tipo": "an",
+                "max": 11
+              },
+              "formato": "n(4,6)",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2721-1",
+                  "codigo": "2721",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\" y \"Tipo de moneda del documento relacionado\" es diferente \"PEN\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 115
+                  }
+                },
+                {
+                  "id": "PER-2716-1",
+                  "codigo": "2716",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a decimal positivo de 4 enteros y 6 decimales o es cero (0)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 116
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PER.fecha-de-tipo-de-cambio",
+          "numeros": [
+            55
+          ],
+          "dato": "Fecha de tipo de cambio",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/cac:ExchangeRate/cbc:Date",
+              "tagUblOriginal": "/Perception/sac:SUNATPerceptionDocumentReference/sac:SUNATPerceptionInformation/cac:ExchangeRate/cbc:Date",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "PER-2722-1",
+                  "codigo": "2722",
+                  "tipo": "ERR",
+                  "condicion": "Si \"Tipo de documento relacionado\" es diferente a \"07\" y \"Tipo de moneda del documento relacionado\" es diferente \"PEN\", no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "Percepciones1_0",
+                    "fila": 117
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

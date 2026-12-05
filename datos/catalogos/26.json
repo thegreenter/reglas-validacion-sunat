@@ -1,0 +1,40 @@
+{
+  "numero": "26",
+  "nombre": "Tipo de préstamo (créditos hipotecarios)",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 518
+  },
+  "entradas": [
+    {
+      "codigo": "0",
+      "descripcion": "Sin información",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1",
+      "descripcion": "Si es construcción /adquisición",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2",
+      "descripcion": "Si es para refacción, remodelación, ampliación, mejoramiento o subdivisión de vivienda propia.",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

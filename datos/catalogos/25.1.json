@@ -1,0 +1,580 @@
+{
+  "numero": "25.1",
+  "nombre": "Código de producto SUNAT",
+  "estado": "eliminado",
+  "columnas": [
+    {
+      "clave": "numero",
+      "titulo": "N.°"
+    },
+    {
+      "clave": "codigo",
+      "titulo": "Código de producto SUNAT"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción producto SUNAT"
+    },
+    {
+      "clave": "partidasArancelarias",
+      "titulo": "Partidas arancelarias referenciales para identificar los bienes"
+    }
+  ],
+  "padre": "25",
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 404
+  },
+  "entradas": [
+    {
+      "numero": "1",
+      "codigo": "11101616",
+      "descripcion": "Mineral de oro",
+      "partidasArancelarias": "2616.90.10.00",
+      "grupo": "Oro",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "2",
+      "codigo": "11101801",
+      "descripcion": "Oro",
+      "partidasArancelarias": "2843.30.00.00, 2843.90.00.00, 7108.11.00.00, 7108.12.00.00, 7108.13.00.00, 7108.20.00.00 y 7112.91.00.00",
+      "grupo": "Oro",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "3",
+      "codigo": "12131500",
+      "descripcion": "Explosivos",
+      "partidasArancelarias": "3601.00.00.00 y 2904.20.20.00",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "4",
+      "codigo": "12131501",
+      "descripcion": "Dinamita",
+      "partidasArancelarias": "3602.00.11.00",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "5",
+      "codigo": "12131502",
+      "descripcion": "Cartuchos explosivos",
+      "partidasArancelarias": "3602.00.90.00",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "6",
+      "codigo": "12131503",
+      "descripcion": "Explosivos propelentes",
+      "partidasArancelarias": "3602.00.90.00",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "7",
+      "codigo": "12131504",
+      "descripcion": "Cargas explosivas",
+      "partidasArancelarias": "3602.00.90.00",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "8",
+      "codigo": "12131505",
+      "descripcion": "Explosivos plásticos",
+      "partidasArancelarias": "3602.00.90.00",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "9",
+      "codigo": "12131506",
+      "descripcion": "Explosivos aluminizados",
+      "partidasArancelarias": "3602.00.90.00",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "10",
+      "codigo": "12131508",
+      "descripcion": "Explosivos de polvo de nitroglicerina",
+      "partidasArancelarias": "3602.00.90.00",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "11",
+      "codigo": "12131509",
+      "descripcion": "Nitrato de amonio y fuel oil",
+      "partidasArancelarias": "3602.00.20.10",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "12",
+      "codigo": "12131507",
+      "descripcion": "Explosivos de nitrato de amonio",
+      "partidasArancelarias": "3602.00.20.90",
+      "grupo": "Explosivos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "13",
+      "codigo": "12141726",
+      "descripcion": "Mercurio Hg",
+      "partidasArancelarias": "2805.40.00.00",
+      "grupo": "Insumos químicos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "14",
+      "codigo": "12352117",
+      "descripcion": "Cianuros o isocianuros",
+      "partidasArancelarias": "2837.11.10.00 y 2811.12.00.00",
+      "grupo": "Insumos químicos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "15",
+      "codigo": "15100000",
+      "descripcion": "Otros combustibles",
+      "grupo": "Combustible",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "16",
+      "codigo": "15101505",
+      "descripcion": "Combustible diésel",
+      "grupo": "Combustible",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "17",
+      "codigo": "15101506",
+      "descripcion": "Gasolina",
+      "grupo": "Combustible",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "18",
+      "codigo": "20101504",
+      "descripcion": "Cortadores de roca",
+      "partidasArancelarias": "8430.39.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "19",
+      "codigo": "20101600",
+      "descripcion": "Cribas y equipos de alimentación",
+      "partidasArancelarias": "8474.10.20.00 y 8474.10.90.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "20",
+      "codigo": "20111601",
+      "descripcion": "Maquinaria de sondeo o de perforación",
+      "partidasArancelarias": "8430.41.00.00 y 8430.49.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "21",
+      "codigo": "20111607",
+      "descripcion": "Maquinaria para hacer túneles",
+      "partidasArancelarias": "8430.31.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "22",
+      "codigo": "22101501",
+      "descripcion": "Cargadores frontales",
+      "partidasArancelarias": "8429.51.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "23",
+      "codigo": "22101502",
+      "descripcion": "Niveladoras",
+      "partidasArancelarias": "8429.20.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "24",
+      "codigo": "22101505",
+      "descripcion": "Aplanadoras",
+      "partidasArancelarias": "8429.40.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "25",
+      "codigo": "22101509",
+      "descripcion": "Retroexcavadoras",
+      "partidasArancelarias": "8429.59.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "26",
+      "codigo": "22101511",
+      "descripcion": "Compactadores",
+      "partidasArancelarias": "8429.40.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "27",
+      "codigo": "22101513",
+      "descripcion": "Dragalíneas",
+      "partidasArancelarias": "8905.10.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "28",
+      "codigo": "22101514",
+      "descripcion": "Dragas",
+      "partidasArancelarias": "8905.10.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "29",
+      "codigo": "22101516",
+      "descripcion": "Excavadoras de fosos",
+      "partidasArancelarias": "8429.52.00.00 y 8429.59.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "30",
+      "codigo": "22101518",
+      "descripcion": "Raspadores elevadores",
+      "partidasArancelarias": "8429.30.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "31",
+      "codigo": "22101519",
+      "descripcion": "Máquina giratoria con cazoleta de rastrillos abiertas",
+      "partidasArancelarias": "8429.30.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "32",
+      "codigo": "22101520",
+      "descripcion": "Máquina giratoria con rastrillos elevadores",
+      "partidasArancelarias": "8429.30.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "33",
+      "codigo": "22101521",
+      "descripcion": "Rastrilladora arrastrada",
+      "partidasArancelarias": "8429.30.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "34",
+      "codigo": "22101522",
+      "descripcion": "Buldóceres de orugas",
+      "partidasArancelarias": "8429.11.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "35",
+      "codigo": "22101523",
+      "descripcion": "Buldóceres de ruedas",
+      "partidasArancelarias": "8429.19.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "36",
+      "codigo": "22101524",
+      "descripcion": "Excavadoras móviles",
+      "partidasArancelarias": "8429.52.00.00 y 8429.59.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "37",
+      "codigo": "22101525",
+      "descripcion": "Excavadoras de ruedas",
+      "partidasArancelarias": "8429.52.00.00 y 8429.59.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "38",
+      "codigo": "22101526",
+      "descripcion": "Excavadoras de orugas",
+      "partidasArancelarias": "8429.52.00.00 y 8429.59.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "39",
+      "codigo": "22101528",
+      "descripcion": "Cargadores de ruedas",
+      "partidasArancelarias": "8429.51.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "40",
+      "codigo": "22101529",
+      "descripcion": "Cargadores sobre patines con dirección",
+      "partidasArancelarias": "8429.51.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "41",
+      "codigo": "22101530",
+      "descripcion": "Raspadores abiertos",
+      "partidasArancelarias": "8429.30.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "42",
+      "codigo": "22101532",
+      "descripcion": "Cargadores de orugas",
+      "partidasArancelarias": "8429.51.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "43",
+      "codigo": "22101534",
+      "descripcion": "Excavadoras de campaña",
+      "partidasArancelarias": "8429.52.00.00 y 8429.59.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "44",
+      "codigo": "22101602",
+      "descripcion": "Equipo de apisonamiento",
+      "partidasArancelarias": "8429.40.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "45",
+      "codigo": "22101701",
+      "descripcion": "Palas excavadoras",
+      "partidasArancelarias": "8429.52.00.00 y 8429.59.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "46",
+      "codigo": "22101702",
+      "descripcion": "Palas mecánicas para el movimiento de tierra o sus piezas o accesorios",
+      "partidasArancelarias": "8429.52.00.00 y 8429.59.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "47",
+      "codigo": "22101713",
+      "descripcion": "Brazo de retroexcavadora o secciones del brazo",
+      "partidasArancelarias": "8429.52.00.00 y 8429.59.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "48",
+      "codigo": "22101714",
+      "descripcion": "Kits de reparación o piezas de apisonadora",
+      "partidasArancelarias": "8429.40.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "49",
+      "codigo": "25181709",
+      "descripcion": "Pala cargadora",
+      "partidasArancelarias": "8429.51.00.00 y 8429.52.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "50",
+      "codigo": "26111600",
+      "descripcion": "Generadores de potencia",
+      "partidasArancelarias": "8502.11.10.00, 8502.11.90.00, 8502.12.10.00, 8502.12.90.00, 8502.13.10.00, 8502.13.90.00, 8502.20.10.00, 8502.20.90.00, 8502.39.10.00 y 8502.39.90.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "51",
+      "codigo": "26111603",
+      "descripcion": "Generadores eólicos",
+      "partidasArancelarias": "8502.31.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "52",
+      "codigo": "39121013",
+      "descripcion": "Convertidores rotativos eléctricos",
+      "partidasArancelarias": "8502.40.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "53",
+      "codigo": "40151530",
+      "descripcion": "Bombas de dragado",
+      "partidasArancelarias": "8905.10.00.00",
+      "grupo": "Maquinarias y equipos",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "54",
+      "codigo": "12352104",
+      "descripcion": "Alcoholes o sus sustitutos",
+      "partidasArancelarias": "2207.10.00.00, 2207.20.00.10, 2207.20.00.90 y 2208.90.10.00",
+      "grupo": "Otros bienes",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "55",
+      "codigo": "50161509",
+      "descripcion": "Azúcares naturales o productos endulzantes",
+      "partidasArancelarias": "1701.13.00.00, 1701.14.00.00, 1701.91.00.00, 1701.99.90.00, 1703.10.00.00",
+      "grupo": "Otros bienes",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "56",
+      "codigo": "50221101",
+      "descripcion": "Grano de cereal",
+      "partidasArancelarias": "1006.20.00.00, 1006.30.00.00, 1006.40.00.00 y 2302.20.00.00",
+      "grupo": "Otros bienes",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "57",
+      "codigo": "71101710",
+      "descripcion": "Servicio de alquiler o leasing de maquinaria y equipo para minería",
+      "grupo": "Servicios",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "58",
+      "codigo": "72141701",
+      "descripcion": "Servicio de alquiler o leasing de maquinaria para construcción",
+      "grupo": "Servicios",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "59",
+      "codigo": "72141702",
+      "descripcion": "Servicio de alquiler o leasing de equipo para construcción",
+      "grupo": "Servicios",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "60",
+      "codigo": "73121509",
+      "descripcion": "Servicios de purificación de metales",
+      "grupo": "Servicios",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "61",
+      "codigo": "73121613",
+      "descripcion": "Servicios de fundición de metales",
+      "grupo": "Servicios",
+      "estado": "eliminada",
+      "resaltada": true
+    },
+    {
+      "numero": "62",
+      "codigo": "73121500",
+      "descripcion": "Procesos de fundición y refinación y formado de metales",
+      "grupo": "Servicios",
+      "estado": "eliminada",
+      "resaltada": true
+    }
+  ]
+}

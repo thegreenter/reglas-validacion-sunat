@@ -1,0 +1,100 @@
+{
+  "numero": "09",
+  "nombre": "Códigos de tipo de nota de crédito electrónica",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 130
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Anulación de la operación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Anulación por error en el RUC",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Corrección por error en la descripción y/o código de producto SUNAT",
+      "estado": "vigente",
+      "resaltada": true
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Descuento global",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Descuento por ítem",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "06",
+      "descripcion": "Devolución total",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "07",
+      "descripcion": "Devolución por ítem",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "08",
+      "descripcion": "Bonificación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "09",
+      "descripcion": "Disminución en el valor",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "10",
+      "descripcion": "Otros Conceptos",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "11",
+      "descripcion": "Ajustes de operaciones de exportación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12",
+      "descripcion": "Ajustes afectos al IVAP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "13",
+      "descripcion": "Corrección o modificación del monto neto pendiente de pago y/o la(s) fechas(s) de vencimiento del pago único o de las cuotas y/o los montos correspondientes a cada cuota, de ser el caso",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

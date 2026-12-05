@@ -1,0 +1,2683 @@
+{
+  "comprobante": "dae-seae",
+  "hoja": "DAE-SEAE",
+  "secciones": [
+    {
+      "titulo": "Datos del Documento Autorizado Electrónico SEAE",
+      "campos": [
+        {
+          "id": "DAESEAE.version-del-ubl",
+          "numeros": [
+            1
+          ],
+          "dato": "Versión del UBL",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:UBLVersionID",
+              "tagUblOriginal": "/Invoice/cbc:UBLVersionID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "\"2.1\"",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2075-1",
+                  "codigo": "2075",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 5
+                  }
+                },
+                {
+                  "id": "DAESEAE-2074-1",
+                  "codigo": "2074",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de \"2.1\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.version-de-la-estructura-del-documento",
+          "numeros": [
+            2
+          ],
+          "dato": "Versión de la estructura del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:CustomizationID",
+              "tagUblOriginal": "/Invoice/cbc:CustomizationID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "\"2.0\"",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2073-1",
+                  "codigo": "2073",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 7
+                  }
+                },
+                {
+                  "id": "DAESEAE-2072-1",
+                  "codigo": "2072",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente de \"2.0\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 8
+                  }
+                },
+                {
+                  "id": "DAESEAE-4256-1",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 9
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.numeracion-conformada-por-serie-y-numero-correlativo",
+          "numeros": [
+            3
+          ],
+          "dato": "Numeración, conformada por serie y número correlativo",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:ID",
+              "tagUblOriginal": "/Invoice/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..14",
+                "tipo": "an",
+                "max": 14
+              },
+              "formato": "<Serie>-<Número>",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-1035-1",
+                  "codigo": "1035",
+                  "tipo": "ERR",
+                  "condicion": "El número de serie del Tag UBL es diferente al número de serie del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "DAESEAE-1036-1",
+                  "codigo": "1036",
+                  "tipo": "ERR",
+                  "condicion": "El número de comprobante del Tag UBL es diferente al número de comprobante del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 11
+                  }
+                },
+                {
+                  "id": "DAESEAE-1001-1",
+                  "codigo": "1001",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'tipo de documento' es igual a '56', el formato del Tag UBL no tiene el formato:\n-[C][A-Z0-9]{3}-[0-9]{1,9}\n\nSi el 'tipo de documento' es igual a '28', el formato del Tag UBL no tiene el formato:\n- [A-Z0-9]{4}-[0-9]{1,9}\n\nNota: Para ambos tipos de documentos, no se admite el valor cero como número correlativo.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 12
+                  }
+                },
+                {
+                  "id": "DAESEAE-1033-1",
+                  "codigo": "1033",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'tipo de documento' es igual a '56', y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "otros-documentos-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 13
+                  },
+                  "listadosOriginal": "Otros documentos electrónicos"
+                },
+                {
+                  "id": "DAESEAE-1032-1",
+                  "codigo": "1032",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'tipo de documento' es igual a '28', y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 2\n\nSi el 'tipo de documento' es igual a '56', y el valor del Tag UBL se encuentra en el listado con indicador de estado igual a 0 o 2",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "otros-documentos-electronicos"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 14
+                  },
+                  "listadosOriginal": "Otros documentos electrónicos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.fecha-de-emision",
+          "numeros": [
+            4
+          ],
+          "dato": "Fecha de emisión",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:IssueDate",
+              "tagUblOriginal": "/Invoice/cbc:IssueDate",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2108-1",
+                  "codigo": "2108",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'tipo de documento' es igual a '56':\nLa diferencia entre la fecha de recepción del XML y el valor del Tag UBL es mayor al plazo máximo vigente.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 15
+                  }
+                },
+                {
+                  "id": "DAESEAE-2329-1",
+                  "codigo": "2329",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es mayor a dos días de la fecha de envío del comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 16
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.hora-de-emision",
+          "numeros": [
+            5
+          ],
+          "dato": "Hora de emisión",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:IssueTime",
+              "tagUblOriginal": "/Invoice/cbc:IssueTime",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an8",
+                "tipo": "an",
+                "max": 8,
+                "min": 8
+              },
+              "formato": "hh:mm:ss",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2805-1",
+                  "codigo": "2805",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 17
+                  }
+                },
+                {
+                  "id": "DAESEAE-3583-1",
+                  "codigo": "3583",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL no cumple con el formato (24 horas)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 18
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.tipo-de-documento",
+          "numeros": [
+            6
+          ],
+          "dato": "Tipo de documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode",
+              "tagUblOriginal": "/Invoice/cbc:InvoiceTypeCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an2",
+                "tipo": "an",
+                "max": 2,
+                "min": 2
+              },
+              "formato": "\"28\"\n\"56\"",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-1004-1",
+                  "codigo": "1004",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 19
+                  }
+                },
+                {
+                  "id": "DAESEAE-1003-1",
+                  "codigo": "1003",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al tipo de documento del archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "01"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 20
+                  },
+                  "listadosOriginal": "Catálogo\n(001)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode/@listAgencyName",
+              "tagUblOriginal": "@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4251-1",
+                  "codigo": "4251",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 21
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode/@listName",
+              "tagUblOriginal": "@listName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Tipo de Documento\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4252-1",
+                  "codigo": "4252",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Tipo de Documento'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 22
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:InvoiceTypeCode/@listURI",
+              "tagUblOriginal": "@listURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo01\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4253-1",
+                  "codigo": "4253",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo01'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 23
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.tipo-de-moneda-del-documento",
+          "numeros": [
+            7
+          ],
+          "dato": "Tipo de moneda del documento",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cbc:DocumentCurrencyCode",
+              "tagUblOriginal": "/Invoice/cbc:DocumentCurrencyCode",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2070-1",
+                  "codigo": "2070",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 24
+                  }
+                },
+                {
+                  "id": "DAESEAE-3088-1",
+                  "codigo": "3088",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al listado.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 25
+                  },
+                  "listadosOriginal": "Catálogo\n(002)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:DocumentCurrencyCode/@listID",
+              "tagUblOriginal": "@listID",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"ISO 4217 Alpha\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4254-1",
+                  "codigo": "4254",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'ISO 4217 Alpha'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 26
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:DocumentCurrencyCode/@listName",
+              "tagUblOriginal": "@listName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Currency\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4252-2",
+                  "codigo": "4252",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Currency'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 27
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cbc:DocumentCurrencyCode/@listAgencyName",
+              "tagUblOriginal": "@listAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"United Nations Economic Commission for Europe\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4251-2",
+                  "codigo": "4251",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'United Nations Economic Commission for Europe'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 28
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del Emisor electrónico",
+      "campos": [
+        {
+          "id": "DAESEAE.numero-de-ruc",
+          "numeros": [
+            9
+          ],
+          "dato": "Número de RUC",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID (Número de RUC)",
+              "descripcionTag": "Número de RUC",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an11",
+                "tipo": "an",
+                "max": 11,
+                "min": 11
+              },
+              "formato": "n11",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-3089-1",
+                  "codigo": "3089",
+                  "tipo": "ERR",
+                  "condicion": "Existe más de un Tag UBL cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 32
+                  }
+                },
+                {
+                  "id": "DAESEAE-1034-1",
+                  "codigo": "1034",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente al RUC del nombre del XML",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 33
+                  }
+                },
+                {
+                  "id": "DAESEAE-2010-1",
+                  "codigo": "2010",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL tiene un ind_estado diferente \"00\" en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 34
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                },
+                {
+                  "id": "DAESEAE-2011-1",
+                  "codigo": "2011",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL tiene un ind_condicion igual a \"12\" en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 35
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID@schemeID (Tipo de documento de identidad)",
+              "descripcionTag": "Tipo de documento de identidad",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "n1",
+                "tipo": "n",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"6\"",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-1008-1",
+                  "codigo": "1008",
+                  "tipo": "ERR",
+                  "condicion": "No existe el atributo o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 36
+                  }
+                },
+                {
+                  "id": "DAESEAE-1007-1",
+                  "codigo": "1007",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a \"6\"",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 37
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Documento de Identidad\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4255-1",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Documento de Identidad'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 38
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4256-2",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 39
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID/@schemeURI",
+              "tagUblOriginal": "@schemeURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo06\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4257-1",
+                  "codigo": "4257",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo06'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 40
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.apellidos-y-nombres-denominacion-o-razon-social",
+          "numeros": [
+            10
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-1037-1",
+                  "codigo": "1037",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 41
+                  }
+                },
+                {
+                  "id": "DAESEAE-4338-1",
+                  "codigo": "4338",
+                  "tipo": "OBS",
+                  "condicion": "Si el formato del Tag UBL es diferente a alfanumérico de 3 a 250 caracteres (se considera cualquier caracter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 42
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.identificacion-del-aeropuerto",
+          "numeros": [
+            11
+          ],
+          "dato": "Identificación del aeropuerto",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:AddressTypeCode",
+              "tagUblOriginal": "/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyLegalEntity/cac:RegistrationAddress/cbc:AddressTypeCode",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-3460-1",
+                  "codigo": "3460",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente a alfanumérico de 3 caracteres (solo se permite letras y números)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 43
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del pasajero",
+      "campos": [
+        {
+          "id": "DAESEAE.apellidos-y-nombres-denominacion-del-pasajero",
+          "numeros": [
+            13
+          ],
+          "dato": "Apellidos y nombres, denominación del pasajero",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4469-1",
+                  "codigo": "4469",
+                  "tipo": "OBS",
+                  "condicion": "Si el Tag UBL existe, el formato es diferente a alfanumérico de 3 a 250 caracteres (se considera cualquier caracter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 50
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Datos del Usuario",
+      "campos": [
+        {
+          "id": "DAESEAE.apellidos-y-nombres-denominacion-o-razon-social-del-usuario",
+          "numeros": [
+            15
+          ],
+          "dato": "Apellidos y nombres, denominación o razón social del Usuario",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:ShareholderParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName",
+              "tagUblOriginal": "/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyLegalEntity/cac:ShareholderParty/cac:Party/cac:PartyLegalEntity/cbc:RegistrationName (Nombre)",
+              "descripcionTag": "Nombre",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..250",
+                "tipo": "an",
+                "max": 250
+              },
+              "formato": null,
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2022-1",
+                  "codigo": "2022",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato es diferente a alfanumérico de 3 a 250 caracteres (se considera cualquier caracter incluido espacio, no se permite ningún otro 'whitespace character': salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 57
+                  },
+                  "tipoAnterior": "OBS"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Información del Servicio",
+      "campos": [
+        {
+          "id": "DAESEAE.numero-de-orden-del-item",
+          "numeros": [
+            16
+          ],
+          "dato": "Número de orden del Item",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cbc:ID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "'1'",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2023-1",
+                  "codigo": "2023",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '1'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 59
+                  }
+                },
+                {
+                  "id": "DAESEAE-2752-1",
+                  "codigo": "2752",
+                  "tipo": "ERR",
+                  "condicion": "Existe otro cac:InvoiceLine con el mismo valor del Tag UBL (cbc:ID)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 60
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.tipo-de-vuelo",
+          "numeros": [
+            17
+          ],
+          "dato": "Tipo de vuelo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:CatalogueItemIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:CatalogueItemIdentification/cbc:ID (Tipos de vuelo)",
+              "descripcionTag": "Tipos de vuelo",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "Tipos de vuelo:\n'1' = Vuelos Nacionales\n'2' = Vuelos Internacionales\n'3' = Transferencia Internacional Internacional\n'4' = Transferencia Nacional Nacional",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-3599-1",
+                  "codigo": "3599",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 61
+                  }
+                },
+                {
+                  "id": "DAESEAE-3601-1",
+                  "codigo": "3601",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '1', '2', '3' o '4'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 62
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.valor-del-servicio",
+          "numeros": [
+            18
+          ],
+          "dato": "Valor del Servicio",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoce/cac:InvoiceLine/cbc:LineExtensionAmount",
+              "tagUblOriginal": "/Invoce/cac:InvoiceLine/cbc:LineExtensionAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2370-1",
+                  "codigo": "2370",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 63
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoce/cac:InvoiceLine/cbc:LineExtensionAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N° 02)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2337-1",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor del atributo es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 64
+                  },
+                  "listadosOriginal": "Catálogo (002)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Totales del SEAE",
+      "campos": [
+        {
+          "id": "DAESEAE.monto-total-de-tributos",
+          "numeros": [
+            19
+          ],
+          "dato": "Monto total de tributos",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:TaxTotal/cbc:TaxAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2956-1",
+                  "codigo": "2956",
+                  "tipo": "ERR",
+                  "condicion": "No existe el tag /Invoice/cac:TaxTotal",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 66
+                  }
+                },
+                {
+                  "id": "DAESEAE-3020-1",
+                  "codigo": "3020",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 67
+                  }
+                },
+                {
+                  "id": "DAESEAE-3294-1",
+                  "codigo": "3294",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el valor del Tag UBL es diferente al 'Total de IGV'\n(cbc:TaxAmount del tributo '1000')",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 68
+                  }
+                },
+                {
+                  "id": "DAESEAE-3024-1",
+                  "codigo": "3024",
+                  "tipo": "ERR",
+                  "condicion": "Existe a nivel global más de un tag cac:TaxTotal",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 69
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cbc:TaxAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2337-2",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 70
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.total-valor-de-servicio-operaciones-gravadas-igv-total-del",
+          "numeros": [
+            20,
+            21
+          ],
+          "dato": "Total valor de Servicio - operaciones gravadas (IGV)\n\nTotal del IGV",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount",
+              "tagUblOriginal": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount (Total valor de Servicio)",
+              "descripcionTag": "Total valor de Servicio",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-3587-1",
+                  "codigo": "3587",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Código de tributo' es '1000' y no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 71
+                  }
+                },
+                {
+                  "id": "DAESEAE-3588-1",
+                  "codigo": "3588",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 72
+                  }
+                },
+                {
+                  "id": "DAESEAE-3589-1",
+                  "codigo": "3589",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Código de tributo' es '1000', el Tag UBL existe, el valor del Tag UBL es diferente a la sumatoria del 'Valor de servicio' (/Invoce/cac:InvoiceLine/cbc:LineExtensionAmount)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 73
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxableAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2337-3",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 74
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount",
+              "tagUblOriginal": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount (Total de IGV)",
+              "descripcionTag": "Total de IGV",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2048-1",
+                  "codigo": "2048",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 75
+                  }
+                },
+                {
+                  "id": "DAESEAE-3291-1",
+                  "codigo": "3291",
+                  "tipo": "ERR",
+                  "condicion": "Si 'Código de tributo' es '1000', el valor del Tag Ubl es diferente al resultado de multiplicar 'Total valor de Servicio' (cbc:TaxableAmount) por la 'tasa del tributo', con una tolerancia + - 1",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 76
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cbc:TaxAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2337-4",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 77
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent",
+              "tagUblOriginal": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent (Tasa del tributo)",
+              "descripcionTag": "Tasa del tributo",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..9",
+                "tipo": "an",
+                "max": 9
+              },
+              "formato": "n(3,5)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-3594-1",
+                  "codigo": "3594",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Código de tributo' es '1000' y no existe el Tag UBL",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 78
+                  }
+                },
+                {
+                  "id": "DAESEAE-3595-1",
+                  "codigo": "3595",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe, el formato del Tag UBL es diferente de decimal positivo de 3 enteros y hasta 5 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 79
+                  }
+                },
+                {
+                  "id": "DAESEAE-3596-1",
+                  "codigo": "3596",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Código de tributo' es '1000', el valor del Tag UBL es diferente a la tasa vigente del IGV a la fecha de emisión.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 80
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID (Código de tributo)",
+              "descripcionTag": "Código de tributo",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an4",
+                "tipo": "an",
+                "max": 4,
+                "min": 4
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-3059-1",
+                  "codigo": "3059",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 81
+                  }
+                },
+                {
+                  "id": "DAESEAE-3007-1",
+                  "codigo": "3007",
+                  "tipo": "ERR",
+                  "condicion": "El valor del Tag UBL es diferente a '1000'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 82
+                  }
+                },
+                {
+                  "id": "DAESEAE-3068-1",
+                  "codigo": "3068",
+                  "tipo": "ERR",
+                  "condicion": "Existe a nivel global más de un cac:TaxSubtotal con el mismo valor del Tag UBL (cbc:ID)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 83
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"Codigo de tributos\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4255-2",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Codigo de tributos'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 84
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"PE:SUNAT\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4256-3",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 85
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:ID/@schemeURI",
+              "tagUblOriginal": "@schemeURI",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": null,
+              "formato": "\"urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05\"",
+              "uso": "0..1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-4257-2",
+                  "codigo": "4257",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 86
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:Name (Nombre de tributo)",
+              "descripcionTag": "Nombre de tributo",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..6",
+                "tipo": "an",
+                "max": 6
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2054-1",
+                  "codigo": "2054",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 87
+                  }
+                },
+                {
+                  "id": "DAESEAE-2964-1",
+                  "codigo": "2964",
+                  "tipo": "ERR",
+                  "condicion": "Si el tag es diferente al 'Nombre del tributo' del listado según el 'Código de tributo' (Catálogo 5)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "05"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 88
+                  },
+                  "listadosOriginal": "Catálogo (005)"
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:TaxTypeCode",
+              "tagUblOriginal": "/Invoice/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cac:TaxScheme/cbc:TaxTypeCode (Código internacional de tributo)",
+              "descripcionTag": "Código internacional de tributo",
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 05)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2052-1",
+                  "codigo": "2052",
+                  "tipo": "ERR",
+                  "condicion": "No existe el Tag UBL o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 89
+                  }
+                },
+                {
+                  "id": "DAESEAE-2961-1",
+                  "codigo": "2961",
+                  "tipo": "ERR",
+                  "condicion": "Si el tag es diferente al 'Código internacional del tributo' del listado según el 'Código de tributo' (Catálogo 5)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "05"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 90
+                  },
+                  "listadosOriginal": "Catálogo (005)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.importe-total",
+          "numeros": [
+            22
+          ],
+          "dato": "Importe total",
+          "nivel": "global",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount",
+              "tagUblOriginal": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an..15",
+                "tipo": "an",
+                "max": 15
+              },
+              "formato": "n(12,2)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2062-1",
+                  "codigo": "2062",
+                  "tipo": "ERR",
+                  "condicion": "El formato del Tag UBL es diferente de decimal positivo de 12 enteros y hasta 2 decimales y diferente de cero",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 91
+                  }
+                },
+                {
+                  "id": "DAESEAE-3279-1",
+                  "codigo": "3279",
+                  "tipo": "ERR",
+                  "condicion": "Si el valor del tag UBL es diferente de la sumatoria del 'Total Valor de Servicio' más 'Total de IGV', con una tolerancia + - 1.",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 92
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:LegalMonetaryTotal/cbc:PayableAmount/@currencyID",
+              "tagUblOriginal": "@currencyID",
+              "descripcionTag": null,
+              "condicion": "M",
+              "tipoLongitud": {
+                "texto": "an3",
+                "tipo": "an",
+                "max": 3,
+                "min": 3
+              },
+              "formato": "(Catálogo N.° 02)",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-2337-5",
+                  "codigo": "2337",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente al ingresado en 'Tipo de moneda'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [
+                    "02"
+                  ],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 93
+                  },
+                  "listadosOriginal": "Catálogo (002)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Información Adicional",
+      "campos": [
+        {
+          "id": "DAESEAE.tipo-e-identificacion-de-la-compania-de-aviacion-comercial",
+          "numeros": [
+            23
+          ],
+          "dato": "Tipo e identificación de la compañía de aviación comercial",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID/@schemeID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID@schemeID (Tipos de identificación)",
+              "descripcionTag": "Tipos de identificación",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "Tipos de identificación:\n1 - Número de RUC\n2 - Código de IATA\n3 - Denominación o razón social",
+              "uso": "1",
+              "reglas": [
+                {
+                  "id": "DAESEAE-3592-1",
+                  "codigo": "3592",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el atributo, el valor es diferente a '1', '2' o '3'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 95
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID/@schemeAgencyName",
+              "tagUblOriginal": "@schemeAgencyName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"PE:SUNAT\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-4256-4",
+                  "codigo": "4256",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'PE:SUNAT'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 96
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID/@schemeName",
+              "tagUblOriginal": "@schemeName",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an1",
+                "tipo": "an",
+                "max": 1,
+                "min": 1
+              },
+              "formato": "\"Tipos de identificación\"",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-4255-3",
+                  "codigo": "4255",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el atributo, el valor ingresado es diferente a 'Tipos de identificacion'",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 97
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:OriginatorParty/cac:PartyIdentification/cbc:ID (RUC, código IATA o denominación)",
+              "descripcionTag": "RUC, código IATA o denominación",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..50",
+                "tipo": "an",
+                "max": 50
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-4084-1",
+                  "codigo": "4084",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el Tag UBL y el 'Tipo de identificación' es diferente de 1-RUC, el formato del Tag UBL es diferente a alfanumérico de 3 a 50 caracteres (se considera cualquier carácter incluido espacio, no se permite ningún otro \"whitespace character\": salto de línea, tab, fin de línea, etc. No se permiten espacios al inicio y al final del contenido)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 98
+                  }
+                },
+                {
+                  "id": "DAESEAE-2677-1",
+                  "codigo": "2677",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe y el 'Tipo de identificación' es 1 - RUC, el formato del Tag UBL es diferente a numérico de 11 dígitos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 99
+                  }
+                },
+                {
+                  "id": "DAESEAE-2605-1",
+                  "codigo": "2605",
+                  "tipo": "ERR",
+                  "condicion": "Si el Tag UBL existe y el 'Tipo de identificación' es 1 - RUC, el valor del Tag UBL no está en el listado",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 100
+                  },
+                  "listadosOriginal": "Contribuyentes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.numero-de-asiento",
+          "numeros": [
+            24
+          ],
+          "dato": "Número de asiento",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": "“Número de asiento”",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-4235-1",
+                  "codigo": "4235",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag y es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 101
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Value",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Value (Número de asiento)",
+              "descripcionTag": "Número de asiento",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..4",
+                "tipo": "an",
+                "max": 4
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-3593-1",
+                  "codigo": "3593",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Código del concepto' es '1000', el Tag UBL no existe o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 103
+                  }
+                },
+                {
+                  "id": "DAESEAE-3590-1",
+                  "codigo": "3590",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el Tag UBL, y no existe 'Código de concepto' (cbc:NameCode) o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 104
+                  }
+                },
+                {
+                  "id": "DAESEAE-4470-1",
+                  "codigo": "4470",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Código del concepto' es '1000' y si existe el tag, el formato del Tag UBL es diferente a alfanumérico de 2 a 4 caracteres, (no se permite 'whitespace character': espacio, salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 105
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.numero-de-boleto-de-viaje-aereo",
+          "numeros": [
+            25
+          ],
+          "dato": "Número de boleto de viaje aéreo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": "“Número de boleto de viaje aéreo”",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-4235-2",
+                  "codigo": "4235",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag y es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 106
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Value",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Value (Número de boleto de viaje aéreo)",
+              "descripcionTag": "Número de boleto de viaje aéreo",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..13",
+                "tipo": "an",
+                "max": 13
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-3598-1",
+                  "codigo": "3598",
+                  "tipo": "ERR",
+                  "condicion": "De existir 'Código del concepto' igual a '1001' y no existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 108
+                  }
+                },
+                {
+                  "id": "DAESEAE-3590-2",
+                  "codigo": "3590",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el Tag UBL, y no existe 'Código de concepto' (cbc:NameCode) o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 109
+                  }
+                },
+                {
+                  "id": "DAESEAE-4471-1",
+                  "codigo": "4471",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Código del concepto' es '1001' y si existe el tag, el formato del Tag UBL es diferente a alfanumérico de 3 a 13 caracteres (solo se permite letras y números)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 110
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.numero-de-vuelo",
+          "numeros": [
+            26
+          ],
+          "dato": "Número de vuelo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": "“Número de vuelo”",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-4235-3",
+                  "codigo": "4235",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag y es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 111
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Value",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Value (Número de vuelo)",
+              "descripcionTag": "Número de vuelo",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..10",
+                "tipo": "an",
+                "max": 10
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-3600-1",
+                  "codigo": "3600",
+                  "tipo": "ERR",
+                  "condicion": "De existir 'Código del concepto' igual a '1002' y no existe el tag o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 113
+                  }
+                },
+                {
+                  "id": "DAESEAE-3590-3",
+                  "codigo": "3590",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el Tag UBL, y no existe 'Código de concepto' (cbc:NameCode) o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 114
+                  }
+                },
+                {
+                  "id": "DAESEAE-4472-1",
+                  "codigo": "4472",
+                  "tipo": "OBS",
+                  "condicion": "Si el 'Código del concepto' es '1002', el formato del Tag UBL es diferente a alfanumérico de 3 a 10 caracteres (solo se permite letras y números)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 115
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.fecha-de-vuelo",
+          "numeros": [
+            27
+          ],
+          "dato": "Fecha de vuelo",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": "“Fecha de vuelo”",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-4235-4",
+                  "codigo": "4235",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag y es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 116
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cac:UsabilityPeriod/cbc:StartDate",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cac:UsabilityPeriod/cbc:StartDate (Fecha de vuelo)",
+              "descripcionTag": "Fecha de vuelo",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an10",
+                "tipo": "an",
+                "max": 10,
+                "min": 10
+              },
+              "formato": "YYYY-MM-DD",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-3602-1",
+                  "codigo": "3602",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Código del concepto' es '1003', el Tag UBL no existe",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 118
+                  }
+                },
+                {
+                  "id": "DAESEAE-3590-4",
+                  "codigo": "3590",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el Tag UBL, y no existe 'Código de concepto' (cbc:NameCode) o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 119
+                  }
+                },
+                {
+                  "id": "DAESEAE-4280-1",
+                  "codigo": "4280",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Código del concepto' es '1003' y el formato del Tag UBL es diferente de YYYY-MM-DD",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 120
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DAESEAE.numero-de-tarjeta-de-embarque-boarding-pass",
+          "numeros": [
+            28
+          ],
+          "dato": "Número de tarjeta de embarque (boarding pass)",
+          "nivel": "item",
+          "elementos": [
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Name",
+              "descripcionTag": null,
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..100",
+                "tipo": "an",
+                "max": 100
+              },
+              "formato": "“Número de Tarjeta de embarque”",
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-4235-5",
+                  "codigo": "4235",
+                  "tipo": "OBS",
+                  "condicion": "Si existe el tag y es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 121
+                  }
+                }
+              ]
+            },
+            {
+              "tagUbl": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Value",
+              "tagUblOriginal": "/Invoice/cac:InvoiceLine/cac:Item/cac:AdditionalItemProperty/cbc:Value (Boarding pass)",
+              "descripcionTag": "Boarding pass",
+              "condicion": "C",
+              "tipoLongitud": {
+                "texto": "an..50",
+                "tipo": "an",
+                "max": 50
+              },
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "DAESEAE-3603-1",
+                  "codigo": "3603",
+                  "tipo": "ERR",
+                  "condicion": "Si el 'Código del concepto' es '1004', el Tag UBL no existe o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 123
+                  }
+                },
+                {
+                  "id": "DAESEAE-3590-5",
+                  "codigo": "3590",
+                  "tipo": "ERR",
+                  "condicion": "Si existe el Tag UBL, y no existe 'Código de concepto' (cbc:NameCode) o es vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 124
+                  }
+                },
+                {
+                  "id": "DAESEAE-4473-1",
+                  "codigo": "4473",
+                  "tipo": "OBS",
+                  "condicion": "Si 'Código del concepto' es '1004' y existe el tag, el formato del Tag UBL es diferente a alfanumérico de 3 a 50 caracteres, (no se permite 'whitespace character': salto de línea, tab, fin de línea, etc.)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "DAE-SEAE",
+                    "fila": 125
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

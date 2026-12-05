@@ -1,0 +1,40 @@
+{
+  "numero": "08",
+  "nombre": "Código de tipos de sistema de cálculo del ISC",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 123
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Sistema al valor (Apéndice IV, lit. A – T.U.O IGV e ISC)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Aplicación del Monto Fijo ( Sistema específico, bienes en el apéndice III, Apéndice IV, lit. B – T.U.O IGV e ISC)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Sistema de Precios de Venta al Público (Apéndice IV, lit. C – T.U.O IGV e ISC)",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

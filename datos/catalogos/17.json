@@ -1,0 +1,142 @@
+{
+  "numero": "17",
+  "nombre": "Código de tipo de operación",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 265
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Venta lnterna",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Exportación de bienes",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "No Domiciliados",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Venta Interna – Anticipos",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Venta Itinerante",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "06",
+      "descripcion": "Factura Guía",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "07",
+      "descripcion": "Venta Arroz Pilado",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "08",
+      "descripcion": "Factura - Comprobante de Percepción",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "10",
+      "descripcion": "Factura - Guía remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "11",
+      "descripcion": "Factura - Guía transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12",
+      "descripcion": "Boleta de venta – Comprobante de Percepción.",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "13",
+      "descripcion": "Gasto Deducible Persona Natural",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "14",
+      "descripcion": "Exportación de servicios – prestación de servicios de hospedaje No Dom",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "15",
+      "descripcion": "Exportación de servicios – Transporte de navieras",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "16",
+      "descripcion": "Exportación de servicios – servicios a naves y aeronaves de bandera extranjera",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "17",
+      "descripcion": "Exportación de servicios – RES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "18",
+      "descripcion": "Exportación de servicios - Servicios que conformen un Paquete Turístico",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "19",
+      "descripcion": "Exportación de servicios – Servicios complementarios al transporte de carga",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "20",
+      "descripcion": "Exportación de servicios – Suministro de energía eléctrica a favor de sujetos domiciliados en ZED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "21",
+      "descripcion": "Exportación de servicios – Prestación servicios realizados parcialmente en el extranjero",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}
