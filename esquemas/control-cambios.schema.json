@@ -29,7 +29,7 @@
             "enum": [
               "cambio-obs-a-err", "cambio-err-a-obs", "agrega-validacion", "modifica-validacion", "elimina-validacion",
               "modifica-texto-validacion", "modifica-descripcion-retorno", "modifica-codigo", "agrega-codigo",
-              "elimina-codigo", "agrega-campo", "elimina-campo", "modifica-formato", "actualiza-catalogo", "otro", null
+              "elimina-codigo", "agrega-campo", "elimina-campo", "modifica-formato", "actualiza-catalogo", "aclaracion", "otro", null
             ]
           },
           "detalle": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },

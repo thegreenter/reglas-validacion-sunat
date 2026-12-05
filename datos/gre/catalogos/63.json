@@ -1,0 +1,174 @@
+{
+  "numero": "63",
+  "nombre": "Puertos del Perú",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "nombre",
+      "titulo": "Nombre"
+    },
+    {
+      "clave": "ubigeo",
+      "titulo": "Ubigeo",
+      "referencia": "13"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 352
+  },
+  "entradas": [
+    {
+      "codigo": "PUB",
+      "nombre": "Bayóvar",
+      "ubigeo": "200801",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CLL",
+      "nombre": "Callao",
+      "ubigeo": "070101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CON",
+      "nombre": "Conchán",
+      "ubigeo": "150119",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CHY",
+      "nombre": "Chancay",
+      "ubigeo": "150605",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CHM",
+      "nombre": "Chimbote",
+      "ubigeo": "021801",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EEN",
+      "nombre": "Eten",
+      "ubigeo": "140113",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HCO",
+      "nombre": "Huacho",
+      "ubigeo": "150801",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HUY",
+      "nombre": "Huarmey",
+      "ubigeo": "021101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ILQ",
+      "nombre": "Ilo",
+      "ubigeo": "180301",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IQT",
+      "nombre": "Iquitos",
+      "ubigeo": "160101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MRI",
+      "nombre": "Matarani",
+      "ubigeo": "040701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAI",
+      "nombre": "Paita",
+      "ubigeo": "200501",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PIO",
+      "nombre": "Pisco",
+      "ubigeo": "110505",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PCL",
+      "nombre": "Pucallpa",
+      "ubigeo": "250101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PUN",
+      "nombre": "Puno",
+      "ubigeo": "210101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SVY",
+      "nombre": "Salaverry",
+      "ubigeo": "130109",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SNX",
+      "nombre": "San Nicolas",
+      "ubigeo": "110304",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SUP",
+      "nombre": "Supe",
+      "ubigeo": "150204",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TYL",
+      "nombre": "Talara",
+      "ubigeo": "200701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YMS",
+      "nombre": "Yurimaguas",
+      "ubigeo": "160201",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ZOR",
+      "nombre": "Zorritos",
+      "ubigeo": "240103",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

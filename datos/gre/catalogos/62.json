@@ -1,0 +1,412 @@
+{
+  "numero": "62",
+  "nombre": "Bienes normalizados",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Partida arancelaria"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    },
+    {
+      "clave": "codigoProductoSunat",
+      "titulo": "Código de producto SUNAT",
+      "referencia": "25"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 291
+  },
+  "entradas": [
+    {
+      "codigo": "1701130000",
+      "descripcion": "Azúcar de caña",
+      "codigoProductoSunat": "50161509",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1701140000",
+      "descripcion": "Los demás azúcares de caña",
+      "codigoProductoSunat": "50161509",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1701910000",
+      "descripcion": "Con adición de aromatizante o colorante",
+      "codigoProductoSunat": "50161509",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1701999000",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "50161509",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1703100000",
+      "descripcion": "Melaza de caña",
+      "codigoProductoSunat": "50161509",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2207100000",
+      "descripcion": "Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico superior o igual al 80 % vol",
+      "codigoProductoSunat": "12352104",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2207200010",
+      "descripcion": "Alcohol carburante",
+      "codigoProductoSunat": "12352104",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2207200090",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "12352104",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2208901000",
+      "descripcion": "Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80% vol",
+      "codigoProductoSunat": "12352104",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1006200000",
+      "descripcion": "Arroz descascarillado (arroz cargo o arroz pardo)",
+      "codigoProductoSunat": "50221101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1006300000",
+      "descripcion": "Arroz semiblanqueado o blanqueado, incluso pulido o glaseado",
+      "codigoProductoSunat": "50221101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "1006400000",
+      "descripcion": "Arroz partido",
+      "codigoProductoSunat": "50221101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2302200000",
+      "descripcion": "No vigente",
+      "codigoProductoSunat": "50221101",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2601110000",
+      "descripcion": "Sin aglomerar",
+      "codigoProductoSunat": "11101601",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2601120000",
+      "descripcion": "Aglomerados",
+      "codigoProductoSunat": "11101601",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2601200000",
+      "descripcion": "Piritas de hierro tostadas (cenizas de piritas)",
+      "codigoProductoSunat": "11101601",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2602000000",
+      "descripcion": "Minerales de manganeso y sus concentrados, incluidos los minerales de manganeso ferruginosos y sus concentrados con un contenido de manganeso superior o igual al 20 % en peso, sobre producto seco.",
+      "codigoProductoSunat": "11101611",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2602000000",
+      "descripcion": "Minerales de manganeso y sus concentrados, incluidos los minerales de manganeso ferruginosos y sus concentrados con un contenido de manganeso superior o igual al 20 % en peso, sobre producto seco.",
+      "codigoProductoSunat": "11101611",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2602000000",
+      "descripcion": "Minerales de manganeso y sus concentrados, incluidos los minerales de manganeso ferruginosos y sus concentrados con un contenido de manganeso superior o igual al 20 % en peso, sobre producto seco.",
+      "codigoProductoSunat": "11101611",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2603000000",
+      "descripcion": "Minerales de cobre y sus concentrados",
+      "codigoProductoSunat": "11101604",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2604000000",
+      "descripcion": "Minerales de níquel y sus concentrados",
+      "codigoProductoSunat": "11101606",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2605000000",
+      "descripcion": "Minerales de cobalto y sus concentrados",
+      "codigoProductoSunat": "11101615",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2606000000",
+      "descripcion": "Minerales de aluminio y sus concentrados",
+      "codigoProductoSunat": "11101605",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2607000000",
+      "descripcion": "Minerales de plomo y sus concentrados",
+      "codigoProductoSunat": "11101608",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2608000010",
+      "descripcion": "Concentrado de cinc de baja ley",
+      "codigoProductoSunat": "11101609",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2608000090",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "11101609",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2609000000",
+      "descripcion": "Minerales de estaño y sus concentrados",
+      "codigoProductoSunat": "11101610",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2610000000",
+      "descripcion": "Minerales de cromo y sus concentrados",
+      "codigoProductoSunat": "11101612",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2611000000",
+      "descripcion": "Minerales de volframio (tungsteno) y sus concentrados",
+      "codigoProductoSunat": "11101613",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2611000000",
+      "descripcion": "Minerales de volframio (tungsteno) y sus concentrados",
+      "codigoProductoSunat": "11101613",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2612100000",
+      "descripcion": "Minerales de uranio y sus concentrados",
+      "codigoProductoSunat": "11101603",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2612200000",
+      "descripcion": "Minerales de torio y sus concentrados",
+      "codigoProductoSunat": "11101620",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2613100000",
+      "descripcion": "Tostados",
+      "codigoProductoSunat": "11101614",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2613900000",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "11101614",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2614000000",
+      "descripcion": "Minerales de titanio y sus concentrados",
+      "codigoProductoSunat": "11101602",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2615100000",
+      "descripcion": "Minerales de circonio y sus concentrados",
+      "codigoProductoSunat": "11101623",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2615900000",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "11101600",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2616100000",
+      "descripcion": "Minerales de plata y sus concentrados",
+      "codigoProductoSunat": "11101607",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2616901000",
+      "descripcion": "Minerales de oro y sus concentrados",
+      "codigoProductoSunat": "11101616",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2616909000",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "11101600",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2617100000",
+      "descripcion": "Minerales de antimonio y sus concentrados",
+      "codigoProductoSunat": "11101622",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2617900000",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "11101600",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2618000000",
+      "descripcion": "Escorias granuladas (arena de escorias) de la siderurgia",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2619000000",
+      "descripcion": "Escorias (excepto las granuladas), batiduras y demás desperdicios de la siderurgia",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620110000",
+      "descripcion": "Matas de galvanización",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620190000",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620210000",
+      "descripcion": "Lodos de gasolina con plomo y lodos de compuestos antidetonantes con plomo",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620290000",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620300000",
+      "descripcion": "Que contengan principalmente cobre",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620400000",
+      "descripcion": "Que contengan principalmente aluminio",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620600000",
+      "descripcion": "Que contengan arsénico, mercurio, talio o sus mezclas, de los tipos utilizados para la extracción de arsénico o de estos metales o para la elaboración de sus compuestos químicos",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620910000",
+      "descripcion": "Que contengan antimonio, berilio, cadmio, cromo, o sus mezclas",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2620990000",
+      "descripcion": "Los demás",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2621100000",
+      "descripcion": "Cenizas y residuos procedentes de la incineración de desechos municipales",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2621900000",
+      "descripcion": "Las demás",
+      "codigoProductoSunat": "11101701",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

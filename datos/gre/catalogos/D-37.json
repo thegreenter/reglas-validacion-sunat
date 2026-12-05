@@ -1,0 +1,117 @@
+{
+  "numero": "D-37",
+  "nombre": "Entidades que emiten autorizaciones especiales para el traslado",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "nombre",
+      "titulo": "Nombre"
+    },
+    {
+      "clave": "abreviatura",
+      "titulo": "Abreviatura"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 698
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "nombre": "Superintendencia Nacional de Control de Servicios de Seguridad, Armas, Municiones y Explosivos de Uso Civil",
+      "abreviatura": "SUCAMEC",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "nombre": "Dirección General de Medicamentos Insumos y Drogas",
+      "abreviatura": "DIGEMID",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "nombre": "Dirección General de Salud Ambiental",
+      "abreviatura": "DIGESA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "nombre": "Servicio Nacional de Sanidad Agraria",
+      "abreviatura": "SENASA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "nombre": "Servicio Nacional Forestal y de Fauna Silvestre",
+      "abreviatura": "SERFOR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "06",
+      "nombre": "Ministerio de Transportes y Comunicaciones",
+      "abreviatura": "MTC",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "07",
+      "nombre": "Ministerio de la Producción",
+      "abreviatura": "PRODUCE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "08",
+      "nombre": "Ministerio del Ambiente",
+      "abreviatura": "MIN. AMBIENTE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "09",
+      "nombre": "Organismo Nacional de Sanidad Pesquera",
+      "abreviatura": "SANIPES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "10",
+      "nombre": "Municipalidad Metropolitana de Lima",
+      "abreviatura": "MML",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "11",
+      "nombre": "Ministerio de Salud",
+      "abreviatura": "MINSA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12",
+      "nombre": "Gobierno Regional",
+      "abreviatura": "GR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "13",
+      "nombre": "Organismo Supervisor de la Inversión en Energía y Minería",
+      "abreviatura": "OSINERGMIN",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

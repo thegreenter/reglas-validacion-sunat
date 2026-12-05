@@ -1,0 +1,106 @@
+{
+  "numero": "20",
+  "nombre": "Código de motivo de traslado",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 87
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Venta",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Compra",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Venta con entrega a terceros",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Traslado entre establecimientos de la misma empresa",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Consignación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "06",
+      "descripcion": "Devolución",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "07",
+      "descripcion": "Recojo de bienes transformados",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "08",
+      "descripcion": "Importación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "09",
+      "descripcion": "Exportación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "13",
+      "descripcion": "Otros",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "14",
+      "descripcion": "Venta sujeta a confirmación del comprador",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "17",
+      "descripcion": "Traslado de bienes para transformación",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "18",
+      "descripcion": "Traslado emisor itinerante CP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "19",
+      "descripcion": "Traslado de mercancía extranjera",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

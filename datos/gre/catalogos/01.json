@@ -1,0 +1,262 @@
+{
+  "numero": "01",
+  "nombre": "Código de tipo de documento",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 4
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Factura",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "descripcion": "Boleta de venta",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "descripcion": "Liquidación de compra",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "05",
+      "descripcion": "Boletos de Transporte Aéreo que emiten las Compañías de Aviación Comercial por el servicio de transporte aéreo regular de pasajeros, emitido de manera manual, mecanizada o por medios electrónicos (BME)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "06",
+      "descripcion": "Carta de porte aéreo",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "07",
+      "descripcion": "Nota de crédito",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "08",
+      "descripcion": "Nota de débito",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "09",
+      "descripcion": "Guía de remisión remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "11",
+      "descripcion": "Póliza emitida por las Bolsas de Valores",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12",
+      "descripcion": "Ticket de máquina registradora",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "13",
+      "descripcion": "Documento emitido por bancos, instituciones financieras, crediticias y de seguros que se encuentren bajo el control de la Superintendencia de Banca y Seguros",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "14",
+      "descripcion": "Recibo servicios públicos",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "15",
+      "descripcion": "Boletos emitidos por el servicio de transporte terrestre regular urbano de pasajeros y el ferroviario público de pasajeros prestado en vía férrea local",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "16",
+      "descripcion": "Boleto de viaje emitido por las empresas de transporte público interprovincial de pasajeros",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "18",
+      "descripcion": "Documentos emitidos por las AFP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "19",
+      "descripcion": "Boleto por atracciones y espectáculos públicos",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "20",
+      "descripcion": "Comprobante de retención",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "21",
+      "descripcion": "Conocimiento de embarque por el servicio de transporte de carga marítima",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "23",
+      "descripcion": "Pólizas de Adjudicación por remate o adjudicación de bienes",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "24",
+      "descripcion": "Certificado de pago de regalías emitidas por PERUPETRO S.A.",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "28",
+      "descripcion": "Etiquetas por el pago de la Tarifa Unificada de Uso de Aeropuerto – TUUA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "29",
+      "descripcion": "Documentos emitidos por la COFOPRI",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "30",
+      "descripcion": "Documentos emitidos por las empresas que desempeñan el rol adquirente en los sistemas de pago mediante tarjetas de crédito y débito, emitidas por bancos e instituciones financieras o crediticias, domiciliados o no en el país.",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "31",
+      "descripcion": "Guía de remisión transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "32",
+      "descripcion": "Documentos emitidos por recaudadoras de la Garantía de Red Principal",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "34",
+      "descripcion": "Documento del Operador",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "35",
+      "descripcion": "Documento del Partícipe",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "36",
+      "descripcion": "Recibo de Distribución de Gas Natural",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "37",
+      "descripcion": "Documentos que emitan los concesionarios del servicio de revisiones técnicas",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "40",
+      "descripcion": "Comprobante de Percepción",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "41",
+      "descripcion": "Comprobante de Percepción – Venta interna ( físico - formato impreso)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "42",
+      "descripcion": "Documentos emitidos por los adq. en los sistemas de pago por tarj. de crédito emitidas por ellas mismas",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "43",
+      "descripcion": "Boleto de compañías de aviación transporte aéreo no regular",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "45",
+      "descripcion": "Documentos emitidos por centros educativos y culturales, universidades, asociaciones y fundaciones",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "55",
+      "descripcion": "BVME para transporte ferroviario de pasajeros",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "56",
+      "descripcion": "Comprobante de pago SEAE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "71",
+      "descripcion": "Guía de remisión remitente complementaria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "72",
+      "descripcion": "Guía de remisión transportista complementaria",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "87",
+      "descripcion": "Nota de crédito especial",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "88",
+      "descripcion": "Nota de débito especial",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

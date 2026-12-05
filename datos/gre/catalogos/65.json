@@ -1,0 +1,1654 @@
+{
+  "numero": "65",
+  "nombre": "Código de unidades de medida (para uso solo para la GRE en DAM o DS)",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 414
+  },
+  "entradas": [
+    {
+      "codigo": "126",
+      "descripcion": "DOCENA POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12U",
+      "descripcion": "DOCENA (12U)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2U",
+      "descripcion": "PAR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "2U6",
+      "descripcion": "PAR POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AM",
+      "descripcion": "AMPOLLA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BAL",
+      "descripcion": "BALDE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BID",
+      "descripcion": "BIDONES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BLS",
+      "descripcion": "BOLSA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BOB",
+      "descripcion": "BOBINAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BOT",
+      "descripcion": "BOTELLAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BRR",
+      "descripcion": "BARRILES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CAJ",
+      "descripcion": "CAJA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CIL",
+      "descripcion": "CILINDRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CM",
+      "descripcion": "CENTIMETRO LINEAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CM2",
+      "descripcion": "CENTIMETRO CUADRADO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CM3",
+      "descripcion": "CENTIMETRO CUBICO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CON",
+      "descripcion": "CONOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CRT",
+      "descripcion": "CARTONES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FDO",
+      "descripcion": "FARDO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FRC",
+      "descripcion": "FRASCOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GAL",
+      "descripcion": "US GALON (3,7843 L)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GLE",
+      "descripcion": "GALON INGLES (4,545956L)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GR",
+      "descripcion": "GRAMO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GRU",
+      "descripcion": "GRUESA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HL",
+      "descripcion": "HECTOLITRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HOJ",
+      "descripcion": "HOJA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JGS",
+      "descripcion": "JUEGO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KG",
+      "descripcion": "KILOGRAMO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KG3",
+      "descripcion": "KILOGRAMO POR 10**3 (TM)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KG6",
+      "descripcion": "KILOGRAMO POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KGA",
+      "descripcion": "KILOGRAMO INGREDIENTE ACTIVO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KI",
+      "descripcion": "QUILATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KI6",
+      "descripcion": "QUILATE 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KIT",
+      "descripcion": "KIT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KL6",
+      "descripcion": "KILOS X 10 EXP - 6 (MG)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KL9",
+      "descripcion": "KILOS X 10 EXP -9",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KM",
+      "descripcion": "KILOMETRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KW3",
+      "descripcion": "KILOVATIO HORA POR 10**3 (1000KWH)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KW6",
+      "descripcion": "KILOVATIO HORA POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KWH",
+      "descripcion": "KILOVATIO HORA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "L",
+      "descripcion": "LITRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LAT",
+      "descripcion": "LATAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LB",
+      "descripcion": "LIBRAS (LB)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M",
+      "descripcion": "METRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M2",
+      "descripcion": "METRO CUADRADO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M26",
+      "descripcion": "METRO CUADRADO POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M3",
+      "descripcion": "METRO CUBICO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "M36",
+      "descripcion": "METRO CUBICO POR 10**6",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MGA",
+      "descripcion": "MILIGRAMO ACTIVO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MGR",
+      "descripcion": "MILIGRAMOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ML",
+      "descripcion": "MILILITRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MLL",
+      "descripcion": "MILLARES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MM",
+      "descripcion": "MILIMETRO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MM2",
+      "descripcion": "MILIMETRO CUADRADO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MM3",
+      "descripcion": "MILIMETRO CUBICO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MU",
+      "descripcion": "MUESTRAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MWH",
+      "descripcion": "MEGAWATT HORA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "OZ",
+      "descripcion": "ONZAS (OZ)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAI",
+      "descripcion": "PAILAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAL",
+      "descripcion": "PALETAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAQ",
+      "descripcion": "PAQUETE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PL",
+      "descripcion": "PLACAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PLC",
+      "descripcion": "PLANCHAS (PLC)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PLG",
+      "descripcion": "PLIEGO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PS",
+      "descripcion": "PIES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PS2",
+      "descripcion": "PIES CUADRADOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PS3",
+      "descripcion": "PIES CUBICOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PST",
+      "descripcion": "PIES TABLARES(MADERA)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PUL",
+      "descripcion": "PULGADAS (PUL)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PZA",
+      "descripcion": "PIEZAS (PZA)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "QQ",
+      "descripcion": "QUINTAL METRICO (100 KG)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "QUT",
+      "descripcion": "QUINTAL USA (100 LB)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RAM",
+      "descripcion": "RAMOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RES",
+      "descripcion": "RESMA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ROL",
+      "descripcion": "ROLLOS (ROL)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SAC",
+      "descripcion": "SACO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SET",
+      "descripcion": "SET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TAM",
+      "descripcion": "TAMBOR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TC",
+      "descripcion": "TONELADA CORTA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TCS",
+      "descripcion": "TONELADA CORTA SECA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TIR",
+      "descripcion": "TIRAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TL",
+      "descripcion": "TONELADA LARGA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TLS",
+      "descripcion": "TONELADA LARGA SECA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TM",
+      "descripcion": "TONELADAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TM3",
+      "descripcion": "TONELADA CUBICA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TMS",
+      "descripcion": "TONELADA METRICA SECA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TUB",
+      "descripcion": "TUBOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "U",
+      "descripcion": "UNIDAD",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "U2",
+      "descripcion": "CIENTO DE UNIDADES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "U3",
+      "descripcion": "MILES DE UNIDADES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "U6",
+      "descripcion": "MILLON DE UNIDADES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YD",
+      "descripcion": "YARDA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YD2",
+      "descripcion": "YARDA CUADRADA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "UNI",
+      "descripcion": "UNIDADES (UNI)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AE",
+      "descripcion": "AEROSOL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AP",
+      "descripcion": "AMPOULE, PROTECTED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "AT",
+      "descripcion": "ATOMIZER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ATD",
+      "descripcion": "ATADOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BA",
+      "descripcion": "BARREL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BB",
+      "descripcion": "BOBBIN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BC",
+      "descripcion": "BOTTLECRATE, BOTTLERACK",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BD",
+      "descripcion": "BOARD",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BE",
+      "descripcion": "BUNDLE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BF",
+      "descripcion": "BALLOON, NON-PROTECTED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BG",
+      "descripcion": "BAG",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BH",
+      "descripcion": "BUNCH",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BI",
+      "descripcion": "BIN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BJ",
+      "descripcion": "BUCKET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BK",
+      "descripcion": "BASKET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BL",
+      "descripcion": "BALE, COMPRESSED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BLL",
+      "descripcion": "BULLET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BN",
+      "descripcion": "BALE, NON-COMPRESSED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BO",
+      "descripcion": "BOTTLE, NON-PROTECTED, CYLINDRICAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BP",
+      "descripcion": "BALLOON, PROTECTED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BQ",
+      "descripcion": "BOTTLE, PROTECTED CYLINDRICAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BR",
+      "descripcion": "BAR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BS",
+      "descripcion": "BOTTLE, NON-PROTECTED, BULBOUS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BT",
+      "descripcion": "BOLT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BU",
+      "descripcion": "BUTT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BUL",
+      "descripcion": "BULTOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BV",
+      "descripcion": "BOTTLE, PROTECTED BULBOUS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BX",
+      "descripcion": "BOX",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BY",
+      "descripcion": "BOARD, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "BZ",
+      "descripcion": "BARS, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CA",
+      "descripcion": "CAN, RECTANGULAR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CB",
+      "descripcion": "BEER CRATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CC",
+      "descripcion": "CHURN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CE",
+      "descripcion": "CREEL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CF",
+      "descripcion": "COFFER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CG",
+      "descripcion": "CAGE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CH",
+      "descripcion": "CHEST",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CI",
+      "descripcion": "CANISTER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CJ",
+      "descripcion": "COFFIN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CK",
+      "descripcion": "CASK",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CKD",
+      "descripcion": "COMPLETELY KNOCKDOWN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CL",
+      "descripcion": "COIL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CNT",
+      "descripcion": "CIENTOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CO",
+      "descripcion": "CARBOY, NON-PROTECTED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CP",
+      "descripcion": "CARBOY, PROTECTED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CR",
+      "descripcion": "CRATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CS",
+      "descripcion": "CASE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CT",
+      "descripcion": "CARTON",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CTN",
+      "descripcion": "CONTENEDOR (CTN)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CU",
+      "descripcion": "CUP",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CUB",
+      "descripcion": "CUBETA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CUN",
+      "descripcion": "CUYETES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CV",
+      "descripcion": "COVER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CX",
+      "descripcion": "CAN, CYLINDRICAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CY",
+      "descripcion": "CYLINDER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "CZ",
+      "descripcion": "CANVAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DJ",
+      "descripcion": "DEMIJOHN, NON-PROTECTED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DOC",
+      "descripcion": "DOCENA (DOC)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DP",
+      "descripcion": "DEMIJOHN, PROTECTED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DPA",
+      "descripcion": "DOCENA DE PARES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "DR",
+      "descripcion": "DRUM",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EN",
+      "descripcion": "ENVELOPE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ENG",
+      "descripcion": "ENGRADADOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ERJ",
+      "descripcion": "ENREJADOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ESQ",
+      "descripcion": "ESQUELETOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "EST",
+      "descripcion": "ESTIBAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FAR",
+      "descripcion": "FARDOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FC",
+      "descripcion": "FRUIT CRATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FD",
+      "descripcion": "FRAMED CRATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FI",
+      "descripcion": "FIRKIN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FL",
+      "descripcion": "FLASK",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FO",
+      "descripcion": "FOOTLOCKER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FP",
+      "descripcion": "FILMPACK",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "FR",
+      "descripcion": "FRAME",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GB",
+      "descripcion": "GAS BOTTLE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GI",
+      "descripcion": "GIRDER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GRM",
+      "descripcion": "GRAMOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GRN",
+      "descripcion": "GRANEL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "GZ",
+      "descripcion": "GIRDERS, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HG",
+      "descripcion": "HOGSHEAD",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HR",
+      "descripcion": "HAMPER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "HUA",
+      "descripcion": "HUACALES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IN",
+      "descripcion": "INGOT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "IZ",
+      "descripcion": "INGOTS, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JAB",
+      "descripcion": "JABAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JC",
+      "descripcion": "JERRICAN, RECTANGULAR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JG",
+      "descripcion": "JUG",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JR",
+      "descripcion": "JAR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JT",
+      "descripcion": "JUTEBAG",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "JY",
+      "descripcion": "JERRICAN, CYLINDRICAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KGS",
+      "descripcion": "KILOGRAMOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "KLW",
+      "descripcion": "KILOWATTS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LBS",
+      "descripcion": "LIBRAS (LBS)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LG",
+      "descripcion": "LOG",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LIT",
+      "descripcion": "LITROS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LOT",
+      "descripcion": "LOTES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "LZ",
+      "descripcion": "LOGS, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MB",
+      "descripcion": "MULTIPLY BAG",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MC",
+      "descripcion": "MILK CRATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MS",
+      "descripcion": "MULTIWALL SACK",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MT",
+      "descripcion": "MAT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MTS",
+      "descripcion": "METROS LINEALES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MT2",
+      "descripcion": "METROS CUADRADOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MT3",
+      "descripcion": "METROS CUBICOS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "MX",
+      "descripcion": "MATCH BOX",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NE",
+      "descripcion": "UNPACKED OR UNPACKAGED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NS",
+      "descripcion": "NEST",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "NT",
+      "descripcion": "NET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ONZ",
+      "descripcion": "ONZAS (ONZ)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PA",
+      "descripcion": "PACKET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PAR",
+      "descripcion": "PARES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PC",
+      "descripcion": "PARCEL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PCH",
+      "descripcion": "PLANCHAS (PCH)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PG",
+      "descripcion": "PLATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PGS",
+      "descripcion": "PULGADAS (PGS)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PG2",
+      "descripcion": "PULGADAS CUADRADAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PH",
+      "descripcion": "PITCHER",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PI",
+      "descripcion": "PIPE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PIE",
+      "descripcion": "PIE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PK",
+      "descripcion": "PACKAGE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PN",
+      "descripcion": "PLANK",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PO",
+      "descripcion": "POUCH",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PQT",
+      "descripcion": "PAQUETES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PT",
+      "descripcion": "POT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PTE",
+      "descripcion": "POTES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PTF",
+      "descripcion": "PLATAFORMAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PU",
+      "descripcion": "TRAY",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PY",
+      "descripcion": "PLATES, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PZ",
+      "descripcion": "PIPES, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "PZS",
+      "descripcion": "PIEZAS (PZS)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "QLT",
+      "descripcion": "QUILATES",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RD",
+      "descripcion": "ROD",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RG",
+      "descripcion": "RING",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RL",
+      "descripcion": "REEL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RLL",
+      "descripcion": "ROLLOS (RLL)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RO",
+      "descripcion": "ROLL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RT",
+      "descripcion": "REDNET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "RZ",
+      "descripcion": "RODS, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SA",
+      "descripcion": "SACK",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SC",
+      "descripcion": "SHALLOW CRATE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SD",
+      "descripcion": "SPINDLE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SE",
+      "descripcion": "SEA-CHEST",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SH",
+      "descripcion": "SACHET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SK",
+      "descripcion": "SKELETON CASE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SKI",
+      "descripcion": "SKIDS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SL",
+      "descripcion": "SLIPSHEET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SM",
+      "descripcion": "SHEETMETAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "ST",
+      "descripcion": "SHEET",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SU",
+      "descripcion": "SUITCASE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SW",
+      "descripcion": "SHRINKWRAPPED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "SZ",
+      "descripcion": "SHEETS, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TB",
+      "descripcion": "TUB",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TD",
+      "descripcion": "COLLAPSIBLE TUBE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TK",
+      "descripcion": "TANK, RECTANGULAR",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TN",
+      "descripcion": "TIN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TNM",
+      "descripcion": "TONELADAS METRICAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TO",
+      "descripcion": "TUN",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TR",
+      "descripcion": "TRUNK",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TS",
+      "descripcion": "TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TU",
+      "descripcion": "TUBE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TY",
+      "descripcion": "TANK, CYLINDRICAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "TZ",
+      "descripcion": "TUBES, IN BUNDLE/BUNCH/TRUSS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VA",
+      "descripcion": "VAT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VEI",
+      "descripcion": "VEHICULO",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VG",
+      "descripcion": "BULK, GAS (AT 1031 MBAR AND 15ØC)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VI",
+      "descripcion": "VIAL",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VL",
+      "descripcion": "BULK, LIQUID",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VO",
+      "descripcion": "BULK, SOLID, LARGE PARTICLES (\"NODULES\")",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VP",
+      "descripcion": "VACUUM-PACKED",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VQ",
+      "descripcion": "BULK, LIQUEFIED GAS (AT ABNORMAL TEMPERATURE/PRESSURE)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VR",
+      "descripcion": "BULK, SOLID, GRANULAR PARTICLES (\"GRAINS\")",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "VY",
+      "descripcion": "BULK, SOLID, FINE PARTICLES (\"POWDERS\")",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "WAT",
+      "descripcion": "WATT",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "WB",
+      "descripcion": "WICKERBOTTLE",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "YRD",
+      "descripcion": "YARDAS",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "Z1",
+      "descripcion": "PALETA",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "Z2",
+      "descripcion": "CONTENEDOR (Z2)",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "Z3",
+      "descripcion": "UNIDADES (Z3)",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

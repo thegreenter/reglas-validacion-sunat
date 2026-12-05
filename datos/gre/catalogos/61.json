@@ -1,0 +1,243 @@
+{
+  "numero": "61",
+  "nombre": "Documentos relacionados aplicables a las GRE (versión 2.0)",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "nombre",
+      "titulo": "Nombre"
+    },
+    {
+      "clave": "greAplicable",
+      "titulo": "GRE Aplicable"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 256
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "nombre": "Factura",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "03",
+      "nombre": "Boleta de Venta",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "04",
+      "nombre": "Liquidación de Compra",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "09",
+      "nombre": "Guía de Remisión Remitente",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "12",
+      "nombre": "Ticket o cinta emitido por máquina registradora",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "31",
+      "nombre": "Guía de Remisión Transportista",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "48",
+      "nombre": "Comprobante de Operaciones – Ley N° 29972",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "49",
+      "nombre": "Constancia de Depósito - IVAP (Ley 28211)",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "50",
+      "nombre": "Declaración Aduanera de Mercancías",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "52",
+      "nombre": "Declaración Simplificada (DS)",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "65",
+      "nombre": "Autorización de Circulación para transportar MATPEL – Callao",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "66",
+      "nombre": "Autorización de Circulación para transporte de carga y mercancías en Lima Metropolitana",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "67",
+      "nombre": "Permiso de Operación Especial para el servicio de transporte de MATPEL - MTC",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "68",
+      "nombre": "Habilitación Sanitaria de Transporte Terrestre de Productos Pesqueros y Acuícolas",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "69",
+      "nombre": "Permiso / Autorización de operación de transporte de mercancías",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "71",
+      "nombre": "Resolución de Adjudicación de bienes – SUNAT",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "72",
+      "nombre": "Resolución de Comiso de bienes – SUNAT",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "73",
+      "nombre": "Guía de Transporte Forestal o de Fauna - SERFOR",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "74",
+      "nombre": "Guía de Tránsito – SUCAMEC",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "75",
+      "nombre": "Autorización para operar como empresa de Saneamiento Ambiental – MINSA -",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "76",
+      "nombre": "Autorización para manejo y recojo de residuos sólidos peligrosos y no peligrosos",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "77",
+      "nombre": "Certificado fitosanitario la movilización de plantas, productos vegetales, y otros artículos reglamentados",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "78",
+      "nombre": "Registro Único de Usuarios y Transportistas de Alcohol Etílico",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "80",
+      "nombre": "Constancia de Depósito – Detracción",
+      "greAplicable": "remitente, transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "81",
+      "nombre": "Código de autorización emitida por el SCOP",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "82",
+      "nombre": "Declaración jurada de mudanza",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "91",
+      "nombre": "Manifiesto de carga (MC)",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "92",
+      "nombre": "Cita/Orden Entrega Mercancías del Terminal Portuario",
+      "greAplicable": "solo remitente",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "93",
+      "nombre": "Documento ZOFRATACNA",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "94",
+      "nombre": "Solicitud traslado - ZED",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "95",
+      "nombre": "Solicitud de traslado - ZOFRATACNA",
+      "greAplicable": "solo transportista",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

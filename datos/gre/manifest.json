@@ -1,0 +1,22 @@
+{
+  "conjunto": "gre",
+  "version": "2026.11.06",
+  "publicacionSunat": "2026-11-06",
+  "fuente": {
+    "archivo": "fuente/excel/ValidacionesGREv20261106_publicacion_v1.0.xlsx",
+    "sha256": "5e1aed6df969afafca284e1cda228d36336ebf1ac31ea84f877f8170f584ec01"
+  },
+  "extractor": "0.1.0",
+  "hojasExtraidas": [
+    "General",
+    "Guía-Remitente2_0",
+    "Guía-Transportista2_0"
+  ],
+  "conteos": {
+    "reglas": 801,
+    "codigosRetorno": 2040,
+    "catalogos": 15,
+    "palabrasClave": 69,
+    "cambios": 76
+  }
+}

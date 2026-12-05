@@ -1,0 +1,124 @@
+{
+  "catalogos": [
+    {
+      "numero": "01",
+      "nombre": "Código de tipo de documento",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/01.json",
+      "cantidad": 40
+    },
+    {
+      "numero": "03",
+      "nombre": "Código de tipo de unidad de medida comercial",
+      "estado": "vigente",
+      "fuente": "externa",
+      "archivo": "catalogos/03.json",
+      "cantidad": 2117
+    },
+    {
+      "numero": "06",
+      "nombre": "Código de tipo de documento de identidad",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/06.json",
+      "cantidad": 12
+    },
+    {
+      "numero": "13",
+      "nombre": "Código de ubicación geográfica (UBIGEO)",
+      "estado": "vigente",
+      "fuente": "externa",
+      "archivo": "catalogos/13.json",
+      "cantidad": 2104
+    },
+    {
+      "numero": "18",
+      "nombre": "Código de modalidad de transporte",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/18.json",
+      "cantidad": 2
+    },
+    {
+      "numero": "20",
+      "nombre": "Código de motivo de traslado",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/20.json",
+      "cantidad": 14
+    },
+    {
+      "numero": "25",
+      "nombre": "Código de producto SUNAT",
+      "estado": "vigente",
+      "fuente": "externa",
+      "archivo": "catalogos/25.json",
+      "cantidad": 53316
+    },
+    {
+      "numero": "52",
+      "nombre": "Códigos de leyendas",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/52.json",
+      "cantidad": 15
+    },
+    {
+      "numero": "55",
+      "nombre": "Código de identificación del concepto tributario",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/55.json",
+      "cantidad": 120
+    },
+    {
+      "numero": "61",
+      "nombre": "Documentos relacionados aplicables a las GRE (versión 2.0)",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/61.json",
+      "cantidad": 31
+    },
+    {
+      "numero": "62",
+      "nombre": "Bienes normalizados",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/62.json",
+      "cantidad": 55
+    },
+    {
+      "numero": "63",
+      "nombre": "Puertos del Perú",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/63.json",
+      "cantidad": 21
+    },
+    {
+      "numero": "64",
+      "nombre": "Aeropuertos del Perú",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/64.json",
+      "cantidad": 31
+    },
+    {
+      "numero": "65",
+      "nombre": "Código de unidades de medida (para uso solo para la GRE en DAM o DS)",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/65.json",
+      "cantidad": 272
+    },
+    {
+      "numero": "D-37",
+      "nombre": "Entidades que emiten autorizaciones especiales para el traslado",
+      "estado": "vigente",
+      "fuente": "excel",
+      "archivo": "catalogos/D-37.json",
+      "cantidad": 13
+    }
+  ]
+}

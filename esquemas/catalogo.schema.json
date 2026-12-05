@@ -58,7 +58,7 @@
       ]
     },
     "entradas": { "type": "array", "items": { "$ref": "#/$defs/entrada" } },
-    "entradasEn": { "description": "Catalogos grandes: las entradas estan en este CSV (codigo,descripcion) y 'entradas' va vacio", "type": "string" }
+    "entradasEn": { "description": "Catalogos grandes: las entradas estan en este CSV (codigo,descripcion; ruta relativa a la carpeta del conjunto, la GRE usa '../catalogos/25.csv') y 'entradas' va vacio", "type": "string" }
   },
   "required": ["numero", "nombre", "estado", "columnas", "fuente", "entradas"],
   "additionalProperties": false,

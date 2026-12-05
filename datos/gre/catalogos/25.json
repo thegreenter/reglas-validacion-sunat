@@ -1,0 +1,29 @@
+{
+  "numero": "25",
+  "nombre": "Código de producto SUNAT",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "externa",
+    "referencias": [
+      "Sistema de Codificación Común de las Naciones Unidas - UNSPSC v14_0801 (nivel 3)",
+      "https://www.unspsc.org/codeset-downloads/productid/28/createdbyuser/3?txtsearch="
+    ],
+    "datos": {
+      "origen": "SFS",
+      "archivo": "fuente/externos/cat_25.xml",
+      "duplicadosOmitidos": 1
+    }
+  },
+  "entradas": [],
+  "entradasEn": "../catalogos/25.csv"
+}
