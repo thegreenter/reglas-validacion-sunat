@@ -1,0 +1,34 @@
+{
+  "numero": "18",
+  "nombre": "Código de modalidad de transporte",
+  "estado": "vigente",
+  "columnas": [
+    {
+      "clave": "codigo",
+      "titulo": "Código"
+    },
+    {
+      "clave": "descripcion",
+      "titulo": "Descripción"
+    }
+  ],
+  "fuente": {
+    "tipo": "excel",
+    "hoja": "Catálogos",
+    "fila": 80
+  },
+  "entradas": [
+    {
+      "codigo": "01",
+      "descripcion": "Transporte público",
+      "estado": "vigente",
+      "resaltada": false
+    },
+    {
+      "codigo": "02",
+      "descripcion": "Transporte privado",
+      "estado": "vigente",
+      "resaltada": false
+    }
+  ]
+}

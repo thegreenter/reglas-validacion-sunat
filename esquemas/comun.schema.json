@@ -18,29 +18,33 @@
       "enum": ["ERR", "OBS"]
     },
     "numeroCatalogo": {
-      "description": "Numero de catalogo del Anexo 8 ('01', '25', '25.1')",
+      "description": "Numero de catalogo del Anexo 8 ('01', '25', '25.1'); la GRE agrega catalogos propios ('D-37')",
       "type": "string",
-      "pattern": "^\\d{2}(\\.\\d+)?$"
+      "pattern": "^(\\d{2}(\\.\\d+)?|D-\\d+)$"
     },
     "codigoParametro": {
       "type": "string",
       "pattern": "^\\d{3}$"
     },
     "claveComprobante": {
-      "description": "Clave de comprobantes.json; las ultimas cuatro solo aparecen en textos libres (Control de Cambios)",
+      "description": "Clave de comprobantes.json. CPE: de general a cdr-ose-comprobante; guia-remision, servicios-publicos, catalogos y varios solo aparecen en textos libres (Control de Cambios). GRE (datos/gre/): gre-general, guia-remitente y guia-transportista",
       "enum": [
         "general", "firma", "retencion", "percepcion", "comunicacion-baja", "resumen-diario",
         "resumen-reversiones", "factura", "boleta", "nota-credito", "nota-debito", "liquidacion-compra",
         "dae-adquirente", "dae-operador", "dae-seae", "doae-atribucion", "cdr-ose-resumen", "cdr-ose-comprobante",
-        "guia-remision", "servicios-publicos", "catalogos", "varios"
+        "guia-remision", "servicios-publicos", "catalogos", "varios",
+        "gre-general", "guia-remitente", "guia-transportista"
       ]
     },
     "claveListado": {
-      "description": "Clave de listados.json (bases de datos de SUNAT)",
+      "description": "Clave de listados.json (bases de datos de SUNAT). La segunda linea son listados que solo nombra el Excel de la GRE, sin describir su estructura (palabras-clave esta en datos/gre/palabras-clave.json)",
       "enum": [
         "contribuyentes", "padrones", "contribuyentes-asociados", "certificados-emisor",
         "comprobantes-electronicos", "autorizaciones-fisicos", "autorizaciones-contingencia",
-        "parametros", "establecimientos-anexos", "padrones-con-vigencia", "otros-documentos-electronicos"
+        "parametros", "establecimientos-anexos", "padrones-con-vigencia", "otros-documentos-electronicos",
+        "detalle-manifiestos-carga", "numero-manifiesto-carga", "detalle-dam-ds", "numero-dam-ds", "detalle-gre",
+        "padron-reniec", "registro-mtc", "placas-mtc", "licencias-mtc", "afectacion", "constancias-deposito",
+        "administrador-portuario", "partidas-arancelarias", "firmas-digitales", "palabras-clave"
       ]
     },
     "origen": {

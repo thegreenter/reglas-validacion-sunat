@@ -1,6 +1,7 @@
 /* Visor de las reglas de validacion de SUNAT. Lee los JSON de datos/ (sin servidor ni compilacion).
    Rutas: #/  #/reglas/<comprobante>  #/regla/<id>  #/codigos  #/codigo/<codigo>  #/catalogos
-          #/catalogo/<numero>  #/cambios  #/listados  #/parametros */
+          #/catalogo/<numero>  #/cambios  #/listados  #/parametros
+   Guia de remision (datos/gre/, Excel aparte): las mismas rutas con el prefijo #/gre/ y #/gre/palabras */
 'use strict';
 
 const NOMBRES = {
@@ -12,6 +13,7 @@ const NOMBRES = {
   'dae-operador': 'DAE - Operador', 'dae-seae': 'DAE - SEAE', 'doae-atribucion': 'DOAE - Atribución',
   'cdr-ose-resumen': 'CDR OSE - Resumen', 'cdr-ose-comprobante': 'CDR OSE - Comprobante',
   'guia-remision': 'Guía de remisión', 'servicios-publicos': 'Servicios públicos', catalogos: 'Catálogos', varios: 'Varios',
+  'gre-general': 'General', 'guia-remitente': 'Guía de remisión remitente', 'guia-transportista': 'Guía de remisión transportista',
 };
 const LISTADOS = {
   contribuyentes: 'Contribuyentes', padrones: 'Padrones', 'contribuyentes-asociados': 'Contribuyentes asociados',
@@ -19,7 +21,18 @@ const LISTADOS = {
   'autorizaciones-fisicos': 'Autorizaciones (físicos)', 'autorizaciones-contingencia': 'Autorizaciones (contingencia)',
   parametros: 'Parámetros', 'establecimientos-anexos': 'Establecimientos anexos',
   'padrones-con-vigencia': 'Padrones con vigencia', 'otros-documentos-electronicos': 'Otros documentos electrónicos',
+  // solo nombrados en el Excel de la GRE (sin estructura publicada)
+  'detalle-manifiestos-carga': 'Detalle de manifiestos de carga', 'numero-manifiesto-carga': 'Número de manifiesto de carga',
+  'detalle-dam-ds': 'Detalle de DAM y DS', 'numero-dam-ds': 'Número de DAM y DS', 'detalle-gre': 'Detalle de GRE',
+  'padron-reniec': 'Padrón RENIEC', 'registro-mtc': 'Registro MTC', 'placas-mtc': 'Placas del MTC',
+  'licencias-mtc': 'Licencias MTC', afectacion: 'Afectación', 'constancias-deposito': 'Constancias de depósito',
+  'administrador-portuario': 'Administrador portuario', 'partidas-arancelarias': 'Partidas arancelarias',
+  'firmas-digitales': 'Firmas digitales vigentes', 'palabras-clave': 'Palabras clave',
 };
+// Listados descritos en datos/listados.json (hoja Listados del Excel de CPE)
+const LISTADOS_DESCRITOS = new Set(['contribuyentes', 'padrones', 'contribuyentes-asociados', 'certificados-emisor',
+  'comprobantes-electronicos', 'autorizaciones-fisicos', 'autorizaciones-contingencia', 'parametros',
+  'establecimientos-anexos', 'padrones-con-vigencia', 'otros-documentos-electronicos']);
 const TIPOS_CAMBIO = {
   'cambio-obs-a-err': 'Observación → error', 'cambio-err-a-obs': 'Error → observación',
   'agrega-validacion': 'Agrega validación', 'modifica-validacion': 'Modifica validación',
@@ -27,14 +40,32 @@ const TIPOS_CAMBIO = {
   'modifica-descripcion-retorno': 'Modifica mensaje', 'modifica-codigo': 'Modifica código',
   'agrega-codigo': 'Agrega código', 'elimina-codigo': 'Elimina código', 'agrega-campo': 'Agrega campo',
   'elimina-campo': 'Elimina campo', 'modifica-formato': 'Modifica formato',
-  'actualiza-catalogo': 'Actualiza catálogo', otro: 'Otro',
+  'actualiza-catalogo': 'Actualiza catálogo', aclaracion: 'Aclaración', otro: 'Otro',
 };
 const CATEGORIAS = { excepcion: 'Excepción', error: 'Error', observacion: 'Observación' };
 
+// Conjuntos de datos: cada uno sale de su propio Excel de SUNAT (datos/manifest.json -> conjuntos)
+const CONJUNTOS = {
+  cpe: {
+    corto: 'CPE', marca: 'Reglas de validación CPE', excel: 'Reglas de validación',
+    titulo: 'Reglas de validación de comprobantes electrónicos', inicio: 'Comprobantes',
+    menu: [['', 'Comprobantes'], ['codigos', 'Códigos'], ['catalogos', 'Catálogos'], ['cambios', 'Cambios'],
+      ['listados', 'Listados'], ['parametros', 'Parámetros']],
+  },
+  gre: {
+    corto: 'GRE', marca: 'Reglas de validación GRE', excel: 'Validaciones GRE',
+    titulo: 'Reglas de validación de la guía de remisión electrónica', inicio: 'Guías',
+    menu: [['', 'Guías'], ['codigos', 'Códigos'], ['catalogos', 'Catálogos'], ['cambios', 'Cambios'],
+      ['palabras', 'Palabras clave']],
+  },
+};
+
 const contenido = document.getElementById('contenido');
-let BASE = 'datos/';
+let RAIZ = 'datos/';
+let conjunto = 'cpe';
+const carpetas = { cpe: '' };
 const cache = new Map();
-let manifest = null;
+const manifests = {};
 
 // ---------------------------------------------------------------- utilidades
 const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => (
@@ -42,15 +73,19 @@ const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => (
 const norm = (v) => String(v == null ? '' : v).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const nombreComp = (clave) => NOMBRES[clave] || clave;
 const fmt = (n) => Number(n).toLocaleString('es-PE');
+// enlace dentro del conjunto actual (o de otro): h('codigo/2111') -> '#/gre/codigo/2111' en la GRE
+const h = (camino = '', conj = conjunto) => '#/' + (conj === 'cpe' ? '' : conj + '/') + camino;
+const base = (conj = conjunto) => RAIZ + (carpetas[conj] ? carpetas[conj] + '/' : '');
 
-function cargar(ruta, tipo = 'json') {
-  if (!cache.has(ruta)) {
-    cache.set(ruta, fetch(BASE + ruta).then((r) => {
+function cargar(ruta, tipo = 'json', conj = conjunto) {
+  const url = base(conj) + ruta;
+  if (!cache.has(url)) {
+    cache.set(url, fetch(url).then((r) => {
       if (!r.ok) throw new Error(ruta + ': HTTP ' + r.status);
       return tipo === 'json' ? r.json() : r.text();
-    }).catch((e) => { cache.delete(ruta); throw e; }));
+    }).catch((e) => { cache.delete(url); throw e; }));
   }
-  return cache.get(ruta);
+  return cache.get(url);
 }
 
 async function detectarBase() {
@@ -59,7 +94,7 @@ async function detectarBase() {
   for (const b of candidatos) {
     try {
       const r = await fetch(b + 'manifest.json');
-      if (r.ok) { BASE = b; return r.json(); }
+      if (r.ok) { RAIZ = b; return r.json(); }
     } catch (e) { /* siguiente */ }
   }
   throw new Error('No se encontró datos/manifest.json');
@@ -99,60 +134,93 @@ function fijarQuery(params) {
   history.replaceState(null, '', nuevo);
 }
 
-function titulo(t) { document.title = t ? t + ' · Reglas de validación CPE' : 'Reglas de validación CPE'; }
+function titulo(t) {
+  const marca = CONJUNTOS[conjunto].marca;
+  document.title = t ? t + ' · ' + marca : marca;
+}
 
 function marcarMenu(seccion) {
   document.querySelectorAll('.menu a').forEach((a) => a.classList.toggle('activo', a.dataset.ruta === seccion));
 }
 
 function tipoBadge(t) { return t ? `<span class="tipo ${esc(t)}">${t === 'ERR' ? 'ERROR' : 'OBSERV'}</span>` : ''; }
-function enlaceCodigo(c) { return c ? `<a class="mono" href="#/codigo/${esc(c)}">${esc(c)}</a>` : ''; }
+function enlaceCodigo(c) { return c ? `<a class="mono" href="${h('codigo/' + esc(c))}">${esc(c)}</a>` : ''; }
+
+async function cargarManifest(conj) {
+  if (!manifests[conj]) manifests[conj] = await cargar('manifest.json', 'json', conj);
+  return manifests[conj];
+}
+
+// cabecera, menu y pie del conjunto actual
+async function pintarMarco() {
+  const m = await cargarManifest(conjunto);
+  const c = CONJUNTOS[conjunto];
+  const marca = document.querySelector('.marca');
+  marca.textContent = c.marca; marca.href = h();
+  document.getElementById('version').textContent = 'Excel ' + m.publicacionSunat;
+  document.getElementById('conjuntos').innerHTML = Object.keys(carpetas).map((k) => `<a href="${h('', k)}"${
+    k === conjunto ? ' class="activo" aria-current="true"' : ''} title="${esc(CONJUNTOS[k].titulo)}">${esc(CONJUNTOS[k].corto)}</a>`).join('');
+  document.querySelector('.menu').innerHTML = c.menu.map(([r, t]) => `<a href="${h(r)}" data-ruta="${r}">${esc(t)}</a>`).join('');
+  document.getElementById('pie').innerHTML = `Datos extraídos del Excel "${esc(c.excel)}" de SUNAT
+    (${esc(m.fuente.archivo.split('/').pop())}, sha256 <span class="mono">${esc(m.fuente.sha256.slice(0, 12))}…</span>)
+    con el extractor ${esc(m.extractor)}. No es una publicación oficial: ante cualquier diferencia vale el Excel.`;
+}
 
 function debounce(fn, ms = 150) {
   let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); };
 }
 
-async function codigosPorNumero() {
-  const d = await cargar('codigos-retorno.json');
+async function codigosPorNumero(conj = conjunto) {
+  const d = await cargar('codigos-retorno.json', 'json', conj);
   if (!d._mapa) d._mapa = new Map(d.codigos.map((c) => [c.codigo, c]));
   return d._mapa;
 }
 
-async function comprobantes() { return (await cargar('comprobantes.json')).comprobantes; }
+async function comprobantes(conj = conjunto) { return (await cargar('comprobantes.json', 'json', conj)).comprobantes; }
 
 // ---------------------------------------------------------------- inicio
 async function vistaInicio() {
   marcarMenu(''); titulo('');
   const comps = (await comprobantes()).filter((c) => c.reglasExtraidas);
-  const m = manifest;
+  const m = await cargarManifest(conjunto);
+  const conf = CONJUNTOS[conjunto];
+  const otros = await Promise.all(Object.keys(carpetas).filter((k) => k !== conjunto)
+    .map(async (k) => ({ k, m: await cargarManifest(k).catch(() => null) })));
+  const ejemplo = conjunto === 'gre' ? 'GRER-2111-1' : 'NC-2073-1';
   contenido.innerHTML = `
-    <h1>Reglas de validación de comprobantes electrónicos</h1>
-    <p class="subtitulo">Versión del Excel de SUNAT publicada el ${esc(m.publicacionSunat)}.</p>
+    <h1>${esc(conf.titulo)}</h1>
+    <p class="subtitulo">Versión del Excel "${esc(conf.excel)}" de SUNAT publicada el ${esc(m.publicacionSunat)}.</p>
     <div class="cifras">
-      <a class="cifra" href="#/"><b>${fmt(m.conteos.reglas)}</b><span>reglas</span></a>
-      <a class="cifra" href="#/codigos"><b>${fmt(m.conteos.codigosRetorno)}</b><span>códigos de retorno</span></a>
-      <a class="cifra" href="#/catalogos"><b>${fmt(m.conteos.catalogos)}</b><span>catálogos</span></a>
-      <a class="cifra" href="#/cambios"><b>${fmt(m.conteos.cambios)}</b><span>cambios registrados</span></a>
+      <a class="cifra" href="${h()}"><b>${fmt(m.conteos.reglas)}</b><span>reglas</span></a>
+      <a class="cifra" href="${h('codigos')}"><b>${fmt(m.conteos.codigosRetorno)}</b><span>códigos de retorno</span></a>
+      <a class="cifra" href="${h('catalogos')}"><b>${fmt(m.conteos.catalogos)}</b><span>catálogos</span></a>
+      <a class="cifra" href="${h('cambios')}"><b>${fmt(m.conteos.cambios)}</b><span>cambios registrados</span></a>
+      ${m.conteos.palabrasClave != null ? `<a class="cifra" href="${h('palabras')}"><b>${fmt(m.conteos.palabrasClave)}</b><span>palabras clave</span></a>` : ''}
     </div>
-    <h2>Comprobantes</h2>
+    <h2>${esc(conf.inicio)}</h2>
     <div class="rejilla">${comps.map((c) => `
-      <a class="tarjeta" href="#/reglas/${esc(c.clave)}">
+      <a class="tarjeta" href="${h('reglas/' + esc(c.clave))}">
         <h3>${esc(nombreComp(c.clave))}</h3>
         <div class="meta">${c.tipoDocumento ? 'Tipo ' + esc(c.tipoDocumento) + ' · ' : ''}${c.versionUbl ? 'UBL ' + esc(c.versionUbl) + ' · ' : ''}hoja ${esc(c.hoja)}</div>
       </a>`).join('')}
     </div>
+    ${otros.filter((o) => o.m).map((o) => `<h2>${esc(CONJUNTOS[o.k].titulo)}</h2>
+    <div class="rejilla"><a class="tarjeta" href="${h('', o.k)}">
+      <h3>${esc(CONJUNTOS[o.k].marca)}</h3>
+      <div class="meta">Excel "${esc(CONJUNTOS[o.k].excel)}" publicado el ${esc(o.m.publicacionSunat)} · ${fmt(o.m.conteos.reglas)} reglas</div>
+    </a></div>`).join('')}
     <h2>Buscar una regla o un código</h2>
     <form class="filtros" id="buscar-id" style="position:static">
-      <input type="search" name="q" placeholder="Código de retorno (2073) o id de regla (NC-2073-1)" aria-label="Código o id de regla">
+      <input type="search" name="q" placeholder="Código de retorno (2111) o id de regla (${ejemplo})" aria-label="Código o id de regla">
       <button type="submit">Ir</button>
     </form>
     <p class="aviso">No es una publicación oficial. Los datos se extraen automáticamente del Excel
-    "Reglas de validación" publicado por SUNAT; ante cualquier diferencia vale el Excel.</p>`;
+    "${esc(conf.excel)}" publicado por SUNAT; ante cualquier diferencia vale el Excel.</p>`;
   document.getElementById('buscar-id').addEventListener('submit', (ev) => {
     ev.preventDefault();
     const v = ev.target.q.value.trim().toUpperCase();
-    if (/^\d{4}$/.test(v)) location.hash = '#/codigo/' + v;
-    else if (/^[A-Z]+-(\d{4}|SC)-\d+$/.test(v)) location.hash = '#/regla/' + v;
+    if (/^\d{4}$/.test(v)) location.hash = h('codigo/' + v);
+    else if (/^[A-Z]+-(\d{4}|SC)-\d+$/.test(v)) location.hash = h('regla/' + v);
   });
 }
 
@@ -166,14 +234,22 @@ function textoSeveridad(r) {
   const partes = r.severidadPorFecha.map((t) => (t.desde ? `${t.tipo} desde ${t.desde}` : t.tipo));
   const fuente = r.severidadPorFecha.find((t) => t.fuente);
   return `<div class="severidad">Severidad por fecha de emisión: ${esc(partes.join(' → '))}${
-    fuente ? ` (<a href="#/cambios?q=${esc(fuente.fuente)}">${esc(fuente.fuente)}</a>)` : ''}</div>`;
+    fuente ? ` (<a href="${h('cambios?q=' + esc(fuente.fuente))}">${esc(fuente.fuente)}</a>)` : ''}</div>`;
 }
 
 function chipsRegla(r) {
   const chips = [];
-  for (const l of r.listados) chips.push(`<a class="chip" href="#/listados#${esc(l)}" title="Requiere un listado de SUNAT">listado: ${esc(LISTADOS[l] || l)}</a>`);
-  for (const c of r.catalogos) chips.push(`<a class="chip" href="#/catalogo/${esc(c)}">catálogo ${esc(c)}</a>`);
-  for (const p of r.parametros) chips.push(`<a class="chip" href="#/parametros#p${esc(p)}">parámetro ${esc(p)}</a>`);
+  if (r.validadaEn === 'REST') chips.push('<span class="chip" title="Columna REST o XSL: la valida el servicio de SUNAT con sus datos, no la XSL">REST</span>');
+  else if (r.validadaEn === 'XSL') chips.push('<span class="chip" title="Columna REST o XSL: validación del XML">XSL</span>');
+  for (const l of r.listados) {
+    const nombre = 'listado: ' + esc(LISTADOS[l] || l);
+    if (l === 'palabras-clave') chips.push(`<a class="chip" href="${h('palabras')}">${nombre}</a>`);
+    // la estructura de los listados solo esta en el Excel de CPE (datos/listados.json)
+    else if (LISTADOS_DESCRITOS.has(l)) chips.push(`<a class="chip" href="${h('listados', 'cpe')}#${esc(l)}" title="Requiere un listado de SUNAT">${nombre}</a>`);
+    else chips.push(`<span class="chip" title="Requiere un listado de SUNAT (el Excel no describe su estructura)">${nombre}</span>`);
+  }
+  for (const c of r.catalogos) chips.push(`<a class="chip" href="${h('catalogo/' + esc(c))}">catálogo ${esc(c)}</a>`);
+  for (const p of r.parametros) chips.push(`<a class="chip" href="${h('parametros', 'cpe')}#p${esc(p)}">parámetro ${esc(p)}</a>`);
   if (!r.aplicaOse) chips.push('<span class="chip">no aplica a OSE</span>');
   return chips.length ? `<div class="chips">${chips.join('')}</div>` : '';
 }
@@ -189,7 +265,7 @@ function htmlRegla(r, codigos, anclas) {
       <div class="texto">${esc(r.condicion)}${r.condicionEliminada ? ` <span class="eliminado-txt" title="Texto tachado en el Excel">${esc(r.condicionEliminada)}</span>` : ''}</div>
       ${msg ? `<div class="mensaje">${esc(msg.descripcion)}</div>` : ''}
       ${textoSeveridad(r)}${chipsRegla(r)}
-      <a class="rid mono" href="#/regla/${esc(r.id)}">${esc(r.id)}</a>${r.estado === 'eliminada' ? ' <span class="rid">· eliminada</span>' : ''}
+      <a class="rid mono" href="${h('regla/' + esc(r.id))}">${esc(r.id)}</a>${r.estado === 'eliminada' ? ' <span class="rid">· eliminada</span>' : ''}
     </div></li>`;
 }
 
@@ -224,7 +300,7 @@ async function vistaReglas(clave, query, foco) {
     cambios: query.get('cambios') === '1', seccion: query.get('seccion') || '',
   };
   contenido.innerHTML = `
-    <div class="migas"><a href="#/">Comprobantes</a></div>
+    <div class="migas"><a href="${h()}">${esc(CONJUNTOS[conjunto].inicio)}</a></div>
     <h1>${esc(nombreComp(clave))}</h1>
     <p class="subtitulo">Hoja <b>${esc(comp.hoja)}</b>${comp.tipoDocumento ? ' · tipo de documento ' + esc(comp.tipoDocumento) : ''}${comp.elementoRaiz ? ' · elemento raíz <code>' + esc(comp.elementoRaiz) + '</code>' : ''} · ${fmt(vigentes)} reglas vigentes de ${fmt(total)}</p>
     <form class="filtros" onsubmit="return false">
@@ -292,7 +368,15 @@ async function vistaReglas(clave, query, foco) {
 async function vistaRegla(id) {
   const prefijo = id.split('-')[0];
   const comp = (await comprobantes()).find((c) => c.prefijo === prefijo);
-  if (!comp) { contenido.innerHTML = `<p class="error">No hay un comprobante con el prefijo ${esc(prefijo)}.</p>`; return; }
+  if (!comp) {
+    // el id puede ser del otro conjunto (GRER-..., NC-...)
+    for (const k of Object.keys(carpetas).filter((x) => x !== conjunto)) {
+      const otros = await comprobantes(k).catch(() => []);
+      if (otros.some((c) => c.prefijo === prefijo)) { location.replace(h('regla/' + id, k)); return; }
+    }
+    contenido.innerHTML = `<p class="error">No hay un comprobante con el prefijo ${esc(prefijo)}.</p>`;
+    return;
+  }
   await vistaReglas(comp.clave, new URLSearchParams('estado=todas'), id);
 }
 
@@ -302,7 +386,7 @@ async function vistaCodigos(query) {
   const { codigos } = await cargar('codigos-retorno.json');
   contenido.innerHTML = `
     <h1>Códigos de retorno</h1>
-    <p class="subtitulo">Hoja CódigosRetorno: 0100–1999 excepción, 2000–3999 error, 4000 en adelante observación.</p>
+    <p class="subtitulo">Hoja CódigosRetorno del Excel "${esc(CONJUNTOS[conjunto].excel)}": 0100–1999 excepción, 2000–3999 error, 4000 en adelante observación.</p>
     <form class="filtros" onsubmit="return false">
       <input type="search" name="q" placeholder="Buscar código o descripción" value="${esc(query.get('q') || '')}" aria-label="Buscar">
       <select name="cat" aria-label="Categoría"><option value="">Todas las categorías</option>${Object.entries(CATEGORIAS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select>
@@ -333,9 +417,17 @@ async function vistaCodigo(codigo) {
   marcarMenu('codigos'); titulo('Código ' + codigo);
   const mapa = await codigosPorNumero();
   const c = mapa.get(codigo);
-  contenido.innerHTML = `<div class="migas"><a href="#/codigos">Códigos de retorno</a></div>
+  // el mismo codigo en el otro Excel (las descripciones pueden diferir)
+  const enOtros = [];
+  for (const k of Object.keys(carpetas).filter((x) => x !== conjunto)) {
+    const otro = (await codigosPorNumero(k).catch(() => new Map())).get(codigo);
+    if (otro) enOtros.push(`<a href="${h('codigo/' + esc(codigo), k)}">en el Excel de ${esc(CONJUNTOS[k].corto)}</a>${
+      norm(otro.descripcion) !== norm(c?.descripcion) ? ` (descripción distinta: «${esc(otro.descripcion)}»)` : ''}`);
+  }
+  contenido.innerHTML = `<div class="migas"><a href="${h('codigos')}">Códigos de retorno</a></div>
     <h1>Código ${esc(codigo)}</h1>
     ${c ? `<p class="subtitulo">${esc(CATEGORIAS[c.categoria] || '')}${c.estado !== 'vigente' ? ' · eliminado' : ''}</p><p>${esc(c.descripcion)}</p>` : '<p class="error">No está en la hoja CódigosRetorno.</p>'}
+    ${enOtros.length ? `<p class="subtitulo">Ver también ${enOtros.join(' · ')}</p>` : ''}
     <h2>Reglas que lo usan</h2><div id="uso"><p class="cargando">Buscando en todos los comprobantes…</p></div>
     <h2>Control de cambios</h2><div id="cc"></div>`;
   const [todas, cc] = await Promise.all([todasLasReglas(), cargar('control-cambios.json')]);
@@ -345,7 +437,7 @@ async function vistaCodigo(codigo) {
     iterarReglas(datos, (r, e, campo) => {
       if (r.codigo !== codigo || vistos.has(r.id)) return;
       vistos.add(r.id);
-      items.push(`<li class="${r.estado === 'eliminada' ? 'eliminado-txt' : ''}">${tipoBadge(r.tipo)} <a class="mono" href="#/regla/${esc(r.id)}">${esc(r.id)}</a> · ${esc(campo.dato.split('\n')[0] || e.tagUbl || '')}</li>`);
+      items.push(`<li class="${r.estado === 'eliminada' ? 'eliminado-txt' : ''}">${tipoBadge(r.tipo)} <a class="mono" href="${h('regla/' + esc(r.id))}">${esc(r.id)}</a> · ${esc(campo.dato.split('\n')[0] || e.tagUbl || '')}</li>`);
     });
     if (items.length) bloques.push(`<h3>${esc(nombreComp(comp.clave))}</h3><ul class="lista-uso">${items.join('')}</ul>`);
   }
@@ -359,17 +451,17 @@ async function vistaCatalogos() {
   marcarMenu('catalogos'); titulo('Catálogos');
   const { catalogos } = await cargar('catalogos/indice.json');
   contenido.innerHTML = `<h1>Catálogos</h1>
-    <p class="subtitulo">Anexo 8 del Excel. Los catálogos externos (estándares ISO, UN/ECE, INEI, UNSPSC) toman sus datos del SFS de SUNAT.</p>
+    <p class="subtitulo">Anexo 8 del Excel "${esc(CONJUNTOS[conjunto].excel)}". Los catálogos externos (estándares ISO, UN/ECE, INEI, UNSPSC) toman sus datos del SFS de SUNAT.</p>
     <div class="tabla-cont"><table><thead><tr><th>N°</th><th>Nombre</th><th>Fuente</th><th class="num">Entradas</th></tr></thead><tbody>
-    ${catalogos.map((c) => `<tr class="${c.estado === 'vigente' ? '' : 'eliminada'}"><td class="mono"><a href="#/catalogo/${esc(c.numero)}">${esc(c.numero)}</a></td>
-      <td><a href="#/catalogo/${esc(c.numero)}">${esc(c.nombre)}</a></td><td>${c.fuente === 'externa' ? 'externa' : 'Excel'}</td><td class="num">${fmt(c.cantidad)}</td></tr>`).join('')}
+    ${catalogos.map((c) => `<tr class="${c.estado === 'vigente' ? '' : 'eliminada'}"><td class="mono"><a href="${h('catalogo/' + esc(c.numero))}">${esc(c.numero)}</a></td>
+      <td><a href="${h('catalogo/' + esc(c.numero))}">${esc(c.nombre)}</a></td><td>${c.fuente === 'externa' ? 'externa' : 'Excel'}</td><td class="num">${fmt(c.cantidad)}</td></tr>`).join('')}
     </tbody></table></div>`;
 }
 
 function valorCelda(col, v) {
   if (v == null) return '';
   if (typeof v === 'object') return esc(v.texto);
-  if (col.referencia) return `<a class="mono" href="#/catalogo/${esc(col.referencia)}?q=${encodeURIComponent(v)}">${esc(v)}</a>`;
+  if (col.referencia) return `<a class="mono" href="${h('catalogo/' + esc(col.referencia))}?q=${encodeURIComponent(v)}">${esc(v)}</a>`;
   return esc(v);
 }
 
@@ -385,7 +477,7 @@ async function vistaCatalogo(numero, query) {
   }
   const fuente = cat.fuente;
   const conGrupo = entradas.some((e) => e.grupo);
-  contenido.innerHTML = `<div class="migas"><a href="#/catalogos">Catálogos</a>${cat.padre ? ` · <a href="#/catalogo/${esc(cat.padre)}">catálogo ${esc(cat.padre)}</a>` : ''}</div>
+  contenido.innerHTML = `<div class="migas"><a href="${h('catalogos')}">Catálogos</a>${cat.padre ? ` · <a href="${h('catalogo/' + esc(cat.padre))}">catálogo ${esc(cat.padre)}</a>` : ''}</div>
     <h1>Catálogo ${esc(cat.numero)}: ${esc(cat.nombre)}</h1>
     <p class="subtitulo">${cat.estado === 'eliminado' ? 'Catálogo eliminado (tachado en el Excel) · ' : ''}${fmt(entradas.length)} entradas${
       fuente.tipo === 'externa' ? ` · datos de ${esc(fuente.datos ? fuente.datos.origen + ' (' + fuente.datos.archivo + ')' : 'fuente externa')}` : ''}</p>
@@ -442,7 +534,7 @@ async function vistaCambios(query) {
   const comps = [...new Set(cambios.flatMap((x) => x.comprobantes))].sort();
   const tipos = [...new Set(cambios.map((x) => x.tipoCambio).filter(Boolean))];
   contenido.innerHTML = `<h1>Control de cambios</h1>
-    <p class="subtitulo">Historial de la hoja "Control de Cambios", con textos normalizados.</p>
+    <p class="subtitulo">Historial de la hoja "Control de Cambios" del Excel "${esc(CONJUNTOS[conjunto].excel)}", con textos normalizados.</p>
     <form class="filtros" onsubmit="return false">
       <input type="search" name="q" placeholder="Buscar código, campo o detalle" value="${esc(query.get('q') || '')}" aria-label="Buscar">
       <select name="v" aria-label="Versión"><option value="">Todas las versiones</option>${versiones.map((v) => `<option>${v}</option>`).join('')}</select>
@@ -484,16 +576,42 @@ async function vistaParametros() {
   contenido.innerHTML = `<h1>Parámetros de SUNAT</h1>
     <p class="subtitulo">Tablas de parámetros que usan algunas reglas (solo su estructura).</p>
     <div class="tabla-cont"><table><thead><tr><th>Código</th><th>Nombre</th><th>Argumento</th><th>Valor</th></tr></thead><tbody>
-    ${parametros.map((p) => `<tr id="p${esc(p.codigo)}"><td class="mono">${esc(p.codigo)}</td><td>${esc(p.nombre)}${p.catalogo ? ` · <a href="#/catalogo/${esc(p.catalogo)}">catálogo ${esc(p.catalogo)}</a>` : ''}</td><td class="pre">${def(p.argumento)}</td><td class="pre">${def(p.valor)}</td></tr>`).join('')}
+    ${parametros.map((p) => `<tr id="p${esc(p.codigo)}"><td class="mono">${esc(p.codigo)}</td><td>${esc(p.nombre)}${p.catalogo ? ` · <a href="${h('catalogo/' + esc(p.catalogo))}">catálogo ${esc(p.catalogo)}</a>` : ''}</td><td class="pre">${def(p.argumento)}</td><td class="pre">${def(p.valor)}</td></tr>`).join('')}
     </tbody></table></div>`;
+}
+
+async function vistaPalabras(query) {
+  marcarMenu('palabras'); titulo('Palabras clave');
+  const datos = await cargar('palabras-clave.json');
+  contenido.innerHTML = `<h1>Palabras clave</h1>
+    <p class="subtitulo">Hoja "${esc(datos.hoja)}": ${esc(datos.titulo || '')}. La usan las reglas con el listado «Palabras clave» (motivo de traslado 13 - Otros).</p>
+    <form class="filtros" onsubmit="return false">
+      <input type="search" name="q" placeholder="Buscar palabra" value="${esc(query.get('q') || '')}" aria-label="Buscar">
+      <span class="contador"></span>
+    </form>
+    <div class="tabla-cont"><table><thead><tr><th>Palabra(s) clave</th><th>Búsqueda exacta</th><th>Dentro del texto</th></tr></thead><tbody></tbody></table></div>`;
+  const form = contenido.querySelector('form');
+  const cuerpo = contenido.querySelector('tbody');
+  const pintar = () => {
+    const q = norm(form.q.value.trim());
+    fijarQuery({ q: form.q.value.trim() });
+    const filas = datos.palabras.filter((p) => !q || norm(p.palabra).includes(q));
+    cuerpo.innerHTML = filas.map((p) => `<tr><td>${esc(p.palabra)}</td><td>${p.busquedaExacta ? 'Sí' : ''}</td><td>${p.dentroDelTexto ? 'Sí' : ''}</td></tr>`).join('')
+      || '<tr><td colspan="3" class="vacio">Sin resultados.</td></tr>';
+    form.querySelector('.contador').textContent = `${fmt(filas.length)} palabras`;
+  };
+  form.addEventListener('input', debounce(pintar));
+  pintar();
 }
 
 // ---------------------------------------------------------------- enrutador
 async function enrutar() {
   const { partes, query } = ruta();
+  conjunto = carpetas[partes[0]] && partes[0] !== 'cpe' ? partes.shift() : 'cpe';
   const [seccion, arg] = partes;
   const ancla = location.hash.split('#')[2];
   try {
+    await pintarMarco();
     if (!seccion) await vistaInicio();
     else if (seccion === 'reglas' && arg) await vistaReglas(arg, query);
     else if (seccion === 'regla' && arg) await vistaRegla(arg);
@@ -502,8 +620,9 @@ async function enrutar() {
     else if (seccion === 'catalogos') await vistaCatalogos();
     else if (seccion === 'catalogo' && arg) await vistaCatalogo(arg, query);
     else if (seccion === 'cambios') await vistaCambios(query);
-    else if (seccion === 'listados') await vistaListados();
-    else if (seccion === 'parametros') await vistaParametros();
+    else if (seccion === 'listados' && conjunto === 'cpe') await vistaListados();
+    else if (seccion === 'parametros' && conjunto === 'cpe') await vistaParametros();
+    else if (seccion === 'palabras' && conjunto === 'gre') await vistaPalabras(query);
     else contenido.innerHTML = '<p class="error">Página no encontrada.</p>';
     if (ancla) document.getElementById(ancla)?.scrollIntoView();
     else if (!(seccion === 'regla')) window.scrollTo(0, 0);
@@ -522,15 +641,12 @@ window.addEventListener('hashchange', () => {
 
 (async () => {
   try {
-    manifest = await detectarBase();
+    manifests.cpe = await detectarBase();
   } catch (e) {
     contenido.innerHTML = `<p class="error">${esc(e.message)}. Sirve esta carpeta junto a datos/ (ver web/README.md).</p>`;
     return;
   }
-  document.getElementById('version').textContent = 'Excel ' + manifest.publicacionSunat;
-  document.getElementById('pie').innerHTML = `Datos extraídos del Excel "Reglas de validación" de SUNAT
-    (${esc(manifest.fuente.archivo.split('/').pop())}, sha256 <span class="mono">${esc(manifest.fuente.sha256.slice(0, 12))}…</span>)
-    con el extractor ${esc(manifest.extractor)}. No es una publicación oficial: ante cualquier diferencia vale el Excel.`;
+  for (const [k, carpeta] of Object.entries(manifests.cpe.conjuntos || {})) if (CONJUNTOS[k]) carpetas[k] = carpeta;
   ultimaRuta = location.hash.split('?')[0];
   enrutar();
 })();

@@ -4,6 +4,15 @@
   "title": "Manifiesto de la version de datos",
   "type": "object",
   "properties": {
+    "conjunto": {
+      "description": "Solo en los conjuntos secundarios (datos/gre/manifest.json): clave del conjunto",
+      "enum": ["gre"]
+    },
+    "conjuntos": {
+      "description": "Solo en datos/manifest.json: otros conjuntos de datos (clave -> carpeta relativa a datos/), cada uno con su manifest.json",
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
     "version": {
       "description": "Fecha de publicacion de SUNAT (AAAA.MM.DD), con sufijo -N si se corrige la extraccion",
       "type": "string",

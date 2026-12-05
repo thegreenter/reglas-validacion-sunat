@@ -1,0 +1,351 @@
+{
+  "titulo": "Descripción de motivo \"Otros\": mensaje de observación",
+  "hoja": "Palabras Clave",
+  "palabras": [
+    {
+      "palabra": "Otro",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Otros",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Traslado",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Traslados",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Transp",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Transporte",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Transportes",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Varios",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Venta",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Ventas",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Vta",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Vta.",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Venta entrega a terceros",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Venta a terceros",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Venta con entrega a terceros",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Compra",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Compras",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado entre establecimientos de la misma empresa",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado entre establecimiento de la misma empresa",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado entre establecimiento de la misma emp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado establecimientos de la misma emp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado establecimientos de misma emp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado entre establecimiento misma emp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Consignación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Consignacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Devolución",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Devolucion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Recojo de bienes transformados",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Recojo bienes transformados",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Recojo bs transformados",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Recojo de bien transformado",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Recojo bien transformado",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Importación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Importacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Exportación",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Exportacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": false
+    },
+    {
+      "palabra": "Venta sujeta a confirmación del comprador",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Venta sujeta a confirmación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Vta sujeta a confirmación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Venta sujeta a confirmacion del comprador",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Venta sujeta a confirmacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Vta sujeta a confirmacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado de bienes para transformación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado bienes para transformación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado bs para transformación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado de bien para transformación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado bien para transformación",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado de bienes para transformacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado bienes para transformacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado de bien para transformacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado bien para transformacion",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado emisor itinerante de comprobantes de pago",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado emisor itinerante de comprobantes",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado emisor itinerante de cp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado emisor itinerante de cdp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado emisor itinerante comprobantes de pago",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado emisor itinerante comprobantes",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado emisor itinerante cp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado emisor itinerante cdp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante de comprobantes de pago",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante de comprobantes",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante de cp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante de cdp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante comprobantes de pago",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante comprobantes",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante cp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante cdp",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Emisor itinerante",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    },
+    {
+      "palabra": "Traslado itinerante",
+      "busquedaExacta": true,
+      "dentroDelTexto": true
+    }
+  ]
+}

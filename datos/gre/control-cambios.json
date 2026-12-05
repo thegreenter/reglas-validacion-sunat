@@ -1,0 +1,2715 @@
+{
+  "cambios": [
+    {
+      "id": "cc-2022-07-13-1",
+      "fechaVersion": "2022-07-13",
+      "codigos": [],
+      "campo": "-",
+      "tipoCambio": null,
+      "detalle": "-",
+      "comprobantes": [],
+      "versionUbl": null,
+      "vigencias": [
+        "2022-07-13"
+      ],
+      "original": {
+        "fechaVersion": "2022-07-13",
+        "codigos": "Creación de Excel de Validaciones Nueva GRE",
+        "tipoCambio": "-",
+        "comprobantes": "-",
+        "vigencia": "2022-07-13"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 3
+      }
+    },
+    {
+      "id": "cc-2022-10-20-1",
+      "fechaVersion": "2022-10-20",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4440"
+        }
+      ],
+      "campo": "Descripción de motivo de traslado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Solo se considera un campo de Descripción de motivo de traslado. De existir más de uno, solo se tomará en cuenta el primero.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2022-10-20"
+      ],
+      "original": {
+        "fechaVersion": "2022-10-20",
+        "codigos": "OBS-4440",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2022-10-20"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 4
+      }
+    },
+    {
+      "id": "cc-2022-10-20-2",
+      "fechaVersion": "2022-10-20",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4074"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4392"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "2567"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3355"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "2573"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "modifica-texto-validacion",
+      "detalle": "Se precisa que solo se acepta letras mayúsculas",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2022-10-20"
+      ],
+      "original": {
+        "fechaVersion": "2022-10-20",
+        "codigos": "OBS-4074, OBS-4392, ERR-2567, ERR-3355, ERR-2573",
+        "tipoCambio": "Modificación del texto de la validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2022-10-20"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 5
+      }
+    },
+    {
+      "id": "cc-2022-10-20-3",
+      "fechaVersion": "2022-10-20",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4392"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "2567"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3355"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "2573"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "modifica-texto-validacion",
+      "detalle": "Se precisa que solo se acepta letras mayúsculas",
+      "comprobantes": [
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2022-10-20"
+      ],
+      "original": {
+        "fechaVersion": "2022-10-20",
+        "codigos": "OBS-4392, ERR-2567, ERR-3355, ERR-2573",
+        "tipoCambio": "Modificación del texto de la validación",
+        "comprobantes": "GRE-T",
+        "vigencia": "2022-10-20"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 6
+      }
+    },
+    {
+      "id": "cc-2022-10-20-4",
+      "fechaVersion": "2022-10-20",
+      "codigos": [],
+      "campo": "Varios",
+      "tipoCambio": "aclaracion",
+      "detalle": "La mención del término \"listado\" usado en las validaciones se refiere al uso de información que dispone SUNAT en sus bases de datos",
+      "comprobantes": [
+        "guia-remitente",
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2022-10-20"
+      ],
+      "original": {
+        "fechaVersion": "2022-10-20",
+        "codigos": "Varios",
+        "tipoCambio": "Aclaración",
+        "comprobantes": "GRE-R y GRE-T",
+        "vigencia": "2022-10-20"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 7
+      }
+    },
+    {
+      "id": "cc-2022-10-20-5",
+      "fechaVersion": "2022-10-20",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2883"
+        }
+      ],
+      "campo": "Unidad de medida del bien",
+      "tipoCambio": "modifica-texto-validacion",
+      "detalle": "La validación también aplica si el atributo no existe",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2022-10-20"
+      ],
+      "original": {
+        "fechaVersion": "2022-10-20",
+        "codigos": "ERR-2883",
+        "tipoCambio": "Modificación del texto de la validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2022-10-20"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 8
+      }
+    },
+    {
+      "id": "cc-2024-11-12-1",
+      "fechaVersion": "2024-11-12",
+      "codigos": [],
+      "campo": "Catálogo No. 20",
+      "tipoCambio": "agrega-codigo",
+      "detalle": "Se agrega motivo de traslado 19 - Traslado de mercancía extranjera",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "Catálogo",
+        "tipoCambio": "Agrega código",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 9
+      }
+    },
+    {
+      "id": "cc-2024-11-12-2",
+      "fechaVersion": "2024-11-12",
+      "codigos": [],
+      "campo": "Catálogo No. 55",
+      "tipoCambio": "agrega-codigo",
+      "detalle": "Se agregan nuevos conceptos",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "Catálogo",
+        "tipoCambio": "Agrega código",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 10
+      }
+    },
+    {
+      "id": "cc-2024-11-12-3",
+      "fechaVersion": "2024-11-12",
+      "codigos": [],
+      "campo": "Catálogo No. 61",
+      "tipoCambio": "agrega-codigo",
+      "detalle": "Se agrega tipo de documento 91 - Manifiesto de carga",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "Catálogo",
+        "tipoCambio": "Agrega código",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 11
+      }
+    },
+    {
+      "id": "cc-2024-11-12-4",
+      "fechaVersion": "2024-11-12",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3445"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3441"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3341"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3394"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3417"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4435"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4383"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3395"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4387"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3418"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3419"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3420"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3422"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4074"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3388"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3392"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3364"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3369"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3459"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3460"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4418"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "2580"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4436"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "2883"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4320"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3446"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3427"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3428"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3064"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3379"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "2769"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3430"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3432"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifican las validaciones por el nuevo motivo de traslado 19 - Traslado de mercancía extranjera y documento relacionado 91 - Manifiesto de carga",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "ERR-3445, ERR-3441, ERR-3341, ERR-3394,\nERR-3417, OBS-4435, OBS-4383, ERR-3395,\nOBS-4387, ERR-3418, ERR-3419, ERR-3420,\nERR-3422, ERR-3422, OBS-4074, ERR-3388, ERR-3392, ERR-3364, ERR-3369, ERR-3459, ERR-3460, OBS-4418, ERR-2580, OBS-4436, ERR-2883, OBS-4320, ERR-3446, ERR-3427, ERR-3428, ERR-3064, ERR-3379, ERR-2769, ERR-3430, ERR-3432",
+        "tipoCambio": "Modificación de la validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 12
+      }
+    },
+    {
+      "id": "cc-2024-11-12-5",
+      "fechaVersion": "2024-11-12",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3445"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3463"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3441"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3465"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3464"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3485"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3478"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3344"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3483"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3364"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3484"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3479"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4256"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4255"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4257"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3446"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3480"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3481"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3482"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3473"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3466"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3467"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3468"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3469"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3472"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3470"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3486"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3471"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4442"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3474"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3475"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3476"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3477"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3487"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se agregan las validaciones por el nuevo motivo de traslado 19 - Traslado de mercancía extranjera y documento relacionado 91 - Manifiesto de carga",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "ERR-3445, ERR-3445, ERR-3463, ERR-3441, ERR-3465, ERR-3464, ERR-3485, ERR-3478, ERR-3344, ERR-3483, ERR-3364, ERR-3484, ERR-3479, OBS-4256 ,OBS-4255, OBS-4257, ERR-3446, ERR-3480, ERR-3481, ERR-3482, ERR-3473, ERR-3466, ERR-3467, ERR-3468, ERR-3469, ERR-3472, ERR-3470, ERR-3486, ERR-3471, OBS-4442, ERR-3474, ERR-3475, ERR-3476, ERR-3477, ERR-3487",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 13
+      }
+    },
+    {
+      "id": "cc-2024-11-12-6",
+      "fechaVersion": "2024-11-12",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3364"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3392"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3395"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3417"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3418"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3419"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3427"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3428"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4383"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4387"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4415"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4418"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "modifica-texto-validacion",
+      "detalle": "Se modifican las descripciones de los errores para considerar el nuevo motivo de traslado 19 y documento relacionado 91 - Manifiesto de carga",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "ERR-3364, ERR-3392, ERR-3395, ERR-3417,\nERR-3418, ERR-3419, ERR-3427, ERR-3428,\nOBS-4383, OBS-4387, OBS-4415, OBS-4418",
+        "tipoCambio": "Modificación del texto de la validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 14
+      }
+    },
+    {
+      "id": "cc-2024-11-12-7",
+      "fechaVersion": "2024-11-12",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3489"
+        }
+      ],
+      "campo": "Numero de bultos o pallets",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se agrega nuevo ERROR(codigo y descripcion) para validar el formato del numero de bultos o pallets, este ERROR reemplaza a la OBS 4384, la cual se elimina.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "ERR-3489",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 15
+      }
+    },
+    {
+      "id": "cc-2024-11-12-8",
+      "fechaVersion": "2024-11-12",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3490"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3491"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se valida que el Documento de transporte del MC y el Numero de detalle sean obligatorios cuando motivo de traslado 19 y documento relacionado 91 - Manifiesto de carga",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "ERR-3490, ERR-3491",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 16
+      }
+    },
+    {
+      "id": "cc-2024-11-12-9",
+      "fechaVersion": "2024-11-12",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3492"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se valida que el numero de detalle mas el documento de transporte mas el contenedor del MC no puede estar duplicado",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "ERR-3492",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 17
+      }
+    },
+    {
+      "id": "cc-2024-11-12-10",
+      "fechaVersion": "2024-11-12",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3493"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3494"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crean nuevos errores para validar el tipo de documento cuando el motivo de traslado es 19",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "ERR-3493, ERR-3494",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 18
+      }
+    },
+    {
+      "id": "cc-2024-11-12-11",
+      "fechaVersion": "2024-11-12",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3495"
+        }
+      ],
+      "campo": "Numero de precinto",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea validación cuando el indicador del Contenedor Vacio es '0' (No es contenedor vacio), el precinto sea obligatorio",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-12",
+        "codigos": "ERR-3495",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 19
+      }
+    },
+    {
+      "id": "cc-2024-11-20-1",
+      "fechaVersion": "2024-11-20",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4071"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4074"
+        }
+      ],
+      "campo": "Número de contenedor, número de precinto",
+      "tipoCambio": "modifica-formato",
+      "detalle": "Se modifica el formato de la longitud de caracteres para el número de contenedor y número de precinto",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2024-11-14"
+      ],
+      "original": {
+        "fechaVersion": "2024-11-20",
+        "codigos": "OBS-4071, OBS-4074",
+        "tipoCambio": "Modificación de formato",
+        "comprobantes": "GRE-R",
+        "vigencia": "2024-11-14"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 20
+      }
+    },
+    {
+      "id": "cc-2025-04-02-1",
+      "fechaVersion": "2025-04-02",
+      "codigos": [],
+      "campo": "Catálogo No. 62",
+      "tipoCambio": "agrega-codigo",
+      "detalle": "Se agregan nuevos códigos de bienes normalizados",
+      "comprobantes": [
+        "guia-remitente",
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2025-04-01"
+      ],
+      "original": {
+        "fechaVersion": "2025-04-02",
+        "codigos": "Catálogo",
+        "tipoCambio": "Agrega códigos",
+        "comprobantes": "GRE-R y GRE-T",
+        "vigencia": "2025-04-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 21
+      }
+    },
+    {
+      "id": "cc-2025-04-25-1",
+      "fechaVersion": "2025-04-25",
+      "codigos": [],
+      "campo": "Catálogo No. 62",
+      "tipoCambio": "elimina-codigo",
+      "detalle": "Se eliminan códigos de bienes normalizados por no encontrarse vigentes en la normativa relacionada.",
+      "comprobantes": [
+        "guia-remitente",
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2025-04-25"
+      ],
+      "original": {
+        "fechaVersion": "2025-04-25",
+        "codigos": "Catálogo",
+        "tipoCambio": "Elimina códigos",
+        "comprobantes": "GRE-R y GRE-T",
+        "vigencia": "2025-04-25"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 22
+      }
+    },
+    {
+      "id": "cc-2026-06-01-1",
+      "fechaVersion": "2026-06-01",
+      "codigos": [],
+      "campo": "Catálogo No. 61",
+      "tipoCambio": "agrega-codigo",
+      "detalle": "Se agregan tipos de documento:\n92 - Cita/Orden Entrega Mercancías del Terminal Portuario\n93 - Documento ZOFRATACNA\n94 - Solicitud traslado - ZED\n95 - Solicitud de traslado - ZOFRATACNA",
+      "comprobantes": [
+        "guia-remitente",
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "Catálogo",
+        "tipoCambio": "Agrega códigos",
+        "comprobantes": "GRE-R y GRE-T",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 23
+      }
+    },
+    {
+      "id": "cc-2026-06-01-2",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3612"
+        }
+      ],
+      "campo": "Código del tipo de documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Cuando el motivo de traslado es 19, solo se permite un solo documento 92",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3612",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 24
+      }
+    },
+    {
+      "id": "cc-2026-06-01-3",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3613"
+        }
+      ],
+      "campo": "Código del tipo de documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Cuando el motivo de traslado es 19, solo se permite un solo documento 92 y no es posible combinarlos con otros documentos 50, 52 ó 91",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3613",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 25
+      }
+    },
+    {
+      "id": "cc-2026-06-01-4",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3493"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3445"
+        }
+      ],
+      "campo": "Código del tipo de documento relacionado",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se incluye al tipo de documento relacionado 92 en las validaciones",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3493, ERR-3445",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 26
+      }
+    },
+    {
+      "id": "cc-2026-06-01-5",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3445"
+        }
+      ],
+      "campo": "Código del tipo de documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "El motivo de traslado '13', no permite tipo de documento relacionado 52",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3445",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 27
+      }
+    },
+    {
+      "id": "cc-2026-06-01-6",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3614"
+        }
+      ],
+      "campo": "Número de RUC del emisor del documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error para validar si el numero de RUC del emisor del documento relacionado 92 corresponde a un Administrador portuario",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3614",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 28
+      }
+    },
+    {
+      "id": "cc-2026-06-01-7",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3380"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3382"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifican las validaciones, se incluye al tipo de documento relacionado 92 en las validaciones.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3380, ERR-3382",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 29
+      }
+    },
+    {
+      "id": "cc-2026-06-01-8",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3441"
+        }
+      ],
+      "campo": "Número del Documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se valida el formato del numero de documento relacionado 92",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3441",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 30
+      }
+    },
+    {
+      "id": "cc-2026-06-01-9",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3441"
+        }
+      ],
+      "campo": "Número del Documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se valida el formato del numero de DAM, cuando el motivo es Otros",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3441",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 31
+      }
+    },
+    {
+      "id": "cc-2026-06-01-10",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3394"
+        }
+      ],
+      "campo": "Número del Documento relacionado",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifican validación, se incluye al motivo de traslado '13' con documento relacionado 50",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3394",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 32
+      }
+    },
+    {
+      "id": "cc-2026-06-01-11",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3427"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3428"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retira de la validacion el motivo de traslado '08' y '19' y se retira el documento relacionado 91 en ambas validaciones",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3427, ERR-3428",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 33
+      }
+    },
+    {
+      "id": "cc-2026-06-01-12",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3419"
+        }
+      ],
+      "campo": "Número de bultos o pallets",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retira de la validación el motivo de traslado '08' y '19'. Se valida cuando el documento es igual a 50 o 52 y el motivo es '09' o si el el motivo de traslado es '19' y el tipode documento es '91'.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3419",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 34
+      }
+    },
+    {
+      "id": "cc-2026-06-01-13",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4383"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4387"
+        }
+      ],
+      "campo": "varios",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retiran los motivos de traslado '08 y '19' en ambas validaciones",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "OBS-4383, OBS-4387",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 35
+      }
+    },
+    {
+      "id": "cc-2026-06-01-14",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3422"
+        }
+      ],
+      "campo": "Numero de precinto",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retiran los motivos de traslado '08' y '19' y se agrega el 'Indicador de traslado total de la DAM o la DS' en la validación",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3422",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 36
+      }
+    },
+    {
+      "id": "cc-2026-06-01-15",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3485"
+        }
+      ],
+      "campo": "Indicador de traslado total de la DAM o la DS",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se agrega a la restriccion el documento relacionado es 92",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3485",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 37
+      }
+    },
+    {
+      "id": "cc-2026-06-01-16",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3406"
+        }
+      ],
+      "campo": "Fecha Inicio de traslado",
+      "tipoCambio": "modifica-descripcion-retorno",
+      "detalle": "Se retira de la descripción del error, el texto referente a la Fecha de entrega de bienes",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3406",
+        "tipoCambio": "Modificación del texto del error",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 38
+      }
+    },
+    {
+      "id": "cc-2026-06-01-17",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3406"
+        }
+      ],
+      "campo": "Fecha Inicio de traslado",
+      "tipoCambio": "elimina-validacion",
+      "detalle": "Se elimina porque la validación no pertenece a Fecha de Inicio de traslado",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3406",
+        "tipoCambio": "Elimina validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 39
+      }
+    },
+    {
+      "id": "cc-2026-06-01-18",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3343"
+        }
+      ],
+      "campo": "Fecha Inicio de traslado",
+      "tipoCambio": "elimina-validacion",
+      "detalle": "Se elimina porque la validación no pertenece a Fecha de Inicio de traslado",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3343",
+        "tipoCambio": "Elimina validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 40
+      }
+    },
+    {
+      "id": "cc-2026-06-01-19",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3616"
+        }
+      ],
+      "campo": "Fecha Inicio de traslado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Se agrega validacion para una Gre Unica, para que la fecha de Inicio de traslado sea mayor a la Fecha de traslado de bienes, este ERROR reemplaza al ERROR 3343 que fue eliminado.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3616",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 41
+      }
+    },
+    {
+      "id": "cc-2026-06-01-20",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3407"
+        }
+      ],
+      "campo": "Fecha Inicio de traslado",
+      "tipoCambio": "modifica-descripcion-retorno",
+      "detalle": "Se modifica para quitar la Fecha de entrega de bienes",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3407",
+        "tipoCambio": "Modificación del texto del error",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 42
+      }
+    },
+    {
+      "id": "cc-2026-06-01-21",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3407"
+        }
+      ],
+      "campo": "Fecha Inicio de traslado",
+      "tipoCambio": "elimina-validacion",
+      "detalle": "Se elimina porque la validación no pertenece a Fecha de Inicio de traslado",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3407",
+        "tipoCambio": "Elimina validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 43
+      }
+    },
+    {
+      "id": "cc-2026-06-01-22",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3617"
+        }
+      ],
+      "campo": "Fecha de entrega de bienes al transportista",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se agrega nuevo ERROR(codigo y descripcion) para verificar existencia de Fecha de entrega de bienes, este ERROR reemplaza a la OBS 4385, la cual se elimina. Considerando la creacion de nuevo tag para la fecha de entrega de bienes(OcurrenceDate).",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3617",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 44
+      }
+    },
+    {
+      "id": "cc-2026-06-01-23",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3618"
+        }
+      ],
+      "campo": "Fecha de entrega de bienes al transportista",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se agrega nuevo ERROR(codigo y descripcion) para que la fecha de entrega sea mayor a la fecha de emision, este ERROR reemplaza a la OBS 4386, la cual se elimina. Considerando la creacion de nuevo tag para la fecha de entrega de bienes(OcurrenceDate).",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3618",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 45
+      }
+    },
+    {
+      "id": "cc-2026-06-01-24",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3619"
+        }
+      ],
+      "campo": "Fecha de entrega de bienes al transportista",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se agrega nuevo ERROR(codigo y descripcion) para verificar formato de Fecha de entrega de bienes, este ERROR reemplaza al ERROR 3407, la cual se elimina. Considerando la creacion de nuevo tag para la fecha de entrega de bienes(OcurrenceDate).",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3619",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 46
+      }
+    },
+    {
+      "id": "cc-2026-06-01-25",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3620"
+        }
+      ],
+      "campo": "Numero de documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Se agrega validacion para no agregar un documento relacionado que sea una GRE Unica.",
+      "comprobantes": [
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3620",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-T",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 47
+      }
+    },
+    {
+      "id": "cc-2026-06-01-26",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3441"
+        }
+      ],
+      "campo": "Numero de documento relacionado",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retira motivo de traslado '52'",
+      "comprobantes": [
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3441",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-T",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 48
+      }
+    },
+    {
+      "id": "cc-2026-06-01-27",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3441"
+        }
+      ],
+      "campo": "Numero de documento relacionado",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifica validacion en el formato, para que solo acepte regimenes 10 y 40. Se retira motivo de traslado '52'",
+      "comprobantes": [
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3441",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-T",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 49
+      }
+    },
+    {
+      "id": "cc-2026-06-01-28",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3422"
+        }
+      ],
+      "campo": "Numero de precinto",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "El numero de precinto es obligatorio si existe contenedor, para motivo de traslado 08, 09, 19 y existe el 'Indicador de traslado total de la DAM o la DS'",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3422",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 50
+      }
+    },
+    {
+      "id": "cc-2026-06-01-29",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3422"
+        }
+      ],
+      "campo": "Numero de precinto",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retira los motivos '08', '19' y se agrega el Indicador de traslado total de la DAM o la DS' a la validación",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3422",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 51
+      }
+    },
+    {
+      "id": "cc-2026-06-01-30",
+      "fechaVersion": "2026-06-01",
+      "codigos": [],
+      "campo": "Catálogo No. 65",
+      "tipoCambio": "modifica-descripcion-retorno",
+      "detalle": "Se agrega código y descripción a la lista de unidades y se modifican descripción en la lista de unidades",
+      "comprobantes": [
+        "guia-remitente",
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "Catálogo",
+        "tipoCambio": "Agrega códigos, modifica descripción",
+        "comprobantes": "GRE-R y GRE-T",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 52
+      }
+    },
+    {
+      "id": "cc-2026-06-01-31",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4468"
+        }
+      ],
+      "campo": "Numero de RUC asociado al establecimiento del punto de partida/llegada",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se agrega nueva Observación (codigo y descripcion) para validar el Numero de RUC aociado al establecimiento del punto de partida/llegada, esta OBSERV reemplaza al ERROR 3424, el cual se elimina.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "OBS-4468",
+        "tipoCambio": "Nueva observación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 53
+      }
+    },
+    {
+      "id": "cc-2026-06-01-32",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3441"
+        }
+      ],
+      "campo": "Número del Documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se valida el formato del numero de documento relacionado '93', '94'y '95'",
+      "comprobantes": [
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3441",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-T",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 54
+      }
+    },
+    {
+      "id": "cc-2026-06-01-33",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3622"
+        }
+      ],
+      "campo": "Numero de documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Se agrega validacion para no agregar un documento relacionado que sea una GRE que se encuentre de baja.",
+      "comprobantes": [
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3622",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-T",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 55
+      }
+    },
+    {
+      "id": "cc-2026-06-01-34",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3615"
+        }
+      ],
+      "campo": "Indicador de registro de vehiculos y conductores del transportista",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Se agrega validación para 'Indicador de registro de vehiculos y conductores del transportista' restringuiendo que no exista el 'Indicador de Transbordo Programado'",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3615",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 56
+      }
+    },
+    {
+      "id": "cc-2026-06-01-35",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3452"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3454"
+        }
+      ],
+      "campo": "Tarjeta Única de Circulación Electrónica o Certificado de Habilitación vehicular",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifica validacion, solo aplica para modalidad de traslado 01 Público",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3452, ERR-3454",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 57
+      }
+    },
+    {
+      "id": "cc-2026-06-01-36",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3341"
+        }
+      ],
+      "campo": "Número de documento relacionado",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retira tipo de documento 52",
+      "comprobantes": [
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3341",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-T",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 58
+      }
+    },
+    {
+      "id": "cc-2026-06-01-37",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3623"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3624"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3625"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3626"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3627"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3628"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3629"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3630"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crean nuevos errores, para validar cuando el motivo de traslado es 19-Traslado de mercancía extranjera y Código de tipo de documento relacionado es 92",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3623, ERR-3624, ERR-3625, ERR-3626, ERR-3627, ERR-3628, ERR-3629, ERR-3630",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 59
+      }
+    },
+    {
+      "id": "cc-2026-06-01-38",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3621"
+        }
+      ],
+      "campo": "Número de bultos o pallets",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. No se permite consignar numero de contenedor y numero de bultos o pallets a la vez",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3621",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 60
+      }
+    },
+    {
+      "id": "cc-2026-06-01-39",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3631"
+        }
+      ],
+      "campo": "Número de bultos o pallets",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Se valida el ingreso de numero de conteneder o numero de bultos o pallets",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3631",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 61
+      }
+    },
+    {
+      "id": "cc-2026-06-01-40",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3632"
+        }
+      ],
+      "campo": "Número de bultos o pallets",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Se valida el ingreso de tag o numero de bultos o pallets",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3632",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 62
+      }
+    },
+    {
+      "id": "cc-2026-06-01-41",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4383"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4387"
+        }
+      ],
+      "campo": "Varios",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retiran los motivos de traslado '08' y '19'",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "OBS-4383, OBS-4387",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 63
+      }
+    },
+    {
+      "id": "cc-2026-06-01-42",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2580"
+        }
+      ],
+      "campo": "Cantidad del item",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se agregan los motivos '08' y '19'",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-2580",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 64
+      }
+    },
+    {
+      "id": "cc-2026-06-01-43",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2554"
+        }
+      ],
+      "campo": "Tipo y número de documento de identidad del destinatario",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se agrega el motivo de traslado '18' a la validación",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-2554",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 65
+      }
+    },
+    {
+      "id": "cc-2026-06-01-44",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3341"
+        }
+      ],
+      "campo": "Número de documento relacionado",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retiran los motivos de traslado '08', '09' o '19'",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3341",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 66
+      }
+    },
+    {
+      "id": "cc-2026-06-01-45",
+      "fechaVersion": "2026-06-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3465"
+        }
+      ],
+      "campo": "Numero de documento relacionado",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifica validación para tipo de documento 50 y 52, se retira validación de motivos de traslado '19'",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-01",
+        "codigos": "ERR-3465",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-06-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 67
+      }
+    },
+    {
+      "id": "cc-2026-06-17-1",
+      "fechaVersion": "2026-06-17",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2108"
+        }
+      ],
+      "campo": "Fecha de emisión",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "No se permite enviar una fecha de emision posterior a la fecha de recepcion en SUNAT",
+      "comprobantes": [
+        "guia-remitente",
+        "guia-transportista"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-06-17"
+      ],
+      "original": {
+        "fechaVersion": "2026-06-17",
+        "codigos": "ERR-2108",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R y GRE-T",
+        "vigencia": "2026-06-17"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 68
+      }
+    },
+    {
+      "id": "cc-2026-10-01-1",
+      "fechaVersion": "2026-10-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3633"
+        }
+      ],
+      "campo": "Peso bruto total de los ítems seleccionados",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Se valida que no se envíe el peso bruto de los items seleccionados, cuando el motivo es '08', no existe el 'Indicador de traslado total de la DAM o la DS, el tipo de documento es '50' o '52' y no hay 'Bienes a trasladar'.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-10-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-10-01",
+        "codigos": "ERR-3633",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-10-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 69
+      }
+    },
+    {
+      "id": "cc-2026-10-01-2",
+      "fechaVersion": "2026-10-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3634"
+        }
+      ],
+      "campo": "Sustento de la diferencia del Peso bruto total de la carga respecto al peso de los ítems seleccionados",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. Se valida que no se envíe el sustento de la diferencia de peso, cuando el motivo es '08', no existe el 'Indicador de traslado total de la DAM o la DS, el tipo de documento es '50' o '52' y no hay 'Bienes a trasladar'.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-10-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-10-01",
+        "codigos": "ERR-3634",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-10-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 70
+      }
+    },
+    {
+      "id": "cc-2026-10-01-3",
+      "fechaVersion": "2026-10-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3635"
+        }
+      ],
+      "campo": "Código del tipo de documento relacionado",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Se crea nuevo error. En motivo Otros, al enviar un tipo de documento '50' , no se debe combinar con otros tipos de documentos diferentes a '50'.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-10-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-10-01",
+        "codigos": "ERR-3635",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-10-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 71
+      }
+    },
+    {
+      "id": "cc-2026-10-01-4",
+      "fechaVersion": "2026-10-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3441"
+        }
+      ],
+      "campo": "Número de documento relacionado",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Cuando el motivo es '13', se retira el regimen 90, para tipo de documento '50'.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-10-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-10-01",
+        "codigos": "ERR-3441",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-10-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 72
+      }
+    },
+    {
+      "id": "cc-2026-10-01-5",
+      "fechaVersion": "2026-10-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2880"
+        }
+      ],
+      "campo": "Peso bruto total de la carga",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "El peso bruto total es obligatorio cuando el tipo de documento es diferente a '92'. Es opcional solo cuando el motivo es '08', no existe el 'Indicador de traslado total de la DAM o la DS, el tipo de documento es '50' o '52' y no hay 'Bienes a trasladar'",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-10-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-10-01",
+        "codigos": "ERR-2880",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-10-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 73
+      }
+    },
+    {
+      "id": "cc-2026-10-01-6",
+      "fechaVersion": "2026-10-01",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3632"
+        }
+      ],
+      "campo": "Número de Bultos o Pallets",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se retira el motivo '08' de la regla de validación.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-10-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-10-01",
+        "codigos": "ERR-3632",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-10-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 74
+      }
+    },
+    {
+      "id": "cc-2026-10-01-7",
+      "fechaVersion": "2026-10-01",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4320"
+        }
+      ],
+      "campo": "Unidad de medida del bien",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se agrega el tipo de documento '50' a la validación.",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-10-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-10-01",
+        "codigos": "OBS-4320",
+        "tipoCambio": "Modifica validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-10-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 75
+      }
+    },
+    {
+      "id": "cc-2026-10-01-8",
+      "fechaVersion": "2026-10-01",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4320"
+        }
+      ],
+      "campo": "Unidad de medida del bien",
+      "tipoCambio": "agrega-validacion",
+      "detalle": "Cuando el motivo es '13' y el tipo de documento es '50' se debe buscar el campo en el catalogo 65",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-10-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-10-01",
+        "codigos": "OBS-4320",
+        "tipoCambio": "Agrega validación",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-10-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 76
+      }
+    },
+    {
+      "id": "cc-2026-11-06-1",
+      "fechaVersion": "2026-11-06",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2883"
+        }
+      ],
+      "campo": "Unidad de medida del bien",
+      "tipoCambio": "aclaracion",
+      "detalle": "Se agrega el tipo de documento '92' y el tag DeliveredQuantity a la validación",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-11-06"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-06",
+        "codigos": "ERR-2883",
+        "tipoCambio": "Aclaración",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-11-06"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 77
+      }
+    },
+    {
+      "id": "cc-2026-11-06-2",
+      "fechaVersion": "2026-11-06",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2781"
+        }
+      ],
+      "campo": "Descripción detallada del bien",
+      "tipoCambio": "aclaracion",
+      "detalle": "Se agrega el tipo de documento '92', y tipo documento '50' y '52' del motivo '08' y '19' a la validación",
+      "comprobantes": [
+        "guia-remitente"
+      ],
+      "versionUbl": null,
+      "vigencias": [
+        "2026-11-06"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-06",
+        "codigos": "ERR-2781",
+        "tipoCambio": "Aclaración",
+        "comprobantes": "GRE-R",
+        "vigencia": "2026-11-06"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 78
+      }
+    }
+  ]
+}

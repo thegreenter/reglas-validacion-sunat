@@ -129,6 +129,10 @@
         "catalogos": { "type": "array", "items": { "$ref": "urn:reglas-sunat:comun#/$defs/numeroCatalogo" } },
         "parametros": { "type": "array", "items": { "$ref": "urn:reglas-sunat:comun#/$defs/codigoParametro" } },
         "listadosOriginal": { "description": "Texto de la columna LISTADOS", "type": "string" },
+        "validadaEn": {
+          "description": "Solo GRE (columna 'REST o XSL'): XSL = validacion del XML; REST = la hace el servicio de SUNAT con sus datos",
+          "enum": ["XSL", "REST", null]
+        },
         "origen": { "$ref": "urn:reglas-sunat:comun#/$defs/origen" }
       },
       "required": ["id", "codigo", "tipo", "condicion", "estado", "resaltada", "aplicaOse", "listados", "catalogos", "parametros", "origen"],

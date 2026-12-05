@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""Extrae del Excel de reglas de validacion de SUNAT los datos estructurados de datos/.
+"""Extrae de los Excel de reglas de validacion de SUNAT los datos estructurados de datos/.
 
-Genera (ver docs/formato.md y los esquemas en esquemas/):
+Hay dos conjuntos de datos, cada uno con su Excel y su version:
+  cpe  datos/       Excel "Reglas de validacion" de los comprobantes de pago electronicos
+  gre  datos/gre/   Excel "Validaciones GRE" de la guia de remision electronica (remitente y
+                    transportista); no tiene hojas Listados ni Parametros, y agrega palabras-clave.json
+
+Genera en cada conjunto (ver docs/formato.md y los esquemas en esquemas/):
   manifest.json             version, fuente (sha256) y conteos
   comprobantes.json         hojas del Excel <-> comprobante
   reglas/<comprobante>.json secciones -> campos -> elementos (tag UBL) -> reglas
@@ -11,6 +16,7 @@ Genera (ver docs/formato.md y los esquemas en esquemas/):
   listados.json             estructura de los listados de SUNAT (hoja Listados)
   parametros.json           estructura de los parametros de SUNAT (hoja Parametros)
   control-cambios.json      hoja Control de Cambios normalizada
+  palabras-clave.json       (solo GRE) hoja Palabras Clave
 
 Los identificadores de reglas y campos se conservan entre ejecuciones: si ya existe
 datos/reglas/<comprobante>.json, cada regla se empareja con la anterior (codigo, tag
@@ -20,9 +26,11 @@ Los catalogos externos (02, 03, 04, 13, 25: el Excel solo nombra el estandar) se
 cat_XX.xml del SFS de SUNAT copiados en fuente/externos/.
 
 Uso:
-  python3 scripts/extraer_datos.py                            # Excel del manifest (fuente.archivo)
-  python3 scripts/extraer_datos.py fuente/excel/Reglasdevalidacion-AAAA.xlsx   # version nueva
-  python3 scripts/extraer_datos.py --hojas NotaCredito2_0 Factura2_0
+  python3 scripts/extraer_datos.py                            # todos los conjuntos, Excel de cada manifest
+  python3 scripts/extraer_datos.py fuente/excel/Reglasdevalidacion-DD.MM.AAAA.xlsx   # version nueva (CPE)
+  python3 scripts/extraer_datos.py fuente/excel/ValidacionesGREvAAAAMMDD_publicacion_v1.0.xlsx   # (GRE)
+  python3 scripts/extraer_datos.py --conjunto gre             # solo un conjunto
+  python3 scripts/extraer_datos.py --conjunto cpe --hojas NotaCredito2_0 Factura2_0
   python3 scripts/extraer_datos.py --verificar                # CI: datos/ esta al dia
 
 Requiere: openpyxl, jsonschema (pip install -r scripts/requirements.txt)
@@ -103,8 +111,57 @@ ALIAS_COMPROBANTES = [
 ]
 CLAVES_EXTRA = ["guia-remision", "servicios-publicos", "catalogos", "varios"]
 
-# Columna LISTADOS de las hojas de reglas -> clave de listados.json
+# Excel de la guia de remision electronica (GRE): hoja -> comprobante
+COMPROBANTES_GRE = [
+    ("General", "gre-general", "GREGEN", None),
+    ("Guía-Remitente2_0", "guia-remitente", "GRER", "09"),
+    ("Guía-Transportista2_0", "guia-transportista", "GRET", "31"),
+]
+# Columna DOCUMENTO del Control de Cambios de la GRE ("GRE-R", "GRE-T", "GRE-R y GRE-T")
+ALIAS_COMPROBANTES_GRE = [
+    (r"gre-r|gu[ií]as? (de )?remisi[oó]n( electr[oó]nica)? remitente", "guia-remitente"),
+    (r"gre-t|gu[ií]as? (de )?remisi[oó]n( electr[oó]nica)? transportista", "guia-transportista"),
+]
+
+# Cada conjunto de datos sale de su propio Excel y se escribe en su carpeta (relativa a datos/).
+# hojas: nombre de la hoja de cada parte (None = el Excel no la tiene).
+CONJUNTOS = {
+    "cpe": {
+        "carpeta": "",
+        "comprobantes": COMPROBANTES,
+        "alias": ALIAS_COMPROBANTES,
+        "clavesAdicionales": CLAVES_EXTRA,
+        "hojas": {"codigos": "CódigosRetorno", "catalogos": "Catálogos", "listados": "Listados",
+                  "parametros": "Parámetros", "cambios": "Control de Cambios", "palabrasClave": None},
+    },
+    "gre": {
+        "carpeta": "gre",
+        "comprobantes": COMPROBANTES_GRE,
+        "alias": ALIAS_COMPROBANTES_GRE,
+        "clavesAdicionales": [],
+        "hojas": {"codigos": "CódigosRetorno", "catalogos": "Catálogos", "listados": None,
+                  "parametros": None, "cambios": "Control de Cambios", "palabrasClave": "Palabras Clave"},
+    },
+}
+
+# Columna LISTADOS de las hojas de reglas -> clave de listados.json. Las primeras solo aparecen en el
+# Excel de la GRE, que no describe su estructura (no tiene hoja Listados).
 ALIAS_LISTADOS = [
+    (r"detalle de mani\w*fiestos? de carga", "detalle-manifiestos-carga"),
+    (r"n[uú]mero de mani\w*fiestos? de carga", "numero-manifiesto-carga"),
+    (r"detalle de (la )?dam y (la )?ds", "detalle-dam-ds"),
+    (r"n[uú]mero de (la )?dam y (la )?ds", "numero-dam-ds"),
+    (r"detalle gu[ií]a (de )?remisi[oó]n electr[oó]nica", "detalle-gre"),
+    (r"padr[oó]n reniec", "padron-reniec"),
+    (r"informaci[oó]n de registro mtc", "registro-mtc"),
+    (r"placas del mtc", "placas-mtc"),
+    (r"licencias( del)? mtc", "licencias-mtc"),
+    (r"afectaci[oó]n", "afectacion"),
+    (r"constancias de dep[oó]sito( detracciones)?( / ivap)?", "constancias-deposito"),
+    (r"administrador portuario", "administrador-portuario"),
+    (r"partidas? arancelarias?", "partidas-arancelarias"),
+    (r"firmas digitales vigentes", "firmas-digitales"),
+    (r"palabras? claves?", "palabras-clave"),
     (r"padrones? con vigencia", "padrones-con-vigencia"),
     (r"contribuyentes asociados( a (los )?emisores)?", "contribuyentes-asociados"),
     (r"padrones?(\s+de)?(\s+los)?\s+contribuyentes", "padrones"),
@@ -137,9 +194,9 @@ TIPOS_CAMBIO = [
     (r"error a (obs\w*|observaci[oó]n)", "cambio-err-a-obs"),
     (r"agrega validaci", "agrega-validacion"),
     (r"eliminaci[oó]n parcial", "modifica-validacion"),
-    (r"eliminaci[oó]n de validaci", "elimina-validacion"),
+    (r"eliminaci[oó]n de validaci|elimina validaci", "elimina-validacion"),
     (r"texto de la validaci|texto del tag", "modifica-texto-validacion"),
-    (r"descripci[oó]n", "modifica-descripcion-retorno"),
+    (r"descripci[oó]n|texto del error", "modifica-descripcion-retorno"),
     (r"modificaci[oó]n (de|del) c[oó]digo", "modifica-codigo"),
     (r"desactiva validaci", "elimina-validacion"),
     (r"precisi[oó]n de la validaci", "modifica-texto-validacion"),
@@ -149,7 +206,9 @@ TIPOS_CAMBIO = [
     (r"eliminaci[oó]n de campo", "elimina-campo"),
     (r"longitud|formato", "modifica-formato"),
     (r"actualizaci[oó]n de cat", "actualiza-catalogo"),
-    (r"modif\w* de (la )?validaci|condici[oó]n", "modifica-validacion"),
+    (r"modif\w* de (la )?validaci|condici[oó]n|modifica validaci", "modifica-validacion"),
+    (r"nueva (observaci[oó]n|validaci[oó]n|error)", "agrega-validacion"),
+    (r"aclaraci[oó]n", "aclaracion"),
 ]
 
 # Titulo de columna de catalogo -> clave
@@ -173,6 +232,7 @@ TITULOS_CATALOGO = {
     "partida arancelaria": "partidaArancelaria",
     "ubigeo": "ubigeo",
     "codigo de tarifa": "codigoTarifa",
+    "abreviatura": "abreviatura",
 }
 # (catalogo, clave) que colisionan con la columna llave
 CLAVES_CATALOGO_ESPECIALES = {("24", "codigo"): "tarifa"}
@@ -287,7 +347,7 @@ def codigo_retorno(valor):
 
 
 def numero_catalogo(texto):
-    """'005' -> '05', '25.1' -> '25.1', '013' -> '13'."""
+    """'005' -> '05', '25.1' -> '25.1', '013' -> '13', 'D-37' -> 'D-37' (catalogo propio de la GRE)."""
     texto = texto.strip()
     if re.fullmatch(r"\d+", texto):
         return "%02d" % int(texto)
@@ -368,6 +428,7 @@ ENCABEZADOS_REGLAS = [
     ("codigo", r"^codigo"),
     ("mensaje", r"^mensaje|^descripcion|^desciocion|^descipcion"),
     ("listados", r"^listados"),
+    ("validadaEn", r"^rest o xsl"),  # solo en el Excel de la GRE
 ]
 
 
@@ -446,7 +507,7 @@ def leer_listados_celda(texto):
     # "Catálogo (005)", "Catálogo (025)\n(025.1 025.2)", "Catálogo 055"
     patron_cat = r"cat[aá]logos?\s*((?:\([^)]*\)(?:\s*(?:,|\by\b|\bó\b)?\s*))+|\d+(?:\.\d+)?)"
     for m in re.finditer(patron_cat, texto, re.IGNORECASE):
-        for n in re.findall(r"\d+(?:\.\d+)?", m.group(1)):
+        for n in re.findall(r"D-\d+|\d+(?:\.\d+)?", m.group(1)):
             n = numero_catalogo(n.lstrip("0") if "." in n else n)
             if n not in catalogos:
                 catalogos.append(n)
@@ -470,6 +531,7 @@ def leer_hoja_reglas(libro, hoja, prefijo, avisos):
     tag_base = ""
     origen_campo = origen_elemento = None
     ultima_regla = None
+    regla_previa = None  # (elemento, celda de CODIGO, regla)
 
     padre = None
 
@@ -565,6 +627,13 @@ def leer_hoja_reglas(libro, hoja, prefijo, avisos):
         if firma == ultima_regla:
             continue
         ultima_regla = firma
+        o_cod = libro.origen(ws, fila, col["codigo"])
+        if (regla_previa and regla_previa[0] is elemento and regla_previa[1] == o_cod and o_cod[0] != fila
+                and validacion and not validacion_eli):
+            # CODIGO combinado con la fila anterior y VALIDACION en otra celda: es una nota que
+            # continua el texto de la misma regla (General de la GRE: "(Donde: RRRRRRRRRR: RUC...)")
+            regla_previa[2]["condicion"] += "\n" + validacion
+            continue
         if not codigo and re.fullmatch(r"<<\s*sin validaci[oó]n\s*>>", validacion.strip(), re.IGNORECASE):
             continue  # marcador del Excel: el elemento no tiene validaciones
         tipo_vig, tipo_eli = txt(fila, "tipo")
@@ -600,7 +669,11 @@ def leer_hoja_reglas(libro, hoja, prefijo, avisos):
             regla["severidadPorFecha"] = None  # se completa con el Control de Cambios
         if listados_txt not in ("", "-"):
             regla["listadosOriginal"] = listados_txt
+        if "validadaEn" in col:
+            donde, _ = txt(fila, "validadaEn")
+            regla["validadaEn"] = donde.upper() if donde.upper() in ("XSL", "REST") else None
         elemento["reglas"].append(regla)
+        regla_previa = (elemento, o_cod, regla)
     return [s for s in secciones if s["campos"]]
 
 
@@ -735,8 +808,8 @@ def metadatos_comprobante(libro, hoja, clave, prefijo, tipo_doc, secciones):
 
 
 # --------------------------------------------------------------------------- codigos de retorno
-def leer_codigos_retorno(libro):
-    ws = libro.hoja("CódigosRetorno")
+def leer_codigos_retorno(libro, hoja):
+    ws = libro.hoja(hoja)
     res = []
     for fila in range(2, ws.max_row + 1):
         codigo = codigo_retorno(libro.valor(ws, fila, 1))
@@ -783,8 +856,8 @@ def leer_sfs(archivo):
     return entradas, duplicados
 
 
-def leer_catalogos(libro, avisos):
-    ws = libro.hoja("Catálogos")
+def leer_catalogos(libro, hoja, alias, avisos):
+    ws = libro.hoja(hoja)
     inicios = [f for f in range(1, ws.max_row + 1) if texto_linea(ws.cell(f, 1).value) == "No."]
     catalogos = []
     for i, ini in enumerate(inicios):
@@ -836,7 +909,7 @@ def leer_catalogos(libro, avisos):
                     tachada = True
                 texto = texto_linea(v or e) if col["clave"] != "descripcion" else texto_multilinea(v or e)
                 if col["clave"] == "comprobantesAsociados" and texto:
-                    claves, _ = coincidencias(texto, ALIAS_COMPROBANTES)
+                    claves, _ = coincidencias(texto, alias)
                     entrada[col["clave"]] = {"texto": texto, "comprobantes": claves}
                 elif texto:
                     entrada[col["clave"]] = texto
@@ -866,7 +939,7 @@ def leer_catalogos(libro, avisos):
             else:
                 avisos.append("Catalogo %s: externo sin datos" % numero)
         else:
-            cat["fuente"] = {"tipo": "excel", "hoja": "Catálogos", "fila": ini}
+            cat["fuente"] = {"tipo": "excel", "hoja": hoja, "fila": ini}
         if not entradas:
             avisos.append("Catalogo %s: sin entradas" % numero)
         cuenta = Counter(e["codigo"] for e in entradas)
@@ -879,8 +952,8 @@ def leer_catalogos(libro, avisos):
 
 
 # --------------------------------------------------------------------------- listados y parametros
-def leer_listados(libro, avisos):
-    ws = libro.hoja("Listados")
+def leer_listados(libro, hoja, avisos):
+    ws = libro.hoja(hoja)
     res, actual, encabezado = [], None, None
     for f in range(1, ws.max_row + 1):
         vals = [texto_linea(libro.valor(ws, f, c)) for c in range(1, 7)]
@@ -918,8 +991,8 @@ def leer_listados(libro, avisos):
     return res
 
 
-def leer_parametros(libro):
-    ws = libro.hoja("Parámetros")
+def leer_parametros(libro, hoja):
+    ws = libro.hoja(hoja)
     res = []
     for f in range(4, ws.max_row + 1):
         a = texto_linea(libro.valor(ws, f, 1))
@@ -942,18 +1015,48 @@ def leer_parametros(libro):
 
 
 # --------------------------------------------------------------------------- control de cambios
-def leer_control_cambios(libro, avisos):
-    ws = libro.hoja("Control de Cambios")
+ENCABEZADOS_CAMBIOS = [
+    ("version", r"^version"),
+    ("codigos", r"^error"),
+    ("campo", r"^campo"),
+    ("tipo", r"^tipo"),
+    ("detalle", r"^detalle"),
+    ("comprobantes", r"^comprobante|^documento"),
+    ("versionUbl", r"^version ubl"),
+    ("vigencia", r"^fecha vigencia"),
+]
+
+
+def columnas_cambios(ws):
+    """Fila de encabezado y columna de cada dato del Control de Cambios. El Excel de la GRE no
+    tiene VERSION UBL y llama DOCUMENTO a la columna de comprobantes."""
+    for fila in range(1, 6):
+        mapa = {}
+        for c in range(1, ws.max_column + 1):
+            t = sin_acentos(texto_linea(ws.cell(fila, c).value).lower())
+            for clave, patron in ENCABEZADOS_CAMBIOS:
+                if clave not in mapa and t and re.search(patron, t) and not (clave == "version" and "ubl" in t):
+                    mapa[clave] = c
+                    break
+        if {"version", "codigos", "tipo", "vigencia"} <= set(mapa):
+            return fila, mapa
+    sys.exit("%s: no se encontro el encabezado del Control de Cambios" % ws.title)
+
+
+def leer_control_cambios(libro, hoja, alias, avisos):
+    ws = libro.hoja(hoja)
+    fila_enc, col = columnas_cambios(ws)
+    vacia = ("", "")
     res, por_version, fecha_prev = [], {}, None
-    for f in range(3, ws.max_row + 1):
-        celdas = [libro.texto(ws, f, c) for c in range(1, 9)]
-        if not any(v or e for v, e in celdas):
+    for f in range(fila_enc + 1, ws.max_row + 1):
+        celdas = {k: libro.texto(ws, f, c) for k, c in col.items()}
+        if not any(v or e for v, e in celdas.values()):
             continue
-        version_val = libro.valor(ws, f, 1)
+        version_val = libro.valor(ws, f, col["version"])
         fv = fechas(version_val)
         fecha_version = fv[0] if fv else fecha_prev
         fecha_prev = fecha_version
-        cod_vig, cod_eli = celdas[1]
+        cod_vig, cod_eli = celdas["codigos"]
         codigos, tipo_actual = [], None
         for m in re.finditer(r"(ERR(?:OR(?:ES)?)?|OBS(?:ERV\w*)?)|(\d{4})", cod_vig, re.IGNORECASE):
             if m.group(1):
@@ -962,24 +1065,26 @@ def leer_control_cambios(libro, avisos):
                 c = {"tipo": tipo_actual, "codigo": m.group(2)}
                 if c not in codigos:
                     codigos.append(c)
-        tipo_txt = texto_linea(celdas[3][0] or celdas[3][1])
+        tipo_txt = texto_linea(celdas["tipo"][0] or celdas["tipo"][1])
         tipo_cambio = next((k for p, k in TIPOS_CAMBIO if re.search(p, sin_acentos(tipo_txt.lower()))), "otro") \
-            if tipo_txt else None
-        comp_txt = texto_linea(celdas[5][0] or celdas[5][1])
-        comprobantes, no_rec = coincidencias(comp_txt, ALIAS_COMPROBANTES)
+            if tipo_txt and tipo_txt != "-" else None
+        comp_txt = texto_linea(celdas.get("comprobantes", vacia)[0] or celdas.get("comprobantes", vacia)[1])
+        comprobantes, no_rec = coincidencias("" if comp_txt == "-" else comp_txt, alias)
         if no_rec:
-            avisos.append("Control de Cambios fila %d: comprobante no reconocido %r" % (f, no_rec))
-        vig_val = libro.valor(ws, f, 8)
+            avisos.append("%s fila %d: comprobante no reconocido %r" % (hoja, f, no_rec))
+        vig_val = libro.valor(ws, f, col["vigencia"])
+        ubl = celdas.get("versionUbl", vacia)
         n = por_version[fecha_version] = por_version.get(fecha_version, 0) + 1
+        campo, detalle = celdas.get("campo", vacia), celdas.get("detalle", vacia)
         entrada = {
             "id": "cc-%s-%d" % (fecha_version or "sin-fecha", n),
             "fechaVersion": fecha_version,
             "codigos": codigos,
-            "campo": texto_multilinea(celdas[2][0] or celdas[2][1]) or None,
+            "campo": texto_multilinea(campo[0] or campo[1]) or None,
             "tipoCambio": tipo_cambio,
-            "detalle": texto_multilinea(celdas[4][0]) or None,
+            "detalle": texto_multilinea(detalle[0]) or None,
             "comprobantes": comprobantes,
-            "versionUbl": texto_linea(celdas[6][0] or celdas[6][1]) or None,
+            "versionUbl": texto_linea(ubl[0] or ubl[1]) or None,
             "vigencias": fechas(vig_val),
             "original": {
                 "fechaVersion": valor_texto(version_val) or None,
@@ -988,13 +1093,48 @@ def leer_control_cambios(libro, avisos):
                 "comprobantes": comp_txt or None,
                 "vigencia": valor_texto(vig_val) or None,
             },
-            "origen": {"hoja": "Control de Cambios", "fila": f},
+            "origen": {"hoja": hoja, "fila": f},
         }
-        eliminado = {k: e for k, (_, e) in zip(("fechaVersion", "codigos", "campo", "tipoCambio", "detalle"), celdas[:5]) if e}
+        eliminado = {k: celdas[k][1] for k in ("version", "codigos", "campo", "tipo", "detalle")
+                     if k in celdas and celdas[k][1]}
+        eliminado = {{"version": "fechaVersion", "tipo": "tipoCambio"}.get(k, k): v for k, v in eliminado.items()}
         if eliminado:
             entrada["textoEliminado"] = eliminado
         res.append(entrada)
     return res
+
+
+# --------------------------------------------------------------------------- palabras clave (GRE)
+def leer_palabras_clave(libro, hoja, avisos):
+    """Hoja Palabras Clave: palabras que la GRE acepta como descripcion del motivo de traslado
+    'Otros' (13), cada una con su tipo de busqueda (exacta y/o dentro del texto)."""
+    ws = libro.hoja(hoja)
+    titulo, col_palabra, cols_tipo, palabras = None, None, {}, []
+    for f in range(1, ws.max_row + 1):
+        vals = {c: texto_linea(libro.valor(ws, f, c)) for c in range(1, ws.max_column + 1)}
+        normal_ = {c: sin_acentos(v.lower()) for c, v in vals.items()}
+        if col_palabra is None:
+            c = next((c for c, v in normal_.items() if v.startswith("palabra")), None)
+            if c is not None:
+                col_palabra = c
+            elif titulo is None and any(vals.values()):
+                titulo = next(v for v in vals.values() if v)
+            continue
+        if not cols_tipo:
+            cols_tipo = {c: {"exacta": "busquedaExacta", "dentro del texto": "dentroDelTexto"}[v]
+                         for c, v in normal_.items() if v in ("exacta", "dentro del texto")}
+            if cols_tipo:
+                continue
+        palabra = vals.get(col_palabra, "")
+        if not palabra:
+            continue
+        entrada = {"palabra": palabra}
+        for c, clave in cols_tipo.items():
+            entrada[clave] = vals.get(c, "").upper() == "X"
+        palabras.append(entrada)
+    if not cols_tipo:
+        avisos.append("%s: no se encontraron las columnas de tipo de busqueda" % hoja)
+    return {"titulo": titulo, "hoja": hoja, "palabras": palabras}
 
 
 # --------------------------------------------------------------------------- escritura
@@ -1010,21 +1150,30 @@ def leer_json(ruta):
 
 
 def version_de(excel):
-    m = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", Path(excel).name)
-    if not m:
-        sys.exit("El nombre del Excel debe incluir la fecha DD.MM.AAAA")
-    d, mth, a = m.groups()
+    """Fecha de publicacion segun el nombre del Excel: 'DD.MM.AAAA' (CPE) o 'vAAAAMMDD' (GRE)."""
+    nombre = Path(excel).name
+    m = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", nombre)
+    if m:
+        d, mth, a = m.groups()
+    else:
+        m = re.search(r"v(\d{4})(\d{2})(\d{2})", nombre)
+        if not m:
+            sys.exit("El nombre del Excel debe incluir la fecha DD.MM.AAAA o vAAAAMMDD")
+        a, mth, d = m.groups()
     return "%s.%s.%s" % (a, mth, d), "%s-%s-%s" % (a, mth, d)
 
 
-def generar(excel, hojas, anterior_dir):
+def generar(excel, hojas, anterior_dir, conjunto="cpe"):
+    """Archivos de un conjunto de datos (rutas relativas a su carpeta) y avisos."""
+    cfg = CONJUNTOS[conjunto]
+    partes = cfg["hojas"]
     avisos = []
     libro = Libro(excel)
     archivos = {}
 
-    control = leer_control_cambios(libro, avisos)
+    control = leer_control_cambios(libro, partes["cambios"], cfg["alias"], avisos)
     comprobantes, total_reglas = [], 0
-    for hoja, clave, prefijo, tipo_doc in COMPROBANTES:
+    for hoja, clave, prefijo, tipo_doc in cfg["comprobantes"]:
         if hoja not in libro.wb.sheetnames:
             avisos.append("No existe la hoja %r" % hoja)
             continue
@@ -1039,12 +1188,12 @@ def generar(excel, hojas, anterior_dir):
             archivos["reglas/%s.json" % clave] = volcar({"comprobante": clave, "hoja": hoja.strip(),
                                                          "secciones": secciones})
         comprobantes.append(metadatos_comprobante(libro, hoja, clave, prefijo, tipo_doc, secciones))
-    archivos["comprobantes.json"] = volcar({"comprobantes": comprobantes, "clavesAdicionales": CLAVES_EXTRA})
+    archivos["comprobantes.json"] = volcar({"comprobantes": comprobantes, "clavesAdicionales": cfg["clavesAdicionales"]})
 
-    codigos = leer_codigos_retorno(libro)
+    codigos = leer_codigos_retorno(libro, partes["codigos"])
     archivos["codigos-retorno.json"] = volcar({"codigos": codigos})
 
-    catalogos = leer_catalogos(libro, avisos)
+    catalogos = leer_catalogos(libro, partes["catalogos"], cfg["alias"], avisos)
     indice = []
     for cat in catalogos:
         nombre = "%s.json" % cat["numero"]
@@ -1052,33 +1201,51 @@ def generar(excel, hojas, anterior_dir):
                       | {"fuente": cat["fuente"]["tipo"], "archivo": "catalogos/" + nombre,
                          "cantidad": len(cat["entradas"])} | ({"padre": cat["padre"]} if "padre" in cat else {}))
         if cat["numero"] in CATALOGOS_CSV:
-            buf = io.StringIO()
-            w = csv.writer(buf, lineterminator="\n")
-            w.writerow(["codigo", "descripcion"])
-            for e in cat["entradas"]:
-                w.writerow([e["codigo"], e.get("descripcion", "")])
-            archivos["catalogos/%s.csv" % cat["numero"]] = buf.getvalue()
-            cat = dict(cat, entradas=[], entradasEn="catalogos/%s.csv" % cat["numero"])
+            csv_ruta = "catalogos/%s.csv" % cat["numero"]
+            if cfg["carpeta"] and cat["fuente"].get("datos"):
+                # mismo archivo del SFS que el conjunto principal: se comparte su CSV
+                csv_ruta = "../" * len(Path(cfg["carpeta"]).parts) + csv_ruta
+            else:
+                buf = io.StringIO()
+                w = csv.writer(buf, lineterminator="\n")
+                w.writerow(["codigo", "descripcion"])
+                for e in cat["entradas"]:
+                    w.writerow([e["codigo"], e.get("descripcion", "")])
+                archivos[csv_ruta] = buf.getvalue()
+            cat = dict(cat, entradas=[], entradasEn=csv_ruta)
         archivos["catalogos/" + nombre] = volcar(cat)
     archivos["catalogos/indice.json"] = volcar({"catalogos": indice})
 
-    listados = leer_listados(libro, avisos)
-    archivos["listados.json"] = volcar({"listados": listados})
-    archivos["parametros.json"] = volcar({"parametros": leer_parametros(libro)})
+    conteos = {"reglas": total_reglas, "codigosRetorno": len(codigos), "catalogos": len(catalogos)}
+    if partes["listados"]:
+        listados = leer_listados(libro, partes["listados"], avisos)
+        archivos["listados.json"] = volcar({"listados": listados})
+        conteos["listados"] = len(listados)
+    if partes["parametros"]:
+        archivos["parametros.json"] = volcar({"parametros": leer_parametros(libro, partes["parametros"])})
+    if partes["palabrasClave"]:
+        palabras = leer_palabras_clave(libro, partes["palabrasClave"], avisos)
+        archivos["palabras-clave.json"] = volcar(palabras)
+        conteos["palabrasClave"] = len(palabras["palabras"])
     archivos["control-cambios.json"] = volcar({"cambios": control})
+    conteos["cambios"] = len(control)
 
     version, fecha = version_de(excel)
     sha = hashlib.sha256(Path(excel).read_bytes()).hexdigest()
-    archivos["manifest.json"] = volcar({
+    manifest = {
         "version": version,
         "publicacionSunat": fecha,
         "fuente": {"archivo": str(Path(excel).resolve().relative_to(ROOT)) if Path(excel).resolve().is_relative_to(ROOT)
                    else Path(excel).name, "sha256": sha},
         "extractor": VERSION_EXTRACTOR,
         "hojasExtraidas": sorted(hojas),
-        "conteos": {"reglas": total_reglas, "codigosRetorno": len(codigos), "catalogos": len(catalogos),
-                    "listados": len(listados), "cambios": len(control)},
-    })
+        "conteos": conteos,
+    }
+    if cfg["carpeta"]:
+        manifest = {"conjunto": conjunto} | manifest
+    else:
+        manifest["conjuntos"] = {k: c["carpeta"] for k, c in CONJUNTOS.items() if c["carpeta"]}
+    archivos["manifest.json"] = volcar(manifest)
     return archivos, avisos
 
 
@@ -1113,57 +1280,62 @@ def validar(archivos):
     return errores
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("excel", nargs="?", help="Excel de SUNAT (por defecto el del manifest)")
-    ap.add_argument("--hojas", nargs="+", help="hojas de reglas a extraer (por defecto: las del manifest, o todas)")
-    ap.add_argument("--todas", action="store_true", help="extraer todas las hojas de reglas")
-    ap.add_argument("--salida", default=str(DATOS), help="carpeta de salida (por defecto datos/)")
-    ap.add_argument("--verificar", action="store_true",
-                    help="no escribe: falla si los archivos de la salida no coinciden con lo generado")
-    ap.add_argument("--avisos", action="store_true", help="mostrar todos los avisos")
-    args = ap.parse_args()
+def conjunto_de(excel):
+    """Conjunto de datos de un Excel segun su nombre: el de la GRE se llama 'ValidacionesGRE...'."""
+    return "gre" if re.search(r"gre", Path(excel).name, re.IGNORECASE) else "cpe"
 
-    salida = Path(args.salida)
-    if not args.excel:
-        previo = leer_json(salida / "manifest.json")
+
+def procesar(conjunto, excel, hojas_arg, todas, raiz, verificar, ver_avisos):
+    """Extrae, valida y escribe (o verifica) un conjunto. Devuelve 0 si todo esta bien."""
+    cfg = CONJUNTOS[conjunto]
+    salida = raiz / cfg["carpeta"]
+    previo = leer_json(salida / "manifest.json")
+    if not excel:
         if not previo:
-            ap.error("indicar el Excel: no hay %s/manifest.json" % salida)
-        args.excel = str(ROOT / previo["fuente"]["archivo"])
-    if args.todas:
-        hojas = {h.strip() for h, *_ in COMPROBANTES}
-    elif args.hojas:
-        hojas = set(args.hojas)
+            print("%s: indicar el Excel: no hay %s" % (conjunto, salida / "manifest.json"))
+            return 1
+        excel = str(ROOT / previo["fuente"]["archivo"])
+    if todas:
+        hojas = {h.strip() for h, *_ in cfg["comprobantes"]}
+    elif hojas_arg:
+        hojas = set(hojas_arg)
     else:
-        previo = leer_json(salida / "manifest.json")
-        hojas = set(previo["hojasExtraidas"]) if previo else {h.strip() for h, *_ in COMPROBANTES}
+        hojas = set(previo["hojasExtraidas"]) if previo else {h.strip() for h, *_ in cfg["comprobantes"]}
 
-    archivos, avisos = generar(args.excel, hojas, salida)
+    print("[%s] %s" % (conjunto, Path(excel).name))
+    archivos, avisos = generar(excel, hojas, salida, conjunto)
     errores = validar(archivos)
     for e in errores:
         print("ESQUEMA:", e)
     if avisos:
-        print("%d avisos%s" % (len(avisos), "" if args.avisos else " (--avisos para verlos)"))
-        if args.avisos:
+        print("%d avisos%s" % (len(avisos), "" if ver_avisos else " (--avisos para verlos)"))
+        if ver_avisos:
             for a in avisos:
                 print("  -", a)
     if errores:
         return 1
 
-    if args.verificar:
+    otras = [salida / c["carpeta"] for k, c in CONJUNTOS.items()
+             if k != conjunto and c["carpeta"] and (raiz / c["carpeta"]).is_relative_to(salida)]
+    if verificar:
         distintos = [r for r, c in archivos.items()
                      if not (salida / r).is_file() or (salida / r).read_text(encoding="utf-8") != c]
-        existentes = {str(p.relative_to(salida)) for p in salida.rglob("*")
-                      if p.is_file() and p.name != "README.md"}
+        existentes = {p.relative_to(salida).as_posix() for p in salida.rglob("*")
+                      if p.is_file() and p.name != "README.md" and not any(p.is_relative_to(o) for o in otras)}
         sobrantes = sorted(existentes - set(archivos))
+        faltan = [r for r in archivos if r.endswith(".json") and "entradasEn" in archivos[r]
+                  and not (salida / json.loads(archivos[r])["entradasEn"]).is_file()]
         for r in distintos:
-            print("DESACTUALIZADO:", r)
+            print("DESACTUALIZADO:", (salida / r).relative_to(ROOT) if salida.is_relative_to(ROOT) else r)
         for r in sobrantes:
             print("SOBRA:", r)
-        if distintos or sobrantes:
+        for r in faltan:
+            print("FALTA el CSV de", r)
+        if distintos or sobrantes or faltan:
             print("Regenerar con: python3 scripts/extraer_datos.py")
             return 1
-        print("datos/ al dia (%d archivos)" % len(archivos))
+        print("%s al dia (%d archivos)" % (salida.relative_to(ROOT) if salida.is_relative_to(ROOT) else salida,
+                                           len(archivos)))
         return 0
 
     for ruta, contenido in archivos.items():
@@ -1172,6 +1344,34 @@ def main():
         destino.write_text(contenido, encoding="utf-8")
     print("%d archivos escritos en %s" % (len(archivos), salida))
     return 0
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("excel", nargs="?", help="Excel de SUNAT (por defecto el del manifest de cada conjunto)")
+    ap.add_argument("--conjunto", choices=sorted(CONJUNTOS),
+                    help="conjunto de datos (por defecto: segun el nombre del Excel, o todos)")
+    ap.add_argument("--hojas", nargs="+", help="hojas de reglas a extraer (por defecto: las del manifest, o todas)")
+    ap.add_argument("--todas", action="store_true", help="extraer todas las hojas de reglas")
+    ap.add_argument("--salida", default=str(DATOS), help="carpeta de salida (por defecto datos/; la GRE va en <salida>/gre)")
+    ap.add_argument("--verificar", action="store_true",
+                    help="no escribe: falla si los archivos de la salida no coinciden con lo generado")
+    ap.add_argument("--avisos", action="store_true", help="mostrar todos los avisos")
+    args = ap.parse_args()
+
+    if args.conjunto:
+        conjuntos = [args.conjunto]
+    elif args.excel:
+        conjuntos = [conjunto_de(args.excel)]
+    else:
+        conjuntos = list(CONJUNTOS)
+    if args.hojas and len(conjuntos) > 1:
+        ap.error("--hojas requiere un solo conjunto (--conjunto o un Excel)")
+    raiz = Path(args.salida)
+    estado = 0
+    for conjunto in conjuntos:
+        estado |= procesar(conjunto, args.excel, args.hojas, args.todas, raiz, args.verificar, args.avisos)
+    return estado
 
 
 if __name__ == "__main__":

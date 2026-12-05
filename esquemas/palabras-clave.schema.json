@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:reglas-sunat:palabras-clave",
+  "title": "Palabras clave (solo GRE)",
+  "description": "Hoja 'Palabras Clave' del Excel de la GRE: descripciones aceptadas para el motivo de traslado 'Otros' (13). La usan las reglas con el listado 'palabras-clave'.",
+  "type": "object",
+  "properties": {
+    "titulo": { "$ref": "urn:reglas-sunat:comun#/$defs/textoONulo" },
+    "hoja": { "type": "string" },
+    "palabras": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "palabra": { "type": "string" },
+          "busquedaExacta": { "description": "Columna 'Exacta' marcada: el texto completo es la palabra", "type": "boolean" },
+          "dentroDelTexto": { "description": "Columna 'Dentro del texto' marcada: la palabra puede estar dentro de un texto mayor", "type": "boolean" }
+        },
+        "required": ["palabra", "busquedaExacta", "dentroDelTexto"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["titulo", "hoja", "palabras"],
+  "additionalProperties": false
+}

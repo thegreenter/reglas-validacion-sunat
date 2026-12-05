@@ -1,0 +1,35 @@
+{
+  "comprobantes": [
+    {
+      "clave": "gre-general",
+      "hoja": "General",
+      "prefijo": "GREGEN",
+      "tipoDocumento": null,
+      "versionEstructura": null,
+      "versionUbl": null,
+      "elementoRaiz": null,
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "guia-remitente",
+      "hoja": "Guía-Remitente2_0",
+      "prefijo": "GRER",
+      "tipoDocumento": "09",
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "DespatchAdvice",
+      "reglasExtraidas": true
+    },
+    {
+      "clave": "guia-transportista",
+      "hoja": "Guía-Transportista2_0",
+      "prefijo": "GRET",
+      "tipoDocumento": "31",
+      "versionEstructura": "2.0",
+      "versionUbl": "2.1",
+      "elementoRaiz": "DespatchAdvice",
+      "reglasExtraidas": true
+    }
+  ],
+  "clavesAdicionales": []
+}

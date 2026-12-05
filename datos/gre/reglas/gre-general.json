@@ -1,0 +1,212 @@
+{
+  "comprobante": "gre-general",
+  "hoja": "General",
+  "secciones": [
+    {
+      "titulo": "",
+      "campos": [
+        {
+          "id": "GREGEN.campo",
+          "numeros": [],
+          "dato": "",
+          "nivel": null,
+          "elementos": [
+            {
+              "tagUbl": null,
+              "tagUblOriginal": null,
+              "descripcionTag": null,
+              "condicion": null,
+              "tipoLongitud": null,
+              "formato": null,
+              "uso": null,
+              "reglas": [
+                {
+                  "id": "GREGEN-0154-1",
+                  "codigo": "0154",
+                  "tipo": "ERR",
+                  "condicion": "El usuario que invoca el servicio es diferente al RUC del archivo (emisor) y no existe relación vigente entre el usuario que invoca el servicio y el RUC del archivo (relación PSE).\nLa relación PSE y emisor, se considera vigente hasta el 7mo día calendario del mes siguiente de la revocación de la autorización (es decir, la vigencia es hasta el 7mo dia calendario del mes siguiente a la fecha indicada en el campo fec_fin del listado)\nVersión para publicación",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "contribuyentes-asociados"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 3
+                  },
+                  "listadosOriginal": "Contribuyentes asociados a los emisores"
+                },
+                {
+                  "id": "GREGEN-0155-1",
+                  "codigo": "0155",
+                  "tipo": "ERR",
+                  "condicion": "El archivo ZIP esta vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 6
+                  }
+                },
+                {
+                  "id": "GREGEN-0156-1",
+                  "codigo": "0156",
+                  "tipo": "ERR",
+                  "condicion": "El archivo ZIP esta corrupto",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 7
+                  }
+                },
+                {
+                  "id": "GREGEN-0157-1",
+                  "codigo": "0157",
+                  "tipo": "ERR",
+                  "condicion": "El archivo ZIP no tiene archivos",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 8
+                  }
+                },
+                {
+                  "id": "GREGEN-0158-1",
+                  "codigo": "0158",
+                  "tipo": "ERR",
+                  "condicion": "El archivo ZIP tiene más de un archivo",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 9
+                  }
+                },
+                {
+                  "id": "GREGEN-0159-1",
+                  "codigo": "0159",
+                  "tipo": "ERR",
+                  "condicion": "El nombre del archivo XML no tiene la estructura RRRRRRRRRRR-01-SSSS-NNNNNNNN.xml o RRRRRRRRRRR-01-SSSS-NNNNNNNN.XML\n(Donde: RRRRRRRRRR: RUC, SSSS: Serie, NNNNNNNN: Número)",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 10
+                  }
+                },
+                {
+                  "id": "GREGEN-0160-1",
+                  "codigo": "0160",
+                  "tipo": "ERR",
+                  "condicion": "El archivo XML esta vacío",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 12
+                  }
+                },
+                {
+                  "id": "GREGEN-0161-1",
+                  "codigo": "0161",
+                  "tipo": "ERR",
+                  "condicion": "El nombre del archivo XML no coincide con el nombre del archivo ZIP",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 13
+                  }
+                },
+                {
+                  "id": "GREGEN-0306-1",
+                  "codigo": "0306",
+                  "tipo": "ERR",
+                  "condicion": "No se puede leer (parsear) el archivo XML, incluye validación de XSD",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 14
+                  }
+                },
+                {
+                  "id": "GREGEN-2325-1",
+                  "codigo": "2325",
+                  "tipo": "ERR",
+                  "condicion": "ID del certificado del comprobante no corresponde con el ID del certificado del contribuyente o del PSE al que está afiliado el contribuyente",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [
+                    "certificados-emisor"
+                  ],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 15
+                  },
+                  "listadosOriginal": "Certificados del emisor"
+                },
+                {
+                  "id": "GREGEN-2335-1",
+                  "codigo": "2335",
+                  "tipo": "ERR",
+                  "condicion": "La firma no coincide con el comprobante",
+                  "estado": "vigente",
+                  "resaltada": false,
+                  "aplicaOse": true,
+                  "listados": [],
+                  "catalogos": [],
+                  "parametros": [],
+                  "origen": {
+                    "hoja": "General",
+                    "fila": 16
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

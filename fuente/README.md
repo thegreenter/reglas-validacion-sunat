@@ -1,8 +1,12 @@
 # Fuentes
 
-- `excel/`: Excel "Reglas de validación" publicado por SUNAT en [cpe.sunat.gob.pe](https://cpe.sunat.gob.pe),
-  sin modificar. Su sha256 queda en `datos/manifest.json`.
-- `externos/`: catálogos que el Excel solo nombra por su estándar, tomados del SFS (Facturador SUNAT):
+- `excel/`: Excel publicados por SUNAT en [cpe.sunat.gob.pe](https://cpe.sunat.gob.pe), sin modificar:
+  - `Reglasdevalidacion-DD.MM.AAAA.xlsx`: "Reglas de validación" de los comprobantes de pago
+    electrónicos. Su sha256 queda en `datos/manifest.json`.
+  - `ValidacionesGREvAAAAMMDD_publicacion_v1.0.xlsx`: "Validaciones GRE" de la guía de remisión
+    electrónica (remitente y transportista). Su sha256 queda en `datos/gre/manifest.json`.
+- `externos/`: catálogos que los Excel solo nombran por su estándar, tomados del SFS (Facturador SUNAT)
+  y usados por los dos conjuntos:
 
   | Archivo | Catálogo | Estándar |
   |---|---|---|
