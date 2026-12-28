@@ -698,22 +698,23 @@ def asignar_ids(secciones, prefijo, anterior):
         if m:
             max_n[m.group(1)] = max(max_n.get(m.group(1), 0), int(m.group(2)))
 
-    def mejor(regla, tag, candidatos, umbral):
-        best, score = None, umbral
-        for _, e, r in candidatos:
-            if r["id"] in usados:
+    def mejor(regla, campo, tag, candidatos, umbral):
+        """La regla previa mas parecida; con el mismo parecido, la del mismo campo y luego la primera."""
+        best, score = None, (umbral, False)
+        for c, e, r in candidatos:
+            if r["id"] in usados or (tag is not None and e["tagUbl"] != tag):
                 continue
-            s = difflib.SequenceMatcher(None, normal(regla["condicion"]), normal(r["condicion"])).ratio()
-            if tag is not None and e["tagUbl"] != tag:
-                continue
-            if s >= score:
-                best, score = r, s
+            # autojunk=False: en textos de mas de 200 caracteres descarta letras frecuentes y falsea el parecido
+            s = difflib.SequenceMatcher(None, normal(regla["condicion"]), normal(r["condicion"]), autojunk=False).ratio()
+            clave = (s, normal(c["dato"]) == normal(campo["dato"]))
+            if clave > score or (best is None and clave == score):
+                best, score = r, clave
         return best
 
     actuales = list(iterar_reglas(secciones))
     # 1) mismo codigo, tag y texto; 2) mismo codigo y tag, texto parecido; 3) mismo codigo, texto muy parecido
     for paso in (1, 2, 3):
-        for _, e, r in actuales:
+        for c, e, r in actuales:
             if r["id"]:
                 continue
             cand = [x for x in previas if x[2]["codigo"] == r["codigo"]]
@@ -721,9 +722,9 @@ def asignar_ids(secciones, prefijo, anterior):
                 hit = next((x[2] for x in cand if x[2]["id"] not in usados and x[1]["tagUbl"] == e["tagUbl"]
                             and normal(x[2]["condicion"]) == normal(r["condicion"])), None)
             elif paso == 2:
-                hit = mejor(r, e["tagUbl"], cand, 0.6)
+                hit = mejor(r, c, e["tagUbl"], cand, 0.6)
             else:
-                hit = mejor(r, None, cand, 0.8)
+                hit = mejor(r, c, None, cand, 0.8)
             if hit:
                 r["id"] = hit["id"]
                 usados.add(hit["id"])

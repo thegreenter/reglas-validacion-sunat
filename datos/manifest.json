@@ -1,9 +1,9 @@
 {
-  "version": "2026.08.26",
-  "publicacionSunat": "2026-08-26",
+  "version": "2026.12.17",
+  "publicacionSunat": "2026-12-17",
   "fuente": {
-    "archivo": "fuente/excel/Reglasdevalidacion-26.08.2026.xlsx",
-    "sha256": "cb5e871cfe3b81abea7faf25b156e5d35b21e8c4837979350919926612da73b6"
+    "archivo": "fuente/excel/Reglasdevalidacion-17.12.2026.xlsx",
+    "sha256": "815391843eca2eb8ebfae34511880ff14e4def05dba9181bac21e4b4fffbd037"
   },
   "extractor": "0.1.0",
   "hojasExtraidas": [
@@ -31,7 +31,7 @@
     "codigosRetorno": 2077,
     "catalogos": 45,
     "listados": 11,
-    "cambios": 562
+    "cambios": 570
   },
   "conjuntos": {
     "gre": "gre"

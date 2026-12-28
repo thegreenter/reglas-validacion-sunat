@@ -7723,10 +7723,10 @@
     },
     {
       "codigo": "2993",
-      "descripcion": "El factor de afectación de IGV por linea debe ser diferente a 0.00.",
+      "descripcion": "La tasa de lGV/IVAP no es valida",
       "categoria": "error",
       "estado": "vigente",
-      "resaltado": false
+      "resaltado": true
     },
     {
       "codigo": "2994",
@@ -10999,10 +10999,10 @@
     },
     {
       "codigo": "3462",
-      "descripcion": "La tasa del IGV debe ser la misma en todas las líneas o ítems del documento y debe corresponder con una tasa vigente.",
+      "descripcion": "La tasa del IGV debe ser la misma en todas las líneas o ítems del documento",
       "categoria": "error",
       "estado": "vigente",
-      "resaltado": false
+      "resaltado": true
     },
     {
       "codigo": "3496",
