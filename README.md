@@ -14,8 +14,8 @@ extrae aparte, con el mismo formato, en [`datos/gre/`](datos/gre).
 > de `datos/` se generan con [`scripts/extraer_datos.py`](scripts/extraer_datos.py) y **no se editan
 > a mano**.
 
-Versión actual: **2026.08.26** (Excel publicado el 26/08/2026): 18 comprobantes, 3 992 reglas,
-2 077 códigos de retorno, 45 catálogos y 562 entradas del control de cambios.
+Versión actual: **2026.12.17** (Excel publicado el 17/12/2026): 18 comprobantes, 3 977 reglas,
+2 077 códigos de retorno, 45 catálogos y 570 entradas del control de cambios.
 
 GRE: **2026.11.06** (Excel "Validaciones GRE" publicado el 06/11/2026): remitente, transportista y
 General, 801 reglas, 2 040 códigos de retorno, 15 catálogos, 69 palabras clave y 76 entradas del
@@ -87,6 +87,7 @@ El workflow [`web.yml`](.github/workflows/web.yml) la publica en GitHub Pages de
 ## Actualizar a una versión nueva del Excel
 
 1. Guardar el Excel en `fuente/excel/` con la fecha en el nombre (`Reglasdevalidacion-DD.MM.AAAA.xlsx`;
+   SUNAT puede publicarlo con otro nombre, p. ej. `AjustesValidacionesCPEvAAAAMMDD.xlsx`;
    el de la GRE con el nombre de SUNAT, `ValidacionesGREvAAAAMMDD_publicacion_v1.0.xlsx`) y borrar el
    anterior del mismo conjunto. Las versiones anteriores se recuperan de los tags.
 2. Regenerar y revisar los avisos (el conjunto, CPE o GRE, se deduce del nombre del Excel):

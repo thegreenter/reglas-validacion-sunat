@@ -18308,14 +18308,15 @@
       "versionUbl": "2.1",
       "vigencias": [
         "2026-08-01",
-        "2027-01-01"
+        "2027-01-01",
+        "2028-01-01"
       ],
       "original": {
         "fechaVersion": "2026-04-24",
         "codigos": "ERR-3496",
         "tipoCambio": "Cambio de OBS a ERROR",
         "comprobantes": "FAC, BOL, NC y ND",
-        "vigencia": "01/08/2026\n01/01/2027"
+        "vigencia": "01/08/2026\n01/01/2027\n01/01/2028"
       },
       "origen": {
         "hoja": "Control de Cambios",
@@ -18435,14 +18436,15 @@
       "versionUbl": "2.1",
       "vigencias": [
         "2026-08-01",
-        "2027-01-01"
+        "2027-01-01",
+        "2028-01-01"
       ],
       "original": {
         "fechaVersion": "2026-04-24",
         "codigos": "ERR-3506, ERR-3496",
         "tipoCambio": "Agrega validaciones",
         "comprobantes": "LC",
-        "vigencia": "01/08/2026\n01/01/2027"
+        "vigencia": "01/08/2026\n01/01/2027\n01/01/2028"
       },
       "origen": {
         "hoja": "Control de Cambios",
@@ -19629,6 +19631,279 @@
       "origen": {
         "hoja": "Control de Cambios",
         "fila": 564
+      }
+    },
+    {
+      "id": "cc-2026-11-25-1",
+      "fechaVersion": "2026-11-25",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3504"
+        }
+      ],
+      "campo": "Tasa del tributo\n-Total IGV/IVAP\n-Total IGV Gratuitas",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifica por cambio de tasa de 15%",
+      "comprobantes": [
+        "resumen-diario"
+      ],
+      "versionUbl": "2.0",
+      "vigencias": [
+        "2027-01-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-25",
+        "codigos": "ERR-3504",
+        "tipoCambio": "Modificación de la validación",
+        "comprobantes": "Resumen diario",
+        "vigencia": "2027-01-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 565
+      }
+    },
+    {
+      "id": "cc-2026-11-25-2",
+      "fechaVersion": "2026-11-25",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4019"
+        }
+      ],
+      "campo": "Total IGV/IVAP\nTotal IGV Gratuitas",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "El cálculo se realiza con la tasa declarada y se reduce la tolerancia a 1 sol. La validación aplica tanto a boletas como a sus notas",
+      "comprobantes": [
+        "resumen-diario"
+      ],
+      "versionUbl": "2.0",
+      "vigencias": [
+        "2027-01-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-25",
+        "codigos": "OBS-4019",
+        "tipoCambio": "Modificación de la validación",
+        "comprobantes": "Resumen diario",
+        "vigencia": "2027-01-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 566
+      }
+    },
+    {
+      "id": "cc-2026-11-25-3",
+      "fechaVersion": "2026-11-25",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2993"
+        }
+      ],
+      "campo": "Afectación al IGV por ítem\nAfectación al IVAP por ítem",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifica la validación para que verifique que la tasa sea válida",
+      "comprobantes": [
+        "factura",
+        "boleta",
+        "nota-credito",
+        "nota-debito"
+      ],
+      "versionUbl": "2.1",
+      "vigencias": [
+        "2027-01-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-25",
+        "codigos": "ERR-2993",
+        "tipoCambio": "Modificación de la validación",
+        "comprobantes": "FAC, BOL, NC y ND",
+        "vigencia": "2027-01-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 567
+      }
+    },
+    {
+      "id": "cc-2026-11-25-4",
+      "fechaVersion": "2026-11-25",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3291"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4290"
+        },
+        {
+          "tipo": "OBS",
+          "codigo": "4439"
+        }
+      ],
+      "campo": "Sumatoria de IGV/IVAP",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifica por cambio de tasa de 15%",
+      "comprobantes": [
+        "factura",
+        "boleta",
+        "nota-credito",
+        "nota-debito"
+      ],
+      "versionUbl": "2.1",
+      "vigencias": [
+        "2027-01-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-25",
+        "codigos": "ERR-3291, OBS-4290\nOBS-4439",
+        "tipoCambio": "Modificación de la validación",
+        "comprobantes": "FAC, BOL, NC y ND",
+        "vigencia": "2027-01-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 568
+      }
+    },
+    {
+      "id": "cc-2026-11-25-5",
+      "fechaVersion": "2026-11-25",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3279"
+        }
+      ],
+      "campo": "Subtotal de la factura",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifica por cambio de tasa de 15%",
+      "comprobantes": [
+        "factura"
+      ],
+      "versionUbl": "2.1",
+      "vigencias": [
+        "2027-01-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-25",
+        "codigos": "ERR-3279",
+        "tipoCambio": "Modificación de la validación",
+        "comprobantes": "FAC",
+        "vigencia": "2027-01-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 569
+      }
+    },
+    {
+      "id": "cc-2026-11-25-6",
+      "fechaVersion": "2026-11-25",
+      "codigos": [
+        {
+          "tipo": "OBS",
+          "codigo": "4310"
+        }
+      ],
+      "campo": "Subtotal de la boleta de venta",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se modifica por cambio de tasa de 15%",
+      "comprobantes": [
+        "boleta"
+      ],
+      "versionUbl": "2.1",
+      "vigencias": [
+        "2027-01-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-25",
+        "codigos": "OBS-4310",
+        "tipoCambio": "Modificación de la validación",
+        "comprobantes": "BOL",
+        "vigencia": "2027-01-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 570
+      }
+    },
+    {
+      "id": "cc-2026-11-25-7",
+      "fechaVersion": "2026-11-25",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "2993"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3462"
+        }
+      ],
+      "campo": null,
+      "tipoCambio": "modifica-descripcion-retorno",
+      "detalle": "Se ajusta el texto del mensaje de retorno",
+      "comprobantes": [
+        "varios"
+      ],
+      "versionUbl": "2.1",
+      "vigencias": [
+        "2027-01-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-11-25",
+        "codigos": "ERR-2993, ERR-3462",
+        "tipoCambio": "Modificación de la descripción del error/observación",
+        "comprobantes": "Varios",
+        "vigencia": "2027-01-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 571
+      }
+    },
+    {
+      "id": "cc-2026-12-17-1",
+      "fechaVersion": "2026-12-17",
+      "codigos": [
+        {
+          "tipo": "ERR",
+          "codigo": "3506"
+        },
+        {
+          "tipo": "ERR",
+          "codigo": "3496"
+        }
+      ],
+      "campo": "Código de producto SUNAT",
+      "tipoCambio": "modifica-validacion",
+      "detalle": "Se posterga la entrada en vigencia prevista para el 01/01/2027 de los ajustes indicados en las líneas 527 y 530.",
+      "comprobantes": [
+        "factura",
+        "boleta",
+        "nota-credito",
+        "liquidacion-compra"
+      ],
+      "versionUbl": "2.1",
+      "vigencias": [
+        "2028-01-01"
+      ],
+      "original": {
+        "fechaVersion": "2026-12-17",
+        "codigos": "ERR-3506, ERR-3496",
+        "tipoCambio": "Modificación de la validación",
+        "comprobantes": "FAC, BOL, NC, NC y LC",
+        "vigencia": "2028-01-01"
+      },
+      "origen": {
+        "hoja": "Control de Cambios",
+        "fila": 572
       }
     }
   ]

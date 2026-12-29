@@ -3232,12 +3232,13 @@
                       "tipo": "OBS"
                     },
                     {
-                      "desde": "2027-01-01",
+                      "desde": "2028-01-01",
                       "tipo": "ERR",
                       "fuente": "cc-2026-04-24-13",
                       "fechasEnFuente": [
                         "2026-08-01",
-                        "2027-01-01"
+                        "2027-01-01",
+                        "2028-01-01"
                       ]
                     }
                   ]
@@ -3270,12 +3271,13 @@
                       "tipo": "OBS"
                     },
                     {
-                      "desde": "2027-01-01",
+                      "desde": "2028-01-01",
                       "tipo": "ERR",
                       "fuente": "cc-2026-04-24-13",
                       "fechasEnFuente": [
                         "2026-08-01",
-                        "2027-01-01"
+                        "2027-01-01",
+                        "2028-01-01"
                       ]
                     }
                   ]
@@ -4792,9 +4794,9 @@
                   "id": "FAC-2993-1",
                   "codigo": "2993",
                   "tipo": "ERR",
-                  "condicion": "Si 'Código de tributo por línea' es igual a '9996' cuyo 'Monto base' es mayor a cero (cbc:TaxableAmount > 0) y la 'Afectación al IGV o IVAP' es '11', '12', '13', '14', '15', '16' o '17, el valor del tag UBL es igual a 0",
+                  "condicion": "Si 'Código de tributo por línea' es igual a '9996' cuyo 'Monto base' es mayor a cero (cbc:TaxableAmount > 0) y la 'Afectación al IGV o IVAP' es '11', '12', '13', '14', '15', '16' o '17, el valor del tag UBL es diferente de la tasa vigente del IGV o IVAP a la fecha de emisión",
                   "estado": "vigente",
-                  "resaltada": false,
+                  "resaltada": true,
                   "aplicaOse": true,
                   "listados": [],
                   "catalogos": [],
@@ -4808,9 +4810,9 @@
                   "id": "FAC-2993-2",
                   "codigo": "2993",
                   "tipo": "ERR",
-                  "condicion": "Si 'Código de tributo por línea' es igual a '1000' o '1016', y 'Monto base' mayor a cero (cbc:TaxableAmount > 0), el valor del tag UBL es igual a 0",
+                  "condicion": "Si 'Código de tributo por línea' es igual a '1000' o '1016', y 'Monto base' mayor a cero (cbc:TaxableAmount > 0), el valor del tag UBL es diferente de la tasa vigente del IGV o IVAP a la fecha de emisión",
                   "estado": "vigente",
-                  "resaltada": false,
+                  "resaltada": true,
                   "aplicaOse": true,
                   "listados": [],
                   "catalogos": [],
@@ -8092,7 +8094,7 @@
                   "id": "FAC-3291-1",
                   "codigo": "3291",
                   "tipo": "ERR",
-                  "condicion": "Si 'Código de tributo' es '1000', el valor del Tag Ubl es diferente al resultado de multiplicar la sumatoria de los 'Monto base' (cbc:TaxableAmount) de los ítems con 'Código de tributo por línea' igual a '1000', menos 'Monto de descuentos' globales que afectan la base (Código '02' y '04'), más los 'Montos de cargos' globales que afectan la base (Código 49), menos los 'anticipos ISC' (Codigo 20) por la tasa vigente al IGV (18.00 o 10.50) a la fecha de emisión, con una tolerancia + - 1\n\n*Nota: Dado que la tasa vigente del IGV es 10.5% y 18%, la validación debe cumplir realizando el cálculo según la tasa consignada en las líneas",
+                  "condicion": "Si 'Código de tributo' es '1000', el valor del Tag Ubl es diferente al resultado de multiplicar la sumatoria de los 'Monto base' (cbc:TaxableAmount) de los ítems con 'Código de tributo por línea' igual a '1000', menos 'Monto de descuentos' globales que afectan la base (Código '02' y '04'), más los 'Montos de cargos' globales que afectan la base (Código 49), menos los 'anticipos ISC' (Codigo 20) por la tasa vigente del IGV (18.00 o 15.00) a la fecha de emisión, con una tolerancia + - 1\n\n*Nota: Dado que la tasa vigente del IGV es 18% y 15%, la validación debe cumplir realizando el cálculo según la tasa consignada en las líneas",
                   "estado": "vigente",
                   "resaltada": true,
                   "aplicaOse": true,
@@ -8124,7 +8126,7 @@
                   "id": "FAC-4439-1",
                   "codigo": "4439",
                   "tipo": "OBS",
-                  "condicion": "Si la \"Tasa del IGV\" (/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent) es igual a 10.5, no existe ind_padron igual a \"01\" en el listado para el \"Número de RUC\" del Emisor y \"Fecha de emisión\" del comprobante comprendida en el rango de vigencia",
+                  "condicion": "Si la \"Tasa del IGV\" (/Invoice/cac:InvoiceLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent) es igual a 15.0, no existe ind_padron igual a \"01\" en el listado para el \"Número de RUC\" del Emisor y \"Fecha de emisión\" del comprobante comprendida en el rango de vigencia",
                   "estado": "vigente",
                   "resaltada": true,
                   "aplicaOse": true,
@@ -9833,7 +9835,7 @@
                   "id": "FAC-3279-1",
                   "codigo": "3279",
                   "tipo": "ERR",
-                  "condicion": "Si existe el Tag UBL, y no es una factura sujeta al IVAP*, y el valor es diferente de la sumatoria de 'Total valor de venta' más 'Sumatoria ISC' más los 'Anticipos de ISC' ('Código de motivo de descuento' igual a '20') más 'Sumatoria Otros Tributos' más 'Sumatoria ICBPER' más el resultado de:\nMultiplicar la sumatoria de los 'Monto base' de las líneas (cbc:TaxableAmount) con 'Código de tributo por línea' igual a '1000', menos 'Monto de descuentos' globales que afectan la base (Código '02'), más los 'Montos de cargos' globales que afectan la base (Código '49') por la tasa vigente del IGV (18.00 o 10.50) a la fecha de emisión, con una tolerancia + - 1\n\n* Se entiende que la factura no está sujeta al IVAP si no existe ninguna línea afecta al IVAP, es decir, no debe existir en la línea un cac:TaxSubtotal con cbc:ID igual a '1016' y cbc:TaxableAmount mayor a cero.\n\n*Nota: se debe hacer la comprobación según la tasa indicada en la línea",
+                  "condicion": "Si existe el Tag UBL, y no es una factura sujeta al IVAP*, y el valor es diferente de la sumatoria de 'Total valor de venta' más 'Sumatoria ISC' más los 'Anticipos de ISC' ('Código de motivo de descuento' igual a '20') más 'Sumatoria Otros Tributos' más 'Sumatoria ICBPER' más el resultado de:\nMultiplicar la sumatoria de los 'Monto base' de las líneas (cbc:TaxableAmount) con 'Código de tributo por línea' igual a '1000', menos 'Monto de descuentos' globales que afectan la base (Código '02'), más los 'Montos de cargos' globales que afectan la base (Código '49') por la tasa vigente del IGV (18.00 o 15.00) a la fecha de emisión, con una tolerancia + - 1\n\n* Se entiende que la factura no está sujeta al IVAP si no existe ninguna línea afecta al IVAP, es decir, no debe existir en la línea un cac:TaxSubtotal con cbc:ID igual a '1016' y cbc:TaxableAmount mayor a cero.\n\n*Nota: se debe hacer la comprobación según la tasa indicada en la línea",
                   "estado": "vigente",
                   "resaltada": true,
                   "aplicaOse": true,

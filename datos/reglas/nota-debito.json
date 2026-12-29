@@ -3260,12 +3260,13 @@
                       "tipo": "OBS"
                     },
                     {
-                      "desde": "2027-01-01",
+                      "desde": "2028-01-01",
                       "tipo": "ERR",
                       "fuente": "cc-2026-04-24-13",
                       "fechasEnFuente": [
                         "2026-08-01",
-                        "2027-01-01"
+                        "2027-01-01",
+                        "2028-01-01"
                       ]
                     }
                   ]
@@ -3298,12 +3299,13 @@
                       "tipo": "OBS"
                     },
                     {
-                      "desde": "2027-01-01",
+                      "desde": "2028-01-01",
                       "tipo": "ERR",
                       "fuente": "cc-2026-04-24-13",
                       "fechasEnFuente": [
                         "2026-08-01",
-                        "2027-01-01"
+                        "2027-01-01",
+                        "2028-01-01"
                       ]
                     }
                   ]
@@ -4487,9 +4489,9 @@
                   "id": "ND-2993-1",
                   "codigo": "2993",
                   "tipo": "ERR",
-                  "condicion": "Si 'Código de tributo por línea' es igual a '9996' cuyo 'Monto base' es mayor a cero (cbc:TaxableAmount > 0) y la 'Afectación al IGV o IVAP' es '11', '12', '13', '14', '15', '16' o '17, el valor del tag UBL es igual a 0",
+                  "condicion": "Si 'Código de tributo por línea' es igual a '9996' cuyo 'Monto base' es mayor a cero (cbc:TaxableAmount > 0) y la 'Afectación al IGV o IVAP' es '11', '12', '13', '14', '15', '16' o '17, el valor del tag UBL es diferente de la tasa vigente del IGV o IVAP a la fecha de emisión del \"Documento que se modifica\"",
                   "estado": "vigente",
-                  "resaltada": false,
+                  "resaltada": true,
                   "aplicaOse": true,
                   "listados": [],
                   "catalogos": [],
@@ -4503,9 +4505,9 @@
                   "id": "ND-2993-2",
                   "codigo": "2993",
                   "tipo": "ERR",
-                  "condicion": "Si 'Código de tributo por línea' es igual a '1000' o '1016', y 'Monto base' mayor a cero (cbc:TaxableAmount > 0), el valor del tag UBL es igual a 0",
+                  "condicion": "Si 'Código de tributo por línea' es igual a '1000' o '1016', y 'Monto base' mayor a cero (cbc:TaxableAmount > 0), el valor del tag UBL es diferente de la tasa vigente del IGV o IVAP a la fecha de emisión del \"Documento que se modifica\"",
                   "estado": "vigente",
-                  "resaltada": false,
+                  "resaltada": true,
                   "aplicaOse": true,
                   "listados": [],
                   "catalogos": [],
@@ -7536,7 +7538,7 @@
                   "id": "ND-3291-1",
                   "codigo": "3291",
                   "tipo": "ERR",
-                  "condicion": "Si el 'Tipo de documento que modifica' es '01' y el 'Código de tributo' es '1000', el valor del Tag Ubl es diferente al resultado de multiplicar la sumatoria de los 'Monto base' de las líneas (cbc:TaxableAmount) con 'Código de tributo por línea' igual a '1000', por la tasa vigente al IGV a la fecha de emisión (18.00, 10.50 o 10.00), con una tolerancia + - 1\n\nNota: Dado que la tasa del IGV del \"Documento que se modifica\" es 10%, 10.5% o 18%, la validación se debe cumplir realizando el cálculo haciendo uso de la tasa consignada en las líneas",
+                  "condicion": "Si el 'Tipo de documento que modifica' es '01' y el 'Código de tributo' es '1000', el valor del Tag Ubl es diferente al resultado de multiplicar la sumatoria de los 'Monto base' de las líneas (cbc:TaxableAmount) con 'Código de tributo por línea' igual a '1000', por la tasa vigente del IGV a la fecha de emisión del “Documento que se modifica” (10.00, 10.50, 15.00 o 18.00), con una tolerancia + - 1\n\nNota: Dado que la tasa del IGV del \"Documento que se modifica\" es 10%, 10.5%, 15% o 18%, la validación se debe cumplir realizando el cálculo haciendo uso de la tasa consignada en las líneas",
                   "estado": "vigente",
                   "resaltada": true,
                   "aplicaOse": true,
@@ -7554,7 +7556,7 @@
                   "tipo": "ERR",
                   "condicion": "Si el 'Tipo de documento que modifica' es '01' y existe alguna línea con ('Código de tributo por línea' igual a '1000' y 'Monto base' (cbc:TaxableAmount) mayor a cero) o ('Código de tributo por línea' igual a '9996' y 'Afectación del IGV por ítem' igual a '11', '12', '13', '14', '15' o '16' y 'Monto base' (cbc:TaxableAmount) mayor a cero), y diferente tasa de tributo (cbc:Percent)\n\nNota: Todas las líneas afectas al IGV deben tener la misma tasa.",
                   "estado": "vigente",
-                  "resaltada": true,
+                  "resaltada": false,
                   "aplicaOse": true,
                   "listados": [],
                   "catalogos": [],
@@ -7568,7 +7570,7 @@
                   "id": "ND-4290-1",
                   "codigo": "4290",
                   "tipo": "OBS",
-                  "condicion": "Si el 'Tipo de documento que modifica' es diferente de '01' y el 'Código de tributo' es '1000', el valor del Tag Ubl es diferente al resultado de multiplicar la sumatoria de los 'Monto base' de las líneas (cbc:TaxableAmount) con 'Código de tributo por línea' igual a '1000', por la tasa vigente del IGV (18.00, 10.50 o 10.00) a la fecha de emisión, con una tolerancia + - 1",
+                  "condicion": "Si el 'Tipo de documento que modifica' es diferente de '01' y el 'Código de tributo' es '1000', el valor del Tag Ubl es diferente al resultado de multiplicar la sumatoria de los 'Monto base' de las líneas (cbc:TaxableAmount) con 'Código de tributo por línea' igual a '1000', por la tasa vigente del IGV (10.00, 10.50, 15.00 o 18.00) a la fecha de emisión del “Documento que se modifica”, con una tolerancia + - 1\n\nNota: Dado que la tasa del IGV del \"Documento que se modifica\" es 10%, 10.5%, 15% o 18%, la validación se debe cumplir realizando el cálculo haciendo uso de la tasa consignada en las líneas",
                   "estado": "vigente",
                   "resaltada": true,
                   "aplicaOse": true,
@@ -7586,7 +7588,7 @@
                   "tipo": "ERR",
                   "condicion": "Si el 'Tipo de documento que modifica' es diferente de '01 y existe alguna línea con ('Código de tributo por línea' igual a '1000' y 'Monto base' (cbc:TaxableAmount) mayor a cero) o ('Código de tributo por línea' igual a '9996' y 'Afectación del IGV por ítem' igual a '11', '12', '13', '14', '15' o '16' y 'Monto base' (cbc:TaxableAmount) mayor a cero), y diferente tasa de tributo (cbc:Percent)\n\nNota: Todas las líneas afectas al IGV deben tener la misma tasa.",
                   "estado": "vigente",
-                  "resaltada": true,
+                  "resaltada": false,
                   "aplicaOse": true,
                   "listados": [],
                   "catalogos": [],
@@ -7600,7 +7602,7 @@
                   "id": "ND-4439-1",
                   "codigo": "4439",
                   "tipo": "OBS",
-                  "condicion": "Si la \"Tasa del IGV\" (/DebitNote/cac:DebitNoteLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent) es igual a 10 o 10.5, no existe ind_padron igual a \"01\" en el listado para el \"Número de RUC\" del Emisor y \"Fecha de emisión\" del comprobante comprendida en el rango de vigencia",
+                  "condicion": "Si “Tipo de documento que modifica” es “01” o “03”, y la \"Tasa del IGV\" (/DebitNote/cac:DebitNoteLine/cac:TaxTotal/cac:TaxSubtotal/cac:TaxCategory/cbc:Percent) es igual a una tasa especial del IGV (10, 10.5 o 15.0), no existe ind_padron igual a \"01\" en el listado para el \"Número de RUC\" del Emisor y \"Fecha de emisión del documento modificado” comprendida en el rango de vigencia\n\nNota: En el caso que el documento modificado no haya sido informado a SUNAT, no se aplicará la validación",
                   "estado": "vigente",
                   "resaltada": true,
                   "aplicaOse": true,
